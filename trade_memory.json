@@ -1,6 +1,19 @@
 {
-  "updated_at": 1795879378.6824055,
+  "updated_at": 1795880224.0151567,
   "reflections": [
+    {
+      "id": "REFL-1795879498218",
+      "trade_id": "S20:1323317:No:BUY",
+      "strategy_id": "S20",
+      "market_title": "Will the US federal government take a stake in Taiwan Semiconductor Manufacturin",
+      "predicted_prob": 0.96,
+      "outcome": 0,
+      "pnl": -0.02,
+      "brier_error": 0.9216,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1795879498.2189991
+    },
     {
       "id": "REFL-1795873270592",
       "trade_id": "S20:716641:No:BUY",
@@ -2587,19 +2600,6 @@
       "root_cause": "Divergencia de mercado estándar",
       "actionable_rule": "Mantener monitorización habitual.",
       "created_at": 1793957080.98566
-    },
-    {
-      "id": "REFL-1793947981774",
-      "trade_id": "S20:701494:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "Will Bitcoin reach $120,000 by December 31, 2026?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.14,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1793947981.7742367
     }
   ],
   "strategy_weights": {
@@ -2616,11 +2616,11 @@
   },
   "strategy_brier_scores": {
     "S20": {
-      "brier_score": 0.6974,
+      "brier_score": 0.6978,
       "win_rate": 24.5,
-      "trades_count": 551,
+      "trades_count": 552,
       "kelly_multiplier": 0.4,
-      "reliability": 0.5132,
+      "reliability": 0.5138,
       "resolution": 0.0,
       "status": "REDUCED"
     },
