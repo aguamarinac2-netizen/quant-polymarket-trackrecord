@@ -1,6 +1,19 @@
 {
-  "updated_at": 1795909153.1857514,
+  "updated_at": 1795909934.3782597,
   "reflections": [
+    {
+      "id": "REFL-1795909328546",
+      "trade_id": "S20:1286160:No:BUY",
+      "strategy_id": "S20",
+      "market_title": "Zhang Youxia sentenced to prison before 2027?",
+      "predicted_prob": 0.96,
+      "outcome": 0,
+      "pnl": -0.06,
+      "brier_error": 0.9216,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1795909328.5469537
+    },
     {
       "id": "REFL-1795908954229",
       "trade_id": "S20:687672:No:BUY",
@@ -2587,19 +2600,6 @@
       "root_cause": "Divergencia de mercado estándar",
       "actionable_rule": "Mantener monitorización habitual.",
       "created_at": 1793960535.2709277
-    },
-    {
-      "id": "REFL-1793958834932",
-      "trade_id": "S20:666611:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "Will Trump meet with Aleksandr Lukashenko in 2026?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.06,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1793958834.932198
     }
   ],
   "strategy_weights": {
@@ -2616,11 +2616,11 @@
   },
   "strategy_brier_scores": {
     "S20": {
-      "brier_score": 0.6973,
+      "brier_score": 0.6977,
       "win_rate": 24.5,
-      "trades_count": 555,
+      "trades_count": 556,
       "kelly_multiplier": 0.4,
-      "reliability": 0.5131,
+      "reliability": 0.5138,
       "resolution": 0.0,
       "status": "REDUCED"
     },
