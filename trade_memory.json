@@ -1,6 +1,32 @@
 {
-  "updated_at": 1795867619.209353,
+  "updated_at": 1795868466.723565,
   "reflections": [
+    {
+      "id": "REFL-1795868433875",
+      "trade_id": "S20:814612:Yes:BUY",
+      "strategy_id": "S20",
+      "market_title": "Will Kuomintang (KMT) win the most head of local government elections in the 202",
+      "predicted_prob": 0.97,
+      "outcome": 0,
+      "pnl": -0.0,
+      "brier_error": 0.9409,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1795868433.8753452
+    },
+    {
+      "id": "REFL-1795867842042",
+      "trade_id": "S20:1132823:Yes:BUY",
+      "strategy_id": "S20",
+      "market_title": "Will Argentina’s annual inflation in 2026 be between 30% and 34.9%?",
+      "predicted_prob": 0.96,
+      "outcome": 0,
+      "pnl": -0.11,
+      "brier_error": 0.9216,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1795867842.0423853
+    },
     {
       "id": "REFL-1795864699727",
       "trade_id": "S20:559652:No:BUY",
@@ -2574,32 +2600,6 @@
       "root_cause": "Divergencia de mercado estándar",
       "actionable_rule": "Mantener monitorización habitual.",
       "created_at": 1793930724.263733
-    },
-    {
-      "id": "REFL-1793927634241",
-      "trade_id": "FLB:559656:No:BUY",
-      "strategy_id": "FLB",
-      "market_title": "Will Wes Moore win the 2028 Democratic presidential nomination?",
-      "predicted_prob": 0.6,
-      "outcome": 0,
-      "pnl": -0.04,
-      "brier_error": 0.36,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1793927634.2412217
-    },
-    {
-      "id": "REFL-1793923037095",
-      "trade_id": "FLB:559655:No:BUY",
-      "strategy_id": "FLB",
-      "market_title": "Will Josh Shapiro win the 2028 Democratic presidential nomination?",
-      "predicted_prob": 0.6,
-      "outcome": 0,
-      "pnl": -0.03,
-      "brier_error": 0.36,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1793923037.0958712
     }
   ],
   "strategy_weights": {
@@ -2616,11 +2616,11 @@
   },
   "strategy_brier_scores": {
     "S20": {
-      "brier_score": 0.6969,
+      "brier_score": 0.6978,
       "win_rate": 24.5,
-      "trades_count": 546,
+      "trades_count": 548,
       "kelly_multiplier": 0.4,
-      "reliability": 0.5126,
+      "reliability": 0.5139,
       "resolution": 0.0,
       "status": "REDUCED"
     },
