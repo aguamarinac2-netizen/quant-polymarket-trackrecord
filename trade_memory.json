@@ -1,6 +1,19 @@
 {
-  "updated_at": 1795873044.2733364,
+  "updated_at": 1795873887.0456686,
   "reflections": [
+    {
+      "id": "REFL-1795873270592",
+      "trade_id": "S20:716641:No:BUY",
+      "strategy_id": "S20",
+      "market_title": "Theo FDV above $300M one day after launch?",
+      "predicted_prob": 0.96,
+      "outcome": 0,
+      "pnl": -0.16,
+      "brier_error": 0.9216,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1795873270.5924397
+    },
     {
       "id": "REFL-1795869078005",
       "trade_id": "S20:814613:No:BUY",
@@ -2587,19 +2600,6 @@
       "root_cause": "Divergencia de mercado estándar",
       "actionable_rule": "Mantener monitorización habitual.",
       "created_at": 1793947981.7742367
-    },
-    {
-      "id": "REFL-1793942641142",
-      "trade_id": "FLB:561234:No:BUY",
-      "strategy_id": "FLB",
-      "market_title": "Will Marco Rubio win the 2028 US Presidential Election?",
-      "predicted_prob": 0.6,
-      "outcome": 0,
-      "pnl": -0.13,
-      "brier_error": 0.36,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1793942641.1422975
     }
   ],
   "strategy_weights": {
@@ -2616,11 +2616,11 @@
   },
   "strategy_brier_scores": {
     "S20": {
-      "brier_score": 0.6982,
+      "brier_score": 0.6986,
       "win_rate": 24.4,
-      "trades_count": 549,
+      "trades_count": 550,
       "kelly_multiplier": 0.4,
-      "reliability": 0.5146,
+      "reliability": 0.5152,
       "resolution": 0.0,
       "status": "REDUCED"
     },
