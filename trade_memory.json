@@ -1,6 +1,19 @@
 {
-  "updated_at": 1795893780.4580646,
+  "updated_at": 1795894626.3971648,
   "reflections": [
+    {
+      "id": "REFL-1795894035186",
+      "trade_id": "S20:1349145:No:BUY",
+      "strategy_id": "S20",
+      "market_title": "Will Charlotte FC win the 2026 MLS Cup?",
+      "predicted_prob": 0.96,
+      "outcome": 0,
+      "pnl": -0.61,
+      "brier_error": 0.9216,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1795894035.186441
+    },
     {
       "id": "REFL-1795879498218",
       "trade_id": "S20:1323317:No:BUY",
@@ -2587,19 +2600,6 @@
       "root_cause": "Divergencia de mercado estándar",
       "actionable_rule": "Mantener monitorización habitual.",
       "created_at": 1793957081.1183522
-    },
-    {
-      "id": "REFL-1793957080985",
-      "trade_id": "S12:907686:Yes:BUY",
-      "strategy_id": "S12",
-      "market_title": "Will the Republican Party hold fewer than 22 governorships after the 2026 midter",
-      "predicted_prob": 0.9,
-      "outcome": 0,
-      "pnl": -0.05,
-      "brier_error": 0.81,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1793957080.98566
     }
   ],
   "strategy_weights": {
@@ -2616,11 +2616,11 @@
   },
   "strategy_brier_scores": {
     "S20": {
-      "brier_score": 0.6978,
-      "win_rate": 24.5,
-      "trades_count": 552,
+      "brier_score": 0.6982,
+      "win_rate": 24.4,
+      "trades_count": 553,
       "kelly_multiplier": 0.4,
-      "reliability": 0.5138,
+      "reliability": 0.5145,
       "resolution": 0.0,
       "status": "REDUCED"
     },
