@@ -1,6 +1,32 @@
 {
-  "updated_at": 1795948618.177748,
+  "updated_at": 1795948859.1338472,
   "reflections": [
+    {
+      "id": "REFL-1795948810009",
+      "trade_id": "S12:682708:Yes:BUY",
+      "strategy_id": "S12",
+      "market_title": "Will Gadi Eizenkot be the next Prime Minister of Israel?",
+      "predicted_prob": 0.9,
+      "outcome": 0,
+      "pnl": -0.66,
+      "brier_error": 0.81,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1795948810.0091755
+    },
+    {
+      "id": "REFL-1795948809837",
+      "trade_id": "S12:682708:Yes:BUY",
+      "strategy_id": "S12",
+      "market_title": "Will Gadi Eizenkot be the next Prime Minister of Israel?",
+      "predicted_prob": 0.9,
+      "outcome": 0,
+      "pnl": -0.66,
+      "brier_error": 0.81,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1795948809.8373163
+    },
     {
       "id": "REFL-1795940442319",
       "trade_id": "S20:1087075:No:BUY",
@@ -2574,32 +2600,6 @@
       "root_cause": "Divergencia de mercado estándar",
       "actionable_rule": "Mantener monitorización habitual.",
       "created_at": 1794010360.5936773
-    },
-    {
-      "id": "REFL-1794010355592",
-      "trade_id": "S20:676783:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "Vanta IPO before 2027?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.03,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1794010355.5929651
-    },
-    {
-      "id": "REFL-1794002756027",
-      "trade_id": "S20:678414:Yes:BUY",
-      "strategy_id": "S20",
-      "market_title": "Will Spider-Man: Brand New Day be the top grossing movie of 2026?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.7,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1794002756.0278337
     }
   ],
   "strategy_weights": {
@@ -2634,11 +2634,11 @@
       "status": "REDUCED"
     },
     "S12": {
-      "brier_score": 0.4153,
-      "win_rate": 49.3,
-      "trades_count": 304,
+      "brier_score": 0.4178,
+      "win_rate": 49.0,
+      "trades_count": 306,
       "kelly_multiplier": 0.4,
-      "reliability": 0.1653,
+      "reliability": 0.1679,
       "resolution": 0.0,
       "status": "REDUCED"
     },
