@@ -1,6 +1,19 @@
 {
-  "updated_at": 1795955806.4345934,
+  "updated_at": 1795956109.103507,
   "reflections": [
+    {
+      "id": "REFL-1795956034768",
+      "trade_id": "S20:1193094:No:BUY",
+      "strategy_id": "S20",
+      "market_title": "Will Magdalena Andersson be the next Prime Minister of Sweden?",
+      "predicted_prob": 0.96,
+      "outcome": 0,
+      "pnl": -0.86,
+      "brier_error": 0.9216,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1795956034.76861
+    },
     {
       "id": "REFL-1795948810009",
       "trade_id": "S12:682708:Yes:BUY",
@@ -2587,19 +2600,6 @@
       "root_cause": "Divergencia de mercado estándar",
       "actionable_rule": "Mantener monitorización habitual.",
       "created_at": 1794010360.617941
-    },
-    {
-      "id": "REFL-1794010360593",
-      "trade_id": "S20:716909:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "Felix Protocol FDV above $2B one day after launch?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.02,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1794010360.5936773
     }
   ],
   "strategy_weights": {
@@ -2616,11 +2616,11 @@
   },
   "strategy_brier_scores": {
     "S20": {
-      "brier_score": 0.6981,
+      "brier_score": 0.6985,
       "win_rate": 24.4,
-      "trades_count": 561,
+      "trades_count": 562,
       "kelly_multiplier": 0.4,
-      "reliability": 0.5143,
+      "reliability": 0.5149,
       "resolution": 0.0,
       "status": "REDUCED"
     },
