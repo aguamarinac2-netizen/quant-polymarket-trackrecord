@@ -1,6 +1,19 @@
 {
-  "updated_at": 1795988622.2786975,
+  "updated_at": 1795989103.6677606,
   "reflections": [
+    {
+      "id": "REFL-1795989036444",
+      "trade_id": "S20:1345230:No:BUY",
+      "strategy_id": "S20",
+      "market_title": "Will OpenAI’s market cap be between $500B and $750B at market close on IPO day b",
+      "predicted_prob": 0.96,
+      "outcome": 0,
+      "pnl": -0.05,
+      "brier_error": 0.9216,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1795989036.4445355
+    },
     {
       "id": "REFL-1795985597866",
       "trade_id": "S20:1283632:Yes:BUY",
@@ -2587,19 +2600,6 @@
       "root_cause": "Divergencia de mercado estándar",
       "actionable_rule": "Mantener monitorización habitual.",
       "created_at": 1794010365.7992778
-    },
-    {
-      "id": "REFL-1794010365777",
-      "trade_id": "S20:948391:Yes:BUY",
-      "strategy_id": "S20",
-      "market_title": "Will there be no Somaliland parliamentary election before 2027?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.05,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1794010365.7779002
     }
   ],
   "strategy_weights": {
@@ -2616,11 +2616,11 @@
   },
   "strategy_brier_scores": {
     "S20": {
-      "brier_score": 0.6993,
-      "win_rate": 24.3,
-      "trades_count": 564,
+      "brier_score": 0.6997,
+      "win_rate": 24.2,
+      "trades_count": 565,
       "kelly_multiplier": 0.4,
-      "reliability": 0.5162,
+      "reliability": 0.5168,
       "resolution": 0.0,
       "status": "REDUCED"
     },
