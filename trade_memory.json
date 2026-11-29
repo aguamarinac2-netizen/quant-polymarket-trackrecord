@@ -1,6 +1,19 @@
 {
-  "updated_at": 1795924502.6936505,
+  "updated_at": 1795925224.6320925,
   "reflections": [
+    {
+      "id": "REFL-1795924900267",
+      "trade_id": "S20:1267284:No:BUY",
+      "strategy_id": "S20",
+      "market_title": "Will Dreamcash launch a token by December 31, 2026?",
+      "predicted_prob": 0.96,
+      "outcome": 0,
+      "pnl": -0.1,
+      "brier_error": 0.9216,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1795924900.2673423
+    },
     {
       "id": "REFL-1795911241797",
       "trade_id": "S20:1287617:No:BUY",
@@ -2587,19 +2600,6 @@
       "root_cause": "Divergencia de mercado estándar",
       "actionable_rule": "Mantener monitorización habitual.",
       "created_at": 1793993099.297125
-    },
-    {
-      "id": "REFL-1793960535481",
-      "trade_id": "S12:1283624:Yes:BUY",
-      "strategy_id": "S12",
-      "market_title": "Will the Republican Party win the LA-05 House seat?",
-      "predicted_prob": 0.9,
-      "outcome": 0,
-      "pnl": -0.01,
-      "brier_error": 0.81,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1793960535.4816637
     }
   ],
   "strategy_weights": {
@@ -2616,11 +2616,11 @@
   },
   "strategy_brier_scores": {
     "S20": {
-      "brier_score": 0.6981,
+      "brier_score": 0.6985,
       "win_rate": 24.4,
-      "trades_count": 557,
+      "trades_count": 558,
       "kelly_multiplier": 0.4,
-      "reliability": 0.5144,
+      "reliability": 0.515,
       "resolution": 0.0,
       "status": "REDUCED"
     },
