@@ -1,6 +1,19 @@
 {
-  "updated_at": 1795910900.2028568,
+  "updated_at": 1795911750.58145,
   "reflections": [
+    {
+      "id": "REFL-1795911241797",
+      "trade_id": "S20:1287617:No:BUY",
+      "strategy_id": "S20",
+      "market_title": "Abstract FDV above $800M one day after launch?",
+      "predicted_prob": 0.96,
+      "outcome": 0,
+      "pnl": -0.06,
+      "brier_error": 0.9216,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1795911241.7971225
+    },
     {
       "id": "REFL-1795909328546",
       "trade_id": "S20:1286160:No:BUY",
@@ -2587,19 +2600,6 @@
       "root_cause": "Divergencia de mercado estándar",
       "actionable_rule": "Mantener monitorización habitual.",
       "created_at": 1793960535.4816637
-    },
-    {
-      "id": "REFL-1793960535270",
-      "trade_id": "S12:1283624:Yes:BUY",
-      "strategy_id": "S12",
-      "market_title": "Will the Republican Party win the LA-05 House seat?",
-      "predicted_prob": 0.9,
-      "outcome": 0,
-      "pnl": -0.01,
-      "brier_error": 0.81,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1793960535.2709277
     }
   ],
   "strategy_weights": {
@@ -2616,11 +2616,11 @@
   },
   "strategy_brier_scores": {
     "S20": {
-      "brier_score": 0.6977,
-      "win_rate": 24.5,
-      "trades_count": 556,
+      "brier_score": 0.6981,
+      "win_rate": 24.4,
+      "trades_count": 557,
       "kelly_multiplier": 0.4,
-      "reliability": 0.5138,
+      "reliability": 0.5144,
       "resolution": 0.0,
       "status": "REDUCED"
     },
