@@ -1,6 +1,19 @@
 {
-  "updated_at": 1795956109.103507,
+  "updated_at": 1795956713.0434005,
   "reflections": [
+    {
+      "id": "REFL-1795956460498",
+      "trade_id": "S20:706862:No:BUY",
+      "strategy_id": "S20",
+      "market_title": "Will Theo launch a token by December 31 2026?",
+      "predicted_prob": 0.96,
+      "outcome": 0,
+      "pnl": -0.03,
+      "brier_error": 0.9216,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1795956460.49856
+    },
     {
       "id": "REFL-1795956034768",
       "trade_id": "S20:1193094:No:BUY",
@@ -2587,19 +2600,6 @@
       "root_cause": "Divergencia de mercado estándar",
       "actionable_rule": "Mantener monitorización habitual.",
       "created_at": 1794010365.7533576
-    },
-    {
-      "id": "REFL-1794010360617",
-      "trade_id": "S20:718188:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "Will Abstract launch a token by December 31, 2026",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": 0.0,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1794010360.617941
     }
   ],
   "strategy_weights": {
@@ -2616,11 +2616,11 @@
   },
   "strategy_brier_scores": {
     "S20": {
-      "brier_score": 0.6985,
-      "win_rate": 24.4,
-      "trades_count": 562,
+      "brier_score": 0.6989,
+      "win_rate": 24.3,
+      "trades_count": 563,
       "kelly_multiplier": 0.4,
-      "reliability": 0.5149,
+      "reliability": 0.5156,
       "resolution": 0.0,
       "status": "REDUCED"
     },
