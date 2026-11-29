@@ -1,6 +1,19 @@
 {
-  "updated_at": 1795990010.2022467,
+  "updated_at": 1795990434.3759468,
   "reflections": [
+    {
+      "id": "REFL-1795990185409",
+      "trade_id": "S20:1345531:No:BUY",
+      "strategy_id": "S20",
+      "market_title": "Will Bitcoin reach $90,000 by December 31, 2026?",
+      "predicted_prob": 0.96,
+      "outcome": 0,
+      "pnl": -0.07,
+      "brier_error": 0.9216,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1795990185.4094622
+    },
     {
       "id": "REFL-1795989036444",
       "trade_id": "S20:1345230:No:BUY",
@@ -2587,19 +2600,6 @@
       "root_cause": "Divergencia de mercado estándar",
       "actionable_rule": "Mantener monitorización habitual.",
       "created_at": 1794033561.245721
-    },
-    {
-      "id": "REFL-1794010365799",
-      "trade_id": "S20:950123:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "Trump, Putin, and Zelensky seen together before 2027?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.03,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1794010365.7992778
     }
   ],
   "strategy_weights": {
@@ -2616,11 +2616,11 @@
   },
   "strategy_brier_scores": {
     "S20": {
-      "brier_score": 0.6997,
+      "brier_score": 0.7001,
       "win_rate": 24.2,
-      "trades_count": 565,
+      "trades_count": 566,
       "kelly_multiplier": 0.4,
-      "reliability": 0.5168,
+      "reliability": 0.5175,
       "resolution": 0.0,
       "status": "REDUCED"
     },
