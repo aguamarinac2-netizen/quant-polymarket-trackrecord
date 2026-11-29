@@ -1,6 +1,19 @@
 {
-  "updated_at": 1795992723.7564955,
+  "updated_at": 1795993144.740746,
   "reflections": [
+    {
+      "id": "REFL-1795992750044",
+      "trade_id": "S20:1328423:No:BUY",
+      "strategy_id": "S20",
+      "market_title": "Will MicroStrategy be margin called in 2026?",
+      "predicted_prob": 0.96,
+      "outcome": 0,
+      "pnl": -0.06,
+      "brier_error": 0.9216,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1795992750.0440254
+    },
     {
       "id": "REFL-1795990185409",
       "trade_id": "S20:1345531:No:BUY",
@@ -2587,19 +2600,6 @@
       "root_cause": "Divergencia de mercado estándar",
       "actionable_rule": "Mantener monitorización habitual.",
       "created_at": 1794040802.7891822
-    },
-    {
-      "id": "REFL-1794033561245",
-      "trade_id": "S20:732179:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "Felix Protocol FDV above $50M one day after launch?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.03,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1794033561.245721
     }
   ],
   "strategy_weights": {
@@ -2616,11 +2616,11 @@
   },
   "strategy_brier_scores": {
     "S20": {
-      "brier_score": 0.7001,
+      "brier_score": 0.7005,
       "win_rate": 24.2,
-      "trades_count": 566,
+      "trades_count": 567,
       "kelly_multiplier": 0.4,
-      "reliability": 0.5175,
+      "reliability": 0.5181,
       "resolution": 0.0,
       "status": "REDUCED"
     },
