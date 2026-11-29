@@ -1,6 +1,19 @@
 {
-  "updated_at": 1795930823.0873077,
+  "updated_at": 1795931545.7449198,
   "reflections": [
+    {
+      "id": "REFL-1795931001944",
+      "trade_id": "S20:692300:No:BUY",
+      "strategy_id": "S20",
+      "market_title": "Will Marco Rubio announce a presidential run before 2027?",
+      "predicted_prob": 0.96,
+      "outcome": 0,
+      "pnl": -0.01,
+      "brier_error": 0.9216,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1795931001.9441884
+    },
     {
       "id": "REFL-1795924900267",
       "trade_id": "S20:1267284:No:BUY",
@@ -2587,19 +2600,6 @@
       "root_cause": "Divergencia de mercado estándar",
       "actionable_rule": "Mantener monitorización habitual.",
       "created_at": 1793993099.451194
-    },
-    {
-      "id": "REFL-1793993099297",
-      "trade_id": "S12:1281084:Yes:BUY",
-      "strategy_id": "S12",
-      "market_title": "Will the Republican Party win the CA-23 House seat?",
-      "predicted_prob": 0.9,
-      "outcome": 0,
-      "pnl": -0.68,
-      "brier_error": 0.81,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1793993099.297125
     }
   ],
   "strategy_weights": {
@@ -2616,11 +2616,11 @@
   },
   "strategy_brier_scores": {
     "S20": {
-      "brier_score": 0.6985,
-      "win_rate": 24.4,
-      "trades_count": 558,
+      "brier_score": 0.6989,
+      "win_rate": 24.3,
+      "trades_count": 559,
       "kelly_multiplier": 0.4,
-      "reliability": 0.515,
+      "reliability": 0.5156,
       "resolution": 0.0,
       "status": "REDUCED"
     },
