@@ -1,6 +1,19 @@
 {
-  "updated_at": 1796003034.1343472,
+  "updated_at": 1796003517.9772367,
   "reflections": [
+    {
+      "id": "REFL-1796003400419",
+      "trade_id": "S20:1038880:No:BUY",
+      "strategy_id": "S20",
+      "market_title": "Will Exponent launch a token by December 31, 2026?",
+      "predicted_prob": 0.96,
+      "outcome": 0,
+      "pnl": -0.01,
+      "brier_error": 0.9216,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1796003400.419028
+    },
     {
       "id": "REFL-1795992750044",
       "trade_id": "S20:1328423:No:BUY",
@@ -2587,19 +2600,6 @@
       "root_cause": "Divergencia de mercado estándar",
       "actionable_rule": "Mantener monitorización habitual.",
       "created_at": 1794043068.2525656
-    },
-    {
-      "id": "REFL-1794040802789",
-      "trade_id": "S20:665274:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "Will Donald Trump visit India in 2026?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.06,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1794040802.7891822
     }
   ],
   "strategy_weights": {
@@ -2616,11 +2616,11 @@
   },
   "strategy_brier_scores": {
     "S20": {
-      "brier_score": 0.7005,
-      "win_rate": 24.2,
-      "trades_count": 567,
+      "brier_score": 0.7009,
+      "win_rate": 24.1,
+      "trades_count": 568,
       "kelly_multiplier": 0.4,
-      "reliability": 0.5181,
+      "reliability": 0.5187,
       "resolution": 0.0,
       "status": "REDUCED"
     },
