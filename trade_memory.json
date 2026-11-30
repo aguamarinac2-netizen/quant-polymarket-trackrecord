@@ -1,6 +1,19 @@
 {
-  "updated_at": 1796040982.0703437,
+  "updated_at": 1796041287.26493,
   "reflections": [
+    {
+      "id": "REFL-1796041240834",
+      "trade_id": "S20:690692:No:BUY",
+      "strategy_id": "S20",
+      "market_title": "Will Pacifica launch a token by December 31 2026?",
+      "predicted_prob": 0.96,
+      "outcome": 0,
+      "pnl": -0.08,
+      "brier_error": 0.9216,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1796041240.8343432
+    },
     {
       "id": "REFL-1796003400419",
       "trade_id": "S20:1038880:No:BUY",
@@ -2587,19 +2600,6 @@
       "root_cause": "Divergencia de mercado estándar",
       "actionable_rule": "Mantener monitorización habitual.",
       "created_at": 1794067757.0337617
-    },
-    {
-      "id": "REFL-1794043068252",
-      "trade_id": "S20:951218:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "Solana all time high by December 31, 2026?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.01,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1794043068.2525656
     }
   ],
   "strategy_weights": {
@@ -2616,11 +2616,11 @@
   },
   "strategy_brier_scores": {
     "S20": {
-      "brier_score": 0.6997,
-      "win_rate": 24.3,
-      "trades_count": 569,
+      "brier_score": 0.7001,
+      "win_rate": 24.2,
+      "trades_count": 570,
       "kelly_multiplier": 0.4,
-      "reliability": 0.5168,
+      "reliability": 0.5174,
       "resolution": 0.0,
       "status": "REDUCED"
     },
