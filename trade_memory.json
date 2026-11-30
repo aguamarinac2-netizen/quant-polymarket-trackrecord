@@ -1,6 +1,19 @@
 {
-  "updated_at": 1796041287.26493,
+  "updated_at": 1796041891.0543742,
   "reflections": [
+    {
+      "id": "REFL-1796041885961",
+      "trade_id": "S20:1345231:No:BUY",
+      "strategy_id": "S20",
+      "market_title": "Will OpenAI’s market cap be between $750B and $1T at market close on IPO day by ",
+      "predicted_prob": 0.96,
+      "outcome": 0,
+      "pnl": -0.09,
+      "brier_error": 0.9216,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1796041885.961603
+    },
     {
       "id": "REFL-1796041240834",
       "trade_id": "S20:690692:No:BUY",
@@ -2587,19 +2600,6 @@
       "root_cause": "Divergencia de mercado estándar",
       "actionable_rule": "Mantener monitorización habitual.",
       "created_at": 1794081886.0213592
-    },
-    {
-      "id": "REFL-1794067757033",
-      "trade_id": "S20:561996:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "Will Tucker Carlson win the 2028 Republican presidential nomination?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.07,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1794067757.0337617
     }
   ],
   "strategy_weights": {
@@ -2616,11 +2616,11 @@
   },
   "strategy_brier_scores": {
     "S20": {
-      "brier_score": 0.7001,
+      "brier_score": 0.7005,
       "win_rate": 24.2,
-      "trades_count": 570,
+      "trades_count": 571,
       "kelly_multiplier": 0.4,
-      "reliability": 0.5174,
+      "reliability": 0.518,
       "resolution": 0.0,
       "status": "REDUCED"
     },
