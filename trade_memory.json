@@ -1,6 +1,32 @@
 {
-  "updated_at": 1796131331.0148919,
+  "updated_at": 1796132239.0019467,
   "reflections": [
+    {
+      "id": "REFL-1796132118406",
+      "trade_id": "S20:802374:No:BUY",
+      "strategy_id": "S20",
+      "market_title": "Pedro Sánchez out as PM of Spain by December 31, 2026?",
+      "predicted_prob": 0.96,
+      "outcome": 0,
+      "pnl": -0.6,
+      "brier_error": 0.9216,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1796132118.4066594
+    },
+    {
+      "id": "REFL-1796131392312",
+      "trade_id": "S20:1236870:No:BUY",
+      "strategy_id": "S20",
+      "market_title": "Will Canada’s 2026 inflation be between 3.5% and 3.9%?",
+      "predicted_prob": 0.96,
+      "outcome": 0,
+      "pnl": -0.84,
+      "brier_error": 0.9216,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1796131392.3129377
+    },
     {
       "id": "REFL-1796130423502",
       "trade_id": "S20:1287618:No:BUY",
@@ -2574,32 +2600,6 @@
       "root_cause": "Divergencia de mercado estándar",
       "actionable_rule": "Mantener monitorización habitual.",
       "created_at": 1794183167.6592968
-    },
-    {
-      "id": "REFL-1794183167630",
-      "trade_id": "S20:994794:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "Will Trump endorse JD Vance for president before 2027?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": 0.0,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1794183167.6305032
-    },
-    {
-      "id": "REFL-1794183162433",
-      "trade_id": "S20:677356:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "Will India strike Pakistan by December 31, 2026?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.23,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1794183162.4332561
     }
   ],
   "strategy_weights": {
@@ -2616,11 +2616,11 @@
   },
   "strategy_brier_scores": {
     "S20": {
-      "brier_score": 0.7012,
-      "win_rate": 24.1,
-      "trades_count": 581,
+      "brier_score": 0.7019,
+      "win_rate": 24.0,
+      "trades_count": 583,
       "kelly_multiplier": 0.4,
-      "reliability": 0.519,
+      "reliability": 0.5202,
       "resolution": 0.0,
       "status": "REDUCED"
     },
