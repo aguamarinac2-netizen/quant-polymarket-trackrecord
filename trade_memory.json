@@ -1,6 +1,19 @@
 {
-  "updated_at": 1796162956.71422,
+  "updated_at": 1796163678.8691952,
   "reflections": [
+    {
+      "id": "REFL-1796162991736",
+      "trade_id": "S20:1323315:No:BUY",
+      "strategy_id": "S20",
+      "market_title": "Will the US federal government take a stake in Anduril Industries, Inc.?",
+      "predicted_prob": 0.96,
+      "outcome": 0,
+      "pnl": -0.05,
+      "brier_error": 0.9216,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1796162991.7364585
+    },
     {
       "id": "REFL-1796158938431",
       "trade_id": "S12:1125409:Yes:BUY",
@@ -2587,19 +2600,6 @@
       "root_cause": "Divergencia de mercado estándar",
       "actionable_rule": "Mantener monitorización habitual.",
       "created_at": 1794183172.8868296
-    },
-    {
-      "id": "REFL-1794183172864",
-      "trade_id": "S20:1028588:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "Pacifica FDV above $300M one day after launch?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.04,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1794183172.8648405
     }
   ],
   "strategy_weights": {
@@ -2616,11 +2616,11 @@
   },
   "strategy_brier_scores": {
     "S20": {
-      "brier_score": 0.7015,
-      "win_rate": 24.1,
-      "trades_count": 586,
+      "brier_score": 0.7019,
+      "win_rate": 24.0,
+      "trades_count": 587,
       "kelly_multiplier": 0.4,
-      "reliability": 0.5195,
+      "reliability": 0.5201,
       "resolution": 0.0,
       "status": "REDUCED"
     },
