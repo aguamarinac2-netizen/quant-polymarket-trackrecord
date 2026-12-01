@@ -1,6 +1,19 @@
 {
-  "updated_at": 1796116920.293134,
+  "updated_at": 1796117765.0043366,
   "reflections": [
+    {
+      "id": "REFL-1796117698340",
+      "trade_id": "S20:682708:Yes:BUY",
+      "strategy_id": "S20",
+      "market_title": "Will Gadi Eizenkot be the next Prime Minister of Israel?",
+      "predicted_prob": 0.98,
+      "outcome": 0,
+      "pnl": -0.57,
+      "brier_error": 0.9604,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1796117698.340569
+    },
     {
       "id": "REFL-1796113251086",
       "trade_id": "S20:1356656:Yes:BUY",
@@ -2587,19 +2600,6 @@
       "root_cause": "Divergencia de mercado estándar",
       "actionable_rule": "Mantener monitorización habitual.",
       "created_at": 1794151432.647365
-    },
-    {
-      "id": "REFL-1794143035439",
-      "trade_id": "S20:665270:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "Will Donald Trump visit Taiwan in 2026?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.06,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1794143035.4393492
     }
   ],
   "strategy_weights": {
@@ -2616,11 +2616,11 @@
   },
   "strategy_brier_scores": {
     "S20": {
-      "brier_score": 0.7,
+      "brier_score": 0.7004,
       "win_rate": 24.2,
-      "trades_count": 578,
+      "trades_count": 579,
       "kelly_multiplier": 0.4,
-      "reliability": 0.5172,
+      "reliability": 0.5178,
       "resolution": 0.0,
       "status": "REDUCED"
     },
