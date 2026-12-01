@@ -1,6 +1,19 @@
 {
-  "updated_at": 1796158371.5370393,
+  "updated_at": 1796158431.5649798,
   "reflections": [
+    {
+      "id": "REFL-1796158403602",
+      "trade_id": "S20:1180211:No:BUY",
+      "strategy_id": "S20",
+      "market_title": "Will Trump flip the bird again in 2026?",
+      "predicted_prob": 0.96,
+      "outcome": 0,
+      "pnl": -0.01,
+      "brier_error": 0.9216,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1796158403.6027734
+    },
     {
       "id": "REFL-1796137381984",
       "trade_id": "S20:1296005:No:BUY",
@@ -2587,19 +2600,6 @@
       "root_cause": "Divergencia de mercado estándar",
       "actionable_rule": "Mantener monitorización habitual.",
       "created_at": 1794183172.842836
-    },
-    {
-      "id": "REFL-1794183167681",
-      "trade_id": "S20:999108:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "ECB rate cut in 2026?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.05,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1794183167.681897
     }
   ],
   "strategy_weights": {
@@ -2616,11 +2616,11 @@
   },
   "strategy_brier_scores": {
     "S20": {
-      "brier_score": 0.7023,
-      "win_rate": 24.0,
-      "trades_count": 584,
+      "brier_score": 0.7027,
+      "win_rate": 23.9,
+      "trades_count": 585,
       "kelly_multiplier": 0.4,
-      "reliability": 0.5208,
+      "reliability": 0.5214,
       "resolution": 0.0,
       "status": "REDUCED"
     },
