@@ -1,6 +1,19 @@
 {
-  "updated_at": 1796112457.1643963,
+  "updated_at": 1796113251.1212003,
   "reflections": [
+    {
+      "id": "REFL-1796113251086",
+      "trade_id": "S20:1356656:Yes:BUY",
+      "strategy_id": "S20",
+      "market_title": "Variational FDV above $300M one day after launch?",
+      "predicted_prob": 0.96,
+      "outcome": 0,
+      "pnl": -0.05,
+      "brier_error": 0.9216,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1796113251.0864854
+    },
     {
       "id": "REFL-1796103810964",
       "trade_id": "S20:1323083:No:BUY",
@@ -2587,19 +2600,6 @@
       "root_cause": "Divergencia de mercado estándar",
       "actionable_rule": "Mantener monitorización habitual.",
       "created_at": 1794143035.4393492
-    },
-    {
-      "id": "REFL-1794120471744",
-      "trade_id": "S20:704246:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "Ventuals FDV above $300M one day after launch?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.04,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1794120471.7442732
     }
   ],
   "strategy_weights": {
@@ -2616,11 +2616,11 @@
   },
   "strategy_brier_scores": {
     "S20": {
-      "brier_score": 0.6996,
-      "win_rate": 24.3,
-      "trades_count": 577,
+      "brier_score": 0.7,
+      "win_rate": 24.2,
+      "trades_count": 578,
       "kelly_multiplier": 0.4,
-      "reliability": 0.5166,
+      "reliability": 0.5172,
       "resolution": 0.0,
       "status": "REDUCED"
     },
