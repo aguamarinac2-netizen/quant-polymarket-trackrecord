@@ -1,6 +1,19 @@
 {
-  "updated_at": 1796083588.1503592,
+  "updated_at": 1796084374.5101097,
   "reflections": [
+    {
+      "id": "REFL-1796083789022",
+      "trade_id": "S20:1296001:Yes:BUY",
+      "strategy_id": "S20",
+      "market_title": "Will August be the best month for Bitcoin in 2026?",
+      "predicted_prob": 0.96,
+      "outcome": 0,
+      "pnl": -0.2,
+      "brier_error": 0.9216,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1796083789.0229273
+    },
     {
       "id": "REFL-1796083085737",
       "trade_id": "S20:690631:No:BUY",
@@ -2587,19 +2600,6 @@
       "root_cause": "Divergencia de mercado estándar",
       "actionable_rule": "Mantener monitorización habitual.",
       "created_at": 1794116222.8811371
-    },
-    {
-      "id": "REFL-1794099785001",
-      "trade_id": "S20:907687:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "Will the Republican Party hold exactly 22 or 23 governorships after the 2026 mid",
-      "predicted_prob": 0.98,
-      "outcome": 0,
-      "pnl": -1.94,
-      "brier_error": 0.9604,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1794099785.001054
     }
   ],
   "strategy_weights": {
@@ -2616,11 +2616,11 @@
   },
   "strategy_brier_scores": {
     "S20": {
-      "brier_score": 0.7,
+      "brier_score": 0.7004,
       "win_rate": 24.2,
-      "trades_count": 574,
+      "trades_count": 575,
       "kelly_multiplier": 0.4,
-      "reliability": 0.5173,
+      "reliability": 0.5179,
       "resolution": 0.0,
       "status": "REDUCED"
     },
