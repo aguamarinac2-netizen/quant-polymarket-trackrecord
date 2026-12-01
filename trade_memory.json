@@ -1,6 +1,19 @@
 {
-  "updated_at": 1796136768.9359047,
+  "updated_at": 1796137610.8224835,
   "reflections": [
+    {
+      "id": "REFL-1796137381984",
+      "trade_id": "S20:1296005:No:BUY",
+      "strategy_id": "S20",
+      "market_title": "Will December be the best month for Bitcoin in 2026?",
+      "predicted_prob": 0.96,
+      "outcome": 0,
+      "pnl": -0.19,
+      "brier_error": 0.9216,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1796137381.9843585
+    },
     {
       "id": "REFL-1796132118406",
       "trade_id": "S20:802374:No:BUY",
@@ -2587,19 +2600,6 @@
       "root_cause": "Divergencia de mercado estándar",
       "actionable_rule": "Mantener monitorización habitual.",
       "created_at": 1794183167.681897
-    },
-    {
-      "id": "REFL-1794183167659",
-      "trade_id": "S20:994803:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "Will Trump endorse any candidate for President before 2027?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.05,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1794183167.6592968
     }
   ],
   "strategy_weights": {
@@ -2616,11 +2616,11 @@
   },
   "strategy_brier_scores": {
     "S20": {
-      "brier_score": 0.7019,
+      "brier_score": 0.7023,
       "win_rate": 24.0,
-      "trades_count": 583,
+      "trades_count": 584,
       "kelly_multiplier": 0.4,
-      "reliability": 0.5202,
+      "reliability": 0.5208,
       "resolution": 0.0,
       "status": "REDUCED"
     },
