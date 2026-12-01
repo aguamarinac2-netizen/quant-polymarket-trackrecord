@@ -1,6 +1,19 @@
 {
-  "updated_at": 1796158431.5649798,
+  "updated_at": 1796159215.2391446,
   "reflections": [
+    {
+      "id": "REFL-1796158938431",
+      "trade_id": "S12:1125409:Yes:BUY",
+      "strategy_id": "S12",
+      "market_title": "Will S&P 500 (SPX) close over $6,000 on the final trading day of December 2026?",
+      "predicted_prob": 0.9,
+      "outcome": 0,
+      "pnl": -2.84,
+      "brier_error": 0.81,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1796158938.4316125
+    },
     {
       "id": "REFL-1796158403602",
       "trade_id": "S20:1180211:No:BUY",
@@ -2587,19 +2600,6 @@
       "root_cause": "Divergencia de mercado estándar",
       "actionable_rule": "Mantener monitorización habitual.",
       "created_at": 1794183172.8648405
-    },
-    {
-      "id": "REFL-1794183172842",
-      "trade_id": "S20:1007579:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "Will Russia capture Sumy by March 31, 2027?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.0,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1794183172.842836
     }
   ],
   "strategy_weights": {
@@ -2634,11 +2634,11 @@
       "status": "REDUCED"
     },
     "S12": {
-      "brier_score": 0.4178,
-      "win_rate": 49.0,
-      "trades_count": 306,
+      "brier_score": 0.4191,
+      "win_rate": 48.9,
+      "trades_count": 307,
       "kelly_multiplier": 0.4,
-      "reliability": 0.1679,
+      "reliability": 0.1693,
       "resolution": 0.0,
       "status": "REDUCED"
     },
