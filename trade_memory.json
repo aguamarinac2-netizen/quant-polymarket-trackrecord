@@ -1,6 +1,19 @@
 {
-  "updated_at": 1796129518.9349892,
+  "updated_at": 1796130424.5985103,
   "reflections": [
+    {
+      "id": "REFL-1796130423502",
+      "trade_id": "S20:1287618:No:BUY",
+      "strategy_id": "S20",
+      "market_title": "Abstract FDV above $1B one day after launch?",
+      "predicted_prob": 0.96,
+      "outcome": 0,
+      "pnl": -0.0,
+      "brier_error": 0.9216,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1796130423.5027807
+    },
     {
       "id": "REFL-1796118635093",
       "trade_id": "S20:701726:No:BUY",
@@ -2587,19 +2600,6 @@
       "root_cause": "Divergencia de mercado estándar",
       "actionable_rule": "Mantener monitorización habitual.",
       "created_at": 1794183162.4332561
-    },
-    {
-      "id": "REFL-1794183162406",
-      "trade_id": "S20:667026:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "Will Mamdani raise the minimum wage to $30 before 2027?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.06,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1794183162.4066105
     }
   ],
   "strategy_weights": {
@@ -2616,11 +2616,11 @@
   },
   "strategy_brier_scores": {
     "S20": {
-      "brier_score": 0.7008,
+      "brier_score": 0.7012,
       "win_rate": 24.1,
-      "trades_count": 580,
+      "trades_count": 581,
       "kelly_multiplier": 0.4,
-      "reliability": 0.5184,
+      "reliability": 0.519,
       "resolution": 0.0,
       "status": "REDUCED"
     },
