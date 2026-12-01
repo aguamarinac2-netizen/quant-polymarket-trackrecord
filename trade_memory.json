@@ -1,6 +1,19 @@
 {
-  "updated_at": 1796117825.037029,
+  "updated_at": 1796118669.0701802,
   "reflections": [
+    {
+      "id": "REFL-1796118635093",
+      "trade_id": "S20:701726:No:BUY",
+      "strategy_id": "S20",
+      "market_title": "Will Hyperliquid reach $100 by December 31, 2026?",
+      "predicted_prob": 0.96,
+      "outcome": 0,
+      "pnl": -0.18,
+      "brier_error": 0.9216,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1796118635.0931456
+    },
     {
       "id": "REFL-1796117698340",
       "trade_id": "S20:682708:Yes:BUY",
@@ -2587,19 +2600,6 @@
       "root_cause": "Divergencia de mercado estándar",
       "actionable_rule": "Mantener monitorización habitual.",
       "created_at": 1794183162.4066105
-    },
-    {
-      "id": "REFL-1794151432647",
-      "trade_id": "S20:705808:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "Reya FDV above $200M one day after launch?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.07,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1794151432.647365
     }
   ],
   "strategy_weights": {
@@ -2616,11 +2616,11 @@
   },
   "strategy_brier_scores": {
     "S20": {
-      "brier_score": 0.7004,
-      "win_rate": 24.2,
-      "trades_count": 579,
+      "brier_score": 0.7008,
+      "win_rate": 24.1,
+      "trades_count": 580,
       "kelly_multiplier": 0.4,
-      "reliability": 0.5178,
+      "reliability": 0.5184,
       "resolution": 0.0,
       "status": "REDUCED"
     },
