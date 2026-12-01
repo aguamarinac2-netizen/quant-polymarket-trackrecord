@@ -1,6 +1,19 @@
 {
-  "updated_at": 1796082682.7328327,
+  "updated_at": 1796083468.0242047,
   "reflections": [
+    {
+      "id": "REFL-1796083085737",
+      "trade_id": "S20:690631:No:BUY",
+      "strategy_id": "S20",
+      "market_title": "Will Ostium launch a token by December 31, 2026?",
+      "predicted_prob": 0.96,
+      "outcome": 0,
+      "pnl": -0.11,
+      "brier_error": 0.9216,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1796083085.7375276
+    },
     {
       "id": "REFL-1796046075411",
       "trade_id": "S20:1346523:No:BUY",
@@ -2587,19 +2600,6 @@
       "root_cause": "Divergencia de mercado estándar",
       "actionable_rule": "Mantener monitorización habitual.",
       "created_at": 1794099785.001054
-    },
-    {
-      "id": "REFL-1794088321296",
-      "trade_id": "S12:1279604:Yes:BUY",
-      "strategy_id": "S12",
-      "market_title": "Will the Republican Party win the AK-AL House seat?",
-      "predicted_prob": 0.9,
-      "outcome": 0,
-      "pnl": -0.13,
-      "brier_error": 0.81,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1794088321.2962387
     }
   ],
   "strategy_weights": {
@@ -2616,11 +2616,11 @@
   },
   "strategy_brier_scores": {
     "S20": {
-      "brier_score": 0.6996,
-      "win_rate": 24.3,
-      "trades_count": 573,
+      "brier_score": 0.7,
+      "win_rate": 24.2,
+      "trades_count": 574,
       "kelly_multiplier": 0.4,
-      "reliability": 0.5167,
+      "reliability": 0.5173,
       "resolution": 0.0,
       "status": "REDUCED"
     },
