@@ -1,6 +1,19 @@
 {
-  "updated_at": 1796103482.4776273,
+  "updated_at": 1796104204.0517426,
   "reflections": [
+    {
+      "id": "REFL-1796103810964",
+      "trade_id": "S20:1323083:No:BUY",
+      "strategy_id": "S20",
+      "market_title": "Will Hezbollah disarm by December 31?",
+      "predicted_prob": 0.96,
+      "outcome": 0,
+      "pnl": -0.04,
+      "brier_error": 0.9216,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1796103810.964247
+    },
     {
       "id": "REFL-1796083789022",
       "trade_id": "S20:1296001:Yes:BUY",
@@ -2587,19 +2600,6 @@
       "root_cause": "Divergencia de mercado estándar",
       "actionable_rule": "Mantener monitorización habitual.",
       "created_at": 1794120471.7442732
-    },
-    {
-      "id": "REFL-1794116222881",
-      "trade_id": "S20:701571:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "Will Solana reach $200 by December 31, 2026?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.04,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1794116222.8811371
     }
   ],
   "strategy_weights": {
@@ -2616,11 +2616,11 @@
   },
   "strategy_brier_scores": {
     "S20": {
-      "brier_score": 0.6992,
+      "brier_score": 0.6996,
       "win_rate": 24.3,
-      "trades_count": 576,
+      "trades_count": 577,
       "kelly_multiplier": 0.4,
-      "reliability": 0.516,
+      "reliability": 0.5166,
       "resolution": 0.0,
       "status": "REDUCED"
     },
