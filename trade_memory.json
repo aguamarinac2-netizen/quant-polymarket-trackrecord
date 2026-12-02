@@ -1,6 +1,19 @@
 {
-  "updated_at": 1796192722.7323225,
+  "updated_at": 1796193450.2693093,
   "reflections": [
+    {
+      "id": "REFL-1796193156278",
+      "trade_id": "S20:1295977:No:BUY",
+      "strategy_id": "S20",
+      "market_title": "Will OpenAI announce a clip-on device for clothing in 2026?",
+      "predicted_prob": 0.96,
+      "outcome": 0,
+      "pnl": -0.07,
+      "brier_error": 0.9216,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1796193156.279006
+    },
     {
       "id": "REFL-1796176524166",
       "trade_id": "S20:1287620:No:BUY",
@@ -2587,19 +2600,6 @@
       "root_cause": "Divergencia de mercado estándar",
       "actionable_rule": "Mantener monitorización habitual.",
       "created_at": 1794206366.059757
-    },
-    {
-      "id": "REFL-1794196833989",
-      "trade_id": "S20:561230:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "Will Gavin Newsom win the 2028 US Presidential Election?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.15,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1794196833.9898171
     }
   ],
   "strategy_weights": {
@@ -2616,11 +2616,11 @@
   },
   "strategy_brier_scores": {
     "S20": {
-      "brier_score": 0.701,
+      "brier_score": 0.7014,
       "win_rate": 24.1,
-      "trades_count": 589,
+      "trades_count": 590,
       "kelly_multiplier": 0.4,
-      "reliability": 0.5189,
+      "reliability": 0.5195,
       "resolution": 0.0,
       "status": "REDUCED"
     },
