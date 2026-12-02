@@ -1,6 +1,19 @@
 {
-  "updated_at": 1796176492.1442041,
+  "updated_at": 1796177217.0365384,
   "reflections": [
+    {
+      "id": "REFL-1796176524166",
+      "trade_id": "S20:1287620:No:BUY",
+      "strategy_id": "S20",
+      "market_title": "Abstract FDV above $2B one day after launch?",
+      "predicted_prob": 0.96,
+      "outcome": 0,
+      "pnl": -0.09,
+      "brier_error": 0.9216,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1796176524.166553
+    },
     {
       "id": "REFL-1796162991736",
       "trade_id": "S20:1323315:No:BUY",
@@ -2587,19 +2600,6 @@
       "root_cause": "Divergencia de mercado estándar",
       "actionable_rule": "Mantener monitorización habitual.",
       "created_at": 1794196833.9898171
-    },
-    {
-      "id": "REFL-1794183172886",
-      "trade_id": "S20:1046969:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "Tim Walz charged by December 31, 2026?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.01,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1794183172.8868296
     }
   ],
   "strategy_weights": {
@@ -2616,11 +2616,11 @@
   },
   "strategy_brier_scores": {
     "S20": {
-      "brier_score": 0.7007,
+      "brier_score": 0.701,
       "win_rate": 24.1,
-      "trades_count": 588,
+      "trades_count": 589,
       "kelly_multiplier": 0.4,
-      "reliability": 0.5183,
+      "reliability": 0.5189,
       "resolution": 0.0,
       "status": "REDUCED"
     },
