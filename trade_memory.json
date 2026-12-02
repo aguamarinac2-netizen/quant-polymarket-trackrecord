@@ -1,6 +1,19 @@
 {
-  "updated_at": 1796227661.2050195,
+  "updated_at": 1796227969.1425424,
   "reflections": [
+    {
+      "id": "REFL-1796227969117",
+      "trade_id": "S20:1349159:No:BUY",
+      "strategy_id": "S20",
+      "market_title": "Will New England Revolution win the 2026 MLS Cup?",
+      "predicted_prob": 0.96,
+      "outcome": 0,
+      "pnl": -0.09,
+      "brier_error": 0.9216,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1796227969.1179473
+    },
     {
       "id": "REFL-1796193156278",
       "trade_id": "S20:1295977:No:BUY",
@@ -2587,19 +2600,6 @@
       "root_cause": "Divergencia de mercado estándar",
       "actionable_rule": "Mantener monitorización habitual.",
       "created_at": 1794213609.288907
-    },
-    {
-      "id": "REFL-1794206366059",
-      "trade_id": "S20:666818:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "U.S. agrees to a new trade deal with \"India\" before 2027?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.02,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1794206366.059757
     }
   ],
   "strategy_weights": {
@@ -2616,11 +2616,11 @@
   },
   "strategy_brier_scores": {
     "S20": {
-      "brier_score": 0.6979,
-      "win_rate": 24.5,
-      "trades_count": 593,
+      "brier_score": 0.6982,
+      "win_rate": 24.4,
+      "trades_count": 594,
       "kelly_multiplier": 0.4,
-      "reliability": 0.5139,
+      "reliability": 0.5145,
       "resolution": 0.0,
       "status": "REDUCED"
     },
