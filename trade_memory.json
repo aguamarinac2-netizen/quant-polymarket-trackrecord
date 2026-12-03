@@ -1,6 +1,19 @@
 {
-  "updated_at": 1796269028.9440982,
+  "updated_at": 1796269550.5412555,
   "reflections": [
+    {
+      "id": "REFL-1796269550517",
+      "trade_id": "S20:1349170:No:BUY",
+      "strategy_id": "S20",
+      "market_title": "Will St. Louis City SC win the 2026 MLS Cup?",
+      "predicted_prob": 0.96,
+      "outcome": 0,
+      "pnl": -0.67,
+      "brier_error": 0.9216,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1796269550.5176313
+    },
     {
       "id": "REFL-1796263187030",
       "trade_id": "S20:1349163:No:BUY",
@@ -2587,19 +2600,6 @@
       "root_cause": "Divergencia de mercado estándar",
       "actionable_rule": "Mantener monitorización habitual.",
       "created_at": 1794308033.6660612
-    },
-    {
-      "id": "REFL-1794292285737",
-      "trade_id": "S20:920407:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "Variational FDV above $5B one day after launch?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.05,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1794292285.7373319
     }
   ],
   "strategy_weights": {
@@ -2616,11 +2616,11 @@
   },
   "strategy_brier_scores": {
     "S20": {
-      "brier_score": 0.7001,
+      "brier_score": 0.7005,
       "win_rate": 24.2,
-      "trades_count": 599,
+      "trades_count": 600,
       "kelly_multiplier": 0.4,
-      "reliability": 0.5174,
+      "reliability": 0.518,
       "resolution": 0.0,
       "status": "REDUCED"
     },
