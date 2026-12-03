@@ -1,6 +1,19 @@
 {
-  "updated_at": 1796257304.0317602,
+  "updated_at": 1796257805.9133902,
   "reflections": [
+    {
+      "id": "REFL-1796257805892",
+      "trade_id": "S20:1349167:No:BUY",
+      "strategy_id": "S20",
+      "market_title": "Will San Jose Earthquakes win the 2026 MLS Cup?",
+      "predicted_prob": 0.96,
+      "outcome": 0,
+      "pnl": 0.0,
+      "brier_error": 0.9216,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1796257805.8926518
+    },
     {
       "id": "REFL-1796255892935",
       "trade_id": "S20:1183503:No:BUY",
@@ -2587,19 +2600,6 @@
       "root_cause": "Divergencia de mercado estándar",
       "actionable_rule": "Mantener monitorización habitual.",
       "created_at": 1794289027.5636106
-    },
-    {
-      "id": "REFL-1794276335279",
-      "trade_id": "S20:680951:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "Will inflation reach more than 5% in 2026?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.06,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1794276335.279051
     }
   ],
   "strategy_weights": {
@@ -2616,11 +2616,11 @@
   },
   "strategy_brier_scores": {
     "S20": {
-      "brier_score": 0.6994,
-      "win_rate": 24.3,
-      "trades_count": 597,
+      "brier_score": 0.6997,
+      "win_rate": 24.2,
+      "trades_count": 598,
       "kelly_multiplier": 0.4,
-      "reliability": 0.5163,
+      "reliability": 0.5168,
       "resolution": 0.0,
       "status": "REDUCED"
     },
