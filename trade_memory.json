@@ -1,6 +1,19 @@
 {
-  "updated_at": 1796328409.725194,
+  "updated_at": 1796329192.1743348,
   "reflections": [
+    {
+      "id": "REFL-1796328669509",
+      "trade_id": "S20:1250463:No:BUY",
+      "strategy_id": "S20",
+      "market_title": "Will South African inflation be between 4.4% and 4.7% in 2026?",
+      "predicted_prob": 0.96,
+      "outcome": 0,
+      "pnl": -0.09,
+      "brier_error": 0.9216,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1796328669.509543
+    },
     {
       "id": "REFL-1796317144714",
       "trade_id": "S12:1060714:Yes:BUY",
@@ -2587,19 +2600,6 @@
       "root_cause": "Divergencia de mercado estándar",
       "actionable_rule": "Mantener monitorización habitual.",
       "created_at": 1794355971.3254807
-    },
-    {
-      "id": "REFL-1794355966098",
-      "trade_id": "S20:559694:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "Will Ro Khanna win the 2028 Democratic presidential nomination?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.0,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1794355966.098594
     }
   ],
   "strategy_weights": {
@@ -2616,11 +2616,11 @@
   },
   "strategy_brier_scores": {
     "S20": {
-      "brier_score": 0.6977,
-      "win_rate": 24.5,
-      "trades_count": 605,
+      "brier_score": 0.6981,
+      "win_rate": 24.4,
+      "trades_count": 606,
       "kelly_multiplier": 0.4,
-      "reliability": 0.5137,
+      "reliability": 0.5143,
       "resolution": 0.0,
       "status": "REDUCED"
     },
