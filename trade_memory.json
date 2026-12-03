@@ -1,6 +1,32 @@
 {
-  "updated_at": 1796316770.487567,
+  "updated_at": 1796317437.7405567,
   "reflections": [
+    {
+      "id": "REFL-1796317144714",
+      "trade_id": "S12:1060714:Yes:BUY",
+      "strategy_id": "S12",
+      "market_title": "Nothing Ever Happens: 2026",
+      "predicted_prob": 0.9,
+      "outcome": 0,
+      "pnl": -0.02,
+      "brier_error": 0.81,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1796317144.7146487
+    },
+    {
+      "id": "REFL-1796317144537",
+      "trade_id": "S12:1060714:Yes:BUY",
+      "strategy_id": "S12",
+      "market_title": "Nothing Ever Happens: 2026",
+      "predicted_prob": 0.9,
+      "outcome": 0,
+      "pnl": -0.02,
+      "brier_error": 0.81,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1796317144.5379488
+    },
     {
       "id": "REFL-1796306827860",
       "trade_id": "S20:692304:No:BUY",
@@ -2574,32 +2600,6 @@
       "root_cause": "Divergencia de mercado estándar",
       "actionable_rule": "Mantener monitorización habitual.",
       "created_at": 1794355966.098594
-    },
-    {
-      "id": "REFL-1794348370053",
-      "trade_id": "S20:665331:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "Will Belgium recognize Palestine before 2027?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.07,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1794348370.0538664
-    },
-    {
-      "id": "REFL-1794332396158",
-      "trade_id": "S20:907686:Yes:BUY",
-      "strategy_id": "S20",
-      "market_title": "Will the Republican Party hold fewer than 22 governorships after the 2026 midter",
-      "predicted_prob": 0.98,
-      "outcome": 0,
-      "pnl": -3.29,
-      "brier_error": 0.9604,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1794332396.1582215
     }
   ],
   "strategy_weights": {
@@ -2634,11 +2634,11 @@
       "status": "REDUCED"
     },
     "S12": {
-      "brier_score": 0.4139,
-      "win_rate": 49.5,
-      "trades_count": 311,
+      "brier_score": 0.4164,
+      "win_rate": 49.2,
+      "trades_count": 313,
       "kelly_multiplier": 0.4,
-      "reliability": 0.1639,
+      "reliability": 0.1665,
       "resolution": 0.0,
       "status": "REDUCED"
     },
