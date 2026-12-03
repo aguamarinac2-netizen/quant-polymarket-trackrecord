@@ -1,6 +1,19 @@
 {
-  "updated_at": 1796306588.7689793,
+  "updated_at": 1796306832.7021892,
   "reflections": [
+    {
+      "id": "REFL-1796306827860",
+      "trade_id": "S20:692304:No:BUY",
+      "strategy_id": "S20",
+      "market_title": "Will Ron DeSantis announce a presidential run before 2027?",
+      "predicted_prob": 0.96,
+      "outcome": 0,
+      "pnl": -0.03,
+      "brier_error": 0.9216,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1796306827.860036
+    },
     {
       "id": "REFL-1796291791449",
       "trade_id": "S20:666821:No:BUY",
@@ -2587,19 +2600,6 @@
       "root_cause": "Divergencia de mercado estándar",
       "actionable_rule": "Mantener monitorización habitual.",
       "created_at": 1794332396.1582215
-    },
-    {
-      "id": "REFL-1794315840049",
-      "trade_id": "S20:622738:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "Will Hyperliquid perform an airdrop by December 31, 2026? ",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.12,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1794315840.049271
     }
   ],
   "strategy_weights": {
@@ -2616,11 +2616,11 @@
   },
   "strategy_brier_scores": {
     "S20": {
-      "brier_score": 0.6974,
+      "brier_score": 0.6977,
       "win_rate": 24.5,
-      "trades_count": 604,
+      "trades_count": 605,
       "kelly_multiplier": 0.4,
-      "reliability": 0.5131,
+      "reliability": 0.5137,
       "resolution": 0.0,
       "status": "REDUCED"
     },
