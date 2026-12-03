@@ -1,6 +1,19 @@
 {
-  "updated_at": 1796262752.5923638,
+  "updated_at": 1796263187.0529482,
   "reflections": [
+    {
+      "id": "REFL-1796263187030",
+      "trade_id": "S20:1349163:No:BUY",
+      "strategy_id": "S20",
+      "market_title": "Will Philadelphia Union win the 2026 MLS Cup?",
+      "predicted_prob": 0.96,
+      "outcome": 0,
+      "pnl": -0.9,
+      "brier_error": 0.9216,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1796263187.0306218
+    },
     {
       "id": "REFL-1796257805892",
       "trade_id": "S20:1349167:No:BUY",
@@ -2587,19 +2600,6 @@
       "root_cause": "Divergencia de mercado estándar",
       "actionable_rule": "Mantener monitorización habitual.",
       "created_at": 1794292285.7373319
-    },
-    {
-      "id": "REFL-1794289027563",
-      "trade_id": "S20:561233:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "Will Josh Shapiro win the 2028 US Presidential Election?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.02,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1794289027.5636106
     }
   ],
   "strategy_weights": {
@@ -2616,11 +2616,11 @@
   },
   "strategy_brier_scores": {
     "S20": {
-      "brier_score": 0.6997,
+      "brier_score": 0.7001,
       "win_rate": 24.2,
-      "trades_count": 598,
+      "trades_count": 599,
       "kelly_multiplier": 0.4,
-      "reliability": 0.5168,
+      "reliability": 0.5174,
       "resolution": 0.0,
       "status": "REDUCED"
     },
