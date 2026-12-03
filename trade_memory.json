@@ -1,6 +1,19 @@
 {
-  "updated_at": 1796340038.7035823,
+  "updated_at": 1796340159.7343104,
   "reflections": [
+    {
+      "id": "REFL-1796340091426",
+      "trade_id": "S20:668339:No:BUY",
+      "strategy_id": "S20",
+      "market_title": "Will Gabriel Fernando Indi win the 2025 Guinea-Bissau presidential election?",
+      "predicted_prob": 0.98,
+      "outcome": 0,
+      "pnl": -0.05,
+      "brier_error": 0.9604,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1796340091.4270086
+    },
     {
       "id": "REFL-1796328669509",
       "trade_id": "S20:1250463:No:BUY",
@@ -2587,19 +2600,6 @@
       "root_cause": "Divergencia de mercado estándar",
       "actionable_rule": "Mantener monitorización habitual.",
       "created_at": 1794355979.853585
-    },
-    {
-      "id": "REFL-1794355971325",
-      "trade_id": "S20:677146:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "Will the 10-year Treasury yield dip below 3.9% before 2027?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.04,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1794355971.3254807
     }
   ],
   "strategy_weights": {
@@ -2616,11 +2616,11 @@
   },
   "strategy_brier_scores": {
     "S20": {
-      "brier_score": 0.6981,
+      "brier_score": 0.6985,
       "win_rate": 24.4,
-      "trades_count": 606,
+      "trades_count": 607,
       "kelly_multiplier": 0.4,
-      "reliability": 0.5143,
+      "reliability": 0.5149,
       "resolution": 0.0,
       "status": "REDUCED"
     },
