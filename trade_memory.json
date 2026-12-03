@@ -1,6 +1,19 @@
 {
-  "updated_at": 1796291557.945455,
+  "updated_at": 1796292105.7978294,
   "reflections": [
+    {
+      "id": "REFL-1796291791449",
+      "trade_id": "S20:666821:No:BUY",
+      "strategy_id": "S20",
+      "market_title": "U.S. agrees to a new trade deal with \"Japan\" before 2027?",
+      "predicted_prob": 0.96,
+      "outcome": 0,
+      "pnl": -0.03,
+      "brier_error": 0.9216,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1796291791.449641
+    },
     {
       "id": "REFL-1796269550517",
       "trade_id": "S20:1349170:No:BUY",
@@ -2587,19 +2600,6 @@
       "root_cause": "Divergencia de mercado estándar",
       "actionable_rule": "Mantener monitorización habitual.",
       "created_at": 1794315840.049271
-    },
-    {
-      "id": "REFL-1794308033666",
-      "trade_id": "S20:665324:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "Will Trump sell over 100k Gold Cards in 2026?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.56,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1794308033.6660612
     }
   ],
   "strategy_weights": {
@@ -2616,11 +2616,11 @@
   },
   "strategy_brier_scores": {
     "S20": {
-      "brier_score": 0.697,
+      "brier_score": 0.6974,
       "win_rate": 24.5,
-      "trades_count": 603,
+      "trades_count": 604,
       "kelly_multiplier": 0.4,
-      "reliability": 0.5126,
+      "reliability": 0.5131,
       "resolution": 0.0,
       "status": "REDUCED"
     },
