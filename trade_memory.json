@@ -1,6 +1,32 @@
 {
-  "updated_at": 1796384263.792183,
+  "updated_at": 1796385111.0843694,
   "reflections": [
+    {
+      "id": "REFL-1796384354606",
+      "trade_id": "S12:701604:Yes:BUY",
+      "strategy_id": "S12",
+      "market_title": "Will XRP dip to $0.80 by December 31, 2026?",
+      "predicted_prob": 0.9,
+      "outcome": 0,
+      "pnl": -0.78,
+      "brier_error": 0.81,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1796384354.6060858
+    },
+    {
+      "id": "REFL-1796384354421",
+      "trade_id": "S12:701604:Yes:BUY",
+      "strategy_id": "S12",
+      "market_title": "Will XRP dip to $0.80 by December 31, 2026?",
+      "predicted_prob": 0.9,
+      "outcome": 0,
+      "pnl": -0.78,
+      "brier_error": 0.81,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1796384354.421577
+    },
     {
       "id": "REFL-1796378361255",
       "trade_id": "S12:1090098:Yes:BUY",
@@ -2574,32 +2600,6 @@
       "root_cause": "Divergencia de mercado estándar",
       "actionable_rule": "Mantener monitorización habitual.",
       "created_at": 1794593809.7040763
-    },
-    {
-      "id": "REFL-1794559225047",
-      "trade_id": "S20:1098289:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "Will Nicolás Maduro be sentenced to less than 20 years in prison?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.07,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1794559225.048
-    },
-    {
-      "id": "REFL-1794528786204",
-      "trade_id": "S20:1097262:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "Cilia Flores released from custody by December 31, 2026?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.06,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1794528786.2047408
     }
   ],
   "strategy_weights": {
@@ -2634,11 +2634,11 @@
       "status": "REDUCED"
     },
     "S12": {
-      "brier_score": 0.4241,
-      "win_rate": 48.2,
-      "trades_count": 340,
+      "brier_score": 0.4264,
+      "win_rate": 48.0,
+      "trades_count": 342,
       "kelly_multiplier": 0.4,
-      "reliability": 0.1744,
+      "reliability": 0.1768,
       "resolution": 0.0,
       "status": "REDUCED"
     },
