@@ -1,6 +1,19 @@
 {
-  "updated_at": 1796388792.6927278,
+  "updated_at": 1796389637.043381,
   "reflections": [
+    {
+      "id": "REFL-1796389548818",
+      "trade_id": "S20:665409:No:BUY",
+      "strategy_id": "S20",
+      "market_title": "Will Trump cut corporate taxes before 2027?",
+      "predicted_prob": 0.96,
+      "outcome": 0,
+      "pnl": -0.03,
+      "brier_error": 0.9216,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1796389548.8181045
+    },
     {
       "id": "REFL-1796384354606",
       "trade_id": "S12:701604:Yes:BUY",
@@ -2587,19 +2600,6 @@
       "root_cause": "Divergencia de mercado estándar",
       "actionable_rule": "Mantener monitorización habitual.",
       "created_at": 1794611970.6393812
-    },
-    {
-      "id": "REFL-1794593809704",
-      "trade_id": "S20:829310:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "Katy Perry and Justin Trudeau engaged by end of 2026?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.07,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1794593809.7040763
     }
   ],
   "strategy_weights": {
@@ -2616,11 +2616,11 @@
   },
   "strategy_brier_scores": {
     "S20": {
-      "brier_score": 0.6989,
+      "brier_score": 0.6992,
       "win_rate": 24.3,
-      "trades_count": 612,
+      "trades_count": 613,
       "kelly_multiplier": 0.4,
-      "reliability": 0.5155,
+      "reliability": 0.516,
       "resolution": 0.0,
       "status": "REDUCED"
     },
