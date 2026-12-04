@@ -1,6 +1,32 @@
 {
-  "updated_at": 1796422238.6190166,
+  "updated_at": 1796422960.848122,
   "reflections": [
+    {
+      "id": "REFL-1796422548914",
+      "trade_id": "S12:701578:Yes:BUY",
+      "strategy_id": "S12",
+      "market_title": "Will Solana dip to $60 by December 31, 2026?",
+      "predicted_prob": 0.9,
+      "outcome": 0,
+      "pnl": -0.68,
+      "brier_error": 0.81,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1796422548.9148755
+    },
+    {
+      "id": "REFL-1796422548744",
+      "trade_id": "S12:701578:Yes:BUY",
+      "strategy_id": "S12",
+      "market_title": "Will Solana dip to $60 by December 31, 2026?",
+      "predicted_prob": 0.9,
+      "outcome": 0,
+      "pnl": -0.68,
+      "brier_error": 0.81,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1796422548.7443128
+    },
     {
       "id": "REFL-1796409307306",
       "trade_id": "S20:1340065:No:BUY",
@@ -2574,32 +2600,6 @@
       "root_cause": "Divergencia de mercado estándar",
       "actionable_rule": "Mantener monitorización habitual.",
       "created_at": 1794638892.3084393
-    },
-    {
-      "id": "REFL-1794637896723",
-      "trade_id": "S20:1090479:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "Record crypto liquidation in 2026?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.02,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1794637896.723296
-    },
-    {
-      "id": "REFL-1794634641671",
-      "trade_id": "S20:951551:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "Will Trump pardon Keonne Rodriguez before 2027?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.07,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1794634641.671745
     }
   ],
   "strategy_weights": {
@@ -2634,11 +2634,11 @@
       "status": "REDUCED"
     },
     "S12": {
-      "brier_score": 0.4264,
-      "win_rate": 48.0,
-      "trades_count": 342,
+      "brier_score": 0.4286,
+      "win_rate": 47.7,
+      "trades_count": 344,
       "kelly_multiplier": 0.4,
-      "reliability": 0.1768,
+      "reliability": 0.1791,
       "resolution": 0.0,
       "status": "REDUCED"
     },
