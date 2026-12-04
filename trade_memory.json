@@ -1,6 +1,19 @@
 {
-  "updated_at": 1796427671.5738966,
+  "updated_at": 1796428337.3913448,
   "reflections": [
+    {
+      "id": "REFL-1796427690804",
+      "trade_id": "S20:1343219:No:BUY",
+      "strategy_id": "S20",
+      "market_title": "Will Bitcoin dip to $20,000 by December 31, 2026?",
+      "predicted_prob": 0.96,
+      "outcome": 0,
+      "pnl": -0.56,
+      "brier_error": 0.9216,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1796427690.804696
+    },
     {
       "id": "REFL-1796422548914",
       "trade_id": "S12:701578:Yes:BUY",
@@ -2587,19 +2600,6 @@
       "root_cause": "Divergencia de mercado estándar",
       "actionable_rule": "Mantener monitorización habitual.",
       "created_at": 1794667633.7925086
-    },
-    {
-      "id": "REFL-1794638892308",
-      "trade_id": "S20:1089925:Yes:BUY",
-      "strategy_id": "S20",
-      "market_title": "Will Petr Yan be the UFC Bantamweight Champion on December 31, 2026?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.05,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1794638892.3084393
     }
   ],
   "strategy_weights": {
@@ -2616,11 +2616,11 @@
   },
   "strategy_brier_scores": {
     "S20": {
-      "brier_score": 0.6977,
-      "win_rate": 24.5,
-      "trades_count": 617,
+      "brier_score": 0.698,
+      "win_rate": 24.4,
+      "trades_count": 618,
       "kelly_multiplier": 0.4,
-      "reliability": 0.5136,
+      "reliability": 0.5142,
       "resolution": 0.0,
       "status": "REDUCED"
     },
