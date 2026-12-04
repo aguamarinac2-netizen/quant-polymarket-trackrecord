@@ -1,6 +1,19 @@
 {
-  "updated_at": 1796354517.6546154,
+  "updated_at": 1796355363.8968973,
   "reflections": [
+    {
+      "id": "REFL-1796354974294",
+      "trade_id": "S20:665359:No:BUY",
+      "strategy_id": "S20",
+      "market_title": "Poilievre out as leader of Conservatives by December 31, 2026?",
+      "predicted_prob": 0.96,
+      "outcome": 0,
+      "pnl": -0.22,
+      "brier_error": 0.9216,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1796354974.2941153
+    },
     {
       "id": "REFL-1796350612668",
       "trade_id": "S20:694940:No:BUY",
@@ -2587,19 +2600,6 @@
       "root_cause": "Divergencia de mercado estándar",
       "actionable_rule": "Mantener monitorización habitual.",
       "created_at": 1794355979.907162
-    },
-    {
-      "id": "REFL-1794355979881",
-      "trade_id": "S20:916390:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "Ink FDV above $2B one day after launch?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.01,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1794355979.8817956
     }
   ],
   "strategy_weights": {
@@ -2616,11 +2616,11 @@
   },
   "strategy_brier_scores": {
     "S20": {
-      "brier_score": 0.6978,
-      "win_rate": 24.5,
-      "trades_count": 609,
+      "brier_score": 0.6981,
+      "win_rate": 24.4,
+      "trades_count": 610,
       "kelly_multiplier": 0.4,
-      "reliability": 0.5138,
+      "reliability": 0.5143,
       "resolution": 0.0,
       "status": "REDUCED"
     },
