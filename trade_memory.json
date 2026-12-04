@@ -1,6 +1,19 @@
 {
-  "updated_at": 1796408664.0224066,
+  "updated_at": 1796409387.1317008,
   "reflections": [
+    {
+      "id": "REFL-1796409307306",
+      "trade_id": "S20:1340065:No:BUY",
+      "strategy_id": "S20",
+      "market_title": "MagicBlock FDV above $10M one day after launch?",
+      "predicted_prob": 0.96,
+      "outcome": 0,
+      "pnl": -0.24,
+      "brier_error": 0.9216,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1796409307.3063302
+    },
     {
       "id": "REFL-1796400270175",
       "trade_id": "S20:1131477:No:BUY",
@@ -2587,19 +2600,6 @@
       "root_cause": "Divergencia de mercado estándar",
       "actionable_rule": "Mantener monitorización habitual.",
       "created_at": 1794634641.671745
-    },
-    {
-      "id": "REFL-1794621949048",
-      "trade_id": "S20:950853:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "Will Gold have the best performance in 2026?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.03,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1794621949.0482004
     }
   ],
   "strategy_weights": {
@@ -2616,11 +2616,11 @@
   },
   "strategy_brier_scores": {
     "S20": {
-      "brier_score": 0.6985,
+      "brier_score": 0.6988,
       "win_rate": 24.4,
-      "trades_count": 615,
+      "trades_count": 616,
       "kelly_multiplier": 0.4,
-      "reliability": 0.5148,
+      "reliability": 0.5154,
       "resolution": 0.0,
       "status": "REDUCED"
     },
