@@ -1,6 +1,19 @@
 {
-  "updated_at": 1796377987.8927248,
+  "updated_at": 1796378836.6531672,
   "reflections": [
+    {
+      "id": "REFL-1796378361255",
+      "trade_id": "S12:1090098:Yes:BUY",
+      "strategy_id": "S12",
+      "market_title": "Will Ciryl Gane be the UFC Heavyweight Champion on December 31, 2026?",
+      "predicted_prob": 0.9,
+      "outcome": 0,
+      "pnl": -0.07,
+      "brier_error": 0.81,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1796378361.2554326
+    },
     {
       "id": "REFL-1796373556623",
       "trade_id": "S20:1339767:Yes:BUY",
@@ -2587,19 +2600,6 @@
       "root_cause": "Divergencia de mercado estándar",
       "actionable_rule": "Mantener monitorización habitual.",
       "created_at": 1794528786.2047408
-    },
-    {
-      "id": "REFL-1794528786179",
-      "trade_id": "S20:1090816:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "Will Trump pardon Martin Shkreli before 2027?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.0,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1794528786.1794145
     }
   ],
   "strategy_weights": {
@@ -2634,11 +2634,11 @@
       "status": "REDUCED"
     },
     "S12": {
-      "brier_score": 0.423,
-      "win_rate": 48.4,
-      "trades_count": 339,
+      "brier_score": 0.4241,
+      "win_rate": 48.2,
+      "trades_count": 340,
       "kelly_multiplier": 0.4,
-      "reliability": 0.1732,
+      "reliability": 0.1744,
       "resolution": 0.0,
       "status": "REDUCED"
     },
