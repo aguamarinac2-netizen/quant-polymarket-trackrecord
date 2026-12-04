@@ -1,6 +1,19 @@
 {
-  "updated_at": 1796349992.04022,
+  "updated_at": 1796350838.712206,
   "reflections": [
+    {
+      "id": "REFL-1796350612668",
+      "trade_id": "S20:694940:No:BUY",
+      "strategy_id": "S20",
+      "market_title": "Will GitLab be acquired before 2027?",
+      "predicted_prob": 0.96,
+      "outcome": 0,
+      "pnl": -0.06,
+      "brier_error": 0.9216,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1796350612.668906
+    },
     {
       "id": "REFL-1796340091426",
       "trade_id": "S20:668339:No:BUY",
@@ -2587,19 +2600,6 @@
       "root_cause": "Divergencia de mercado estándar",
       "actionable_rule": "Mantener monitorización habitual.",
       "created_at": 1794355979.8817956
-    },
-    {
-      "id": "REFL-1794355979853",
-      "trade_id": "S20:822866:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "Will Trump pardon Ryan Salame before 2027?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.06,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1794355979.853585
     }
   ],
   "strategy_weights": {
@@ -2616,11 +2616,11 @@
   },
   "strategy_brier_scores": {
     "S20": {
-      "brier_score": 0.6974,
+      "brier_score": 0.6978,
       "win_rate": 24.5,
-      "trades_count": 608,
+      "trades_count": 609,
       "kelly_multiplier": 0.4,
-      "reliability": 0.5132,
+      "reliability": 0.5138,
       "resolution": 0.0,
       "status": "REDUCED"
     },
