@@ -1,6 +1,19 @@
 {
-  "updated_at": 1796399661.6361415,
+  "updated_at": 1796400382.8090816,
   "reflections": [
+    {
+      "id": "REFL-1796400270175",
+      "trade_id": "S20:1131477:No:BUY",
+      "strategy_id": "S20",
+      "market_title": "Will BRICS add a new member in 2026?",
+      "predicted_prob": 0.96,
+      "outcome": 0,
+      "pnl": -0.0,
+      "brier_error": 0.9216,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1796400270.1758618
+    },
     {
       "id": "REFL-1796389548818",
       "trade_id": "S20:665409:No:BUY",
@@ -2587,19 +2600,6 @@
       "root_cause": "Divergencia de mercado estándar",
       "actionable_rule": "Mantener monitorización habitual.",
       "created_at": 1794621949.0482004
-    },
-    {
-      "id": "REFL-1794611970639",
-      "trade_id": "S20:920406:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "Variational FDV above $4B one day after launch?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.07,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1794611970.6393812
     }
   ],
   "strategy_weights": {
@@ -2616,11 +2616,11 @@
   },
   "strategy_brier_scores": {
     "S20": {
-      "brier_score": 0.6992,
+      "brier_score": 0.6996,
       "win_rate": 24.3,
-      "trades_count": 613,
+      "trades_count": 614,
       "kelly_multiplier": 0.4,
-      "reliability": 0.516,
+      "reliability": 0.5166,
       "resolution": 0.0,
       "status": "REDUCED"
     },
