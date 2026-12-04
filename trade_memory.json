@@ -1,6 +1,45 @@
 {
-  "updated_at": 1796373468.039949,
+  "updated_at": 1796374371.560017,
   "reflections": [
+    {
+      "id": "REFL-1796373556623",
+      "trade_id": "S20:1339767:Yes:BUY",
+      "strategy_id": "S20",
+      "market_title": "Will Bitcoin dip to $50,000 by December 31, 2026?",
+      "predicted_prob": 0.96,
+      "outcome": 0,
+      "pnl": -0.76,
+      "brier_error": 0.9216,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1796373556.6237538
+    },
+    {
+      "id": "REFL-1796373556597",
+      "trade_id": "S12:1339767:Yes:BUY",
+      "strategy_id": "S12",
+      "market_title": "Will Bitcoin dip to $50,000 by December 31, 2026?",
+      "predicted_prob": 0.9,
+      "outcome": 0,
+      "pnl": -0.76,
+      "brier_error": 0.81,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1796373556.5971167
+    },
+    {
+      "id": "REFL-1796373556383",
+      "trade_id": "S12:1339767:Yes:BUY",
+      "strategy_id": "S12",
+      "market_title": "Will Bitcoin dip to $50,000 by December 31, 2026?",
+      "predicted_prob": 0.9,
+      "outcome": 0,
+      "pnl": -0.76,
+      "brier_error": 0.81,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1796373556.3837566
+    },
     {
       "id": "REFL-1796360347366",
       "trade_id": "S12:1090046:Yes:BUY",
@@ -2561,45 +2600,6 @@
       "root_cause": "Divergencia de mercado estándar",
       "actionable_rule": "Mantener monitorización habitual.",
       "created_at": 1794528786.1794145
-    },
-    {
-      "id": "REFL-1794528786152",
-      "trade_id": "S20:1073738:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "Major meteor strike (10kt+) in 2026?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.05,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1794528786.152051
-    },
-    {
-      "id": "REFL-1794528786127",
-      "trade_id": "S20:921660:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "Nguesso out as President of the Republic of the Congo by December 31, 2026?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.17,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1794528786.12727
-    },
-    {
-      "id": "REFL-1794528786096",
-      "trade_id": "S20:692288:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "Will LeBron James announce a Presidential run before 2027?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.04,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1794528786.096538
     }
   ],
   "strategy_weights": {
@@ -2616,11 +2616,11 @@
   },
   "strategy_brier_scores": {
     "S20": {
-      "brier_score": 0.6985,
-      "win_rate": 24.4,
-      "trades_count": 611,
+      "brier_score": 0.6989,
+      "win_rate": 24.3,
+      "trades_count": 612,
       "kelly_multiplier": 0.4,
-      "reliability": 0.5149,
+      "reliability": 0.5155,
       "resolution": 0.0,
       "status": "REDUCED"
     },
@@ -2634,11 +2634,11 @@
       "status": "REDUCED"
     },
     "S12": {
-      "brier_score": 0.4207,
-      "win_rate": 48.7,
-      "trades_count": 337,
+      "brier_score": 0.423,
+      "win_rate": 48.4,
+      "trades_count": 339,
       "kelly_multiplier": 0.4,
-      "reliability": 0.1709,
+      "reliability": 0.1732,
       "resolution": 0.0,
       "status": "REDUCED"
     },
