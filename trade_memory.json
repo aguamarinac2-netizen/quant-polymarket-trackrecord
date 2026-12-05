@@ -1,6 +1,19 @@
 {
-  "updated_at": 1796488182.1766071,
+  "updated_at": 1796488604.8412838,
   "reflections": [
+    {
+      "id": "REFL-1796488284825",
+      "trade_id": "S20:1323320:No:BUY",
+      "strategy_id": "S20",
+      "market_title": "Will the US federal government take a stake in NVIDIA Corporation?",
+      "predicted_prob": 0.96,
+      "outcome": 0,
+      "pnl": -0.74,
+      "brier_error": 0.9216,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1796488284.8253198
+    },
     {
       "id": "REFL-1796471448926",
       "trade_id": "S20:676797:No:BUY",
@@ -2587,19 +2600,6 @@
       "root_cause": "Divergencia de mercado estándar",
       "actionable_rule": "Mantener monitorización habitual.",
       "created_at": 1794701591.2584481
-    },
-    {
-      "id": "REFL-1794701586456",
-      "trade_id": "S20:1108137:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "Will the U.S. invade a Latin American country in 2026?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.05,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1794701586.4568803
     }
   ],
   "strategy_weights": {
@@ -2616,11 +2616,11 @@
   },
   "strategy_brier_scores": {
     "S20": {
-      "brier_score": 0.6969,
-      "win_rate": 24.6,
-      "trades_count": 623,
+      "brier_score": 0.6973,
+      "win_rate": 24.5,
+      "trades_count": 624,
       "kelly_multiplier": 0.4,
-      "reliability": 0.5124,
+      "reliability": 0.5129,
       "resolution": 0.0,
       "status": "REDUCED"
     },
