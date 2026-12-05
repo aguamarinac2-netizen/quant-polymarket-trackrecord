@@ -1,6 +1,19 @@
 {
-  "updated_at": 1796470993.6569657,
+  "updated_at": 1796471534.3163354,
   "reflections": [
+    {
+      "id": "REFL-1796471448926",
+      "trade_id": "S20:676797:No:BUY",
+      "strategy_id": "S20",
+      "market_title": "Applied Intuition IPO before 2027?",
+      "predicted_prob": 0.96,
+      "outcome": 0,
+      "pnl": -0.01,
+      "brier_error": 0.9216,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1796471448.9261525
+    },
     {
       "id": "REFL-1796451027435",
       "trade_id": "S20:1144471:No:BUY",
@@ -2587,19 +2600,6 @@
       "root_cause": "Divergencia de mercado estándar",
       "actionable_rule": "Mantener monitorización habitual.",
       "created_at": 1794701586.4568803
-    },
-    {
-      "id": "REFL-1794693979217",
-      "trade_id": "S20:679021:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "Will Édouard Philippe win the 2027 French presidential election?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.17,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1794693979.2178564
     }
   ],
   "strategy_weights": {
@@ -2616,11 +2616,11 @@
   },
   "strategy_brier_scores": {
     "S20": {
-      "brier_score": 0.6976,
-      "win_rate": 24.5,
-      "trades_count": 621,
+      "brier_score": 0.698,
+      "win_rate": 24.4,
+      "trades_count": 622,
       "kelly_multiplier": 0.4,
-      "reliability": 0.5136,
+      "reliability": 0.5141,
       "resolution": 0.0,
       "status": "REDUCED"
     },
