@@ -1,6 +1,32 @@
 {
-  "updated_at": 1796446599.575272,
+  "updated_at": 1796447202.4873414,
   "reflections": [
+    {
+      "id": "REFL-1796447089891",
+      "trade_id": "S20:1115677:No:BUY",
+      "strategy_id": "S20",
+      "market_title": "Jerome Powell out from Fed Board by December 31?",
+      "predicted_prob": 0.96,
+      "outcome": 0,
+      "pnl": -0.02,
+      "brier_error": 0.9216,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1796447089.8912148
+    },
+    {
+      "id": "REFL-1796446747442",
+      "trade_id": "S12:734872:Yes:BUY",
+      "strategy_id": "S12",
+      "market_title": "Will Donald Trump visit Kansas in 2026?",
+      "predicted_prob": 0.9,
+      "outcome": 0,
+      "pnl": -0.06,
+      "brier_error": 0.81,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1796446747.4429026
+    },
     {
       "id": "REFL-1796427690804",
       "trade_id": "S20:1343219:No:BUY",
@@ -2574,32 +2600,6 @@
       "root_cause": "Divergencia de mercado estándar",
       "actionable_rule": "Mantener monitorización habitual.",
       "created_at": 1794688747.355024
-    },
-    {
-      "id": "REFL-1794669853958",
-      "trade_id": "S20:692260:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "Will Alexandria Ocasio-Cortez announce a Presidential run before 2027?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.1,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1794669853.958561
-    },
-    {
-      "id": "REFL-1794667633792",
-      "trade_id": "S20:665224:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "Ukraine signs peace deal with Russia by December 31, 2026?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.07,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1794667633.7925086
     }
   ],
   "strategy_weights": {
@@ -2616,11 +2616,11 @@
   },
   "strategy_brier_scores": {
     "S20": {
-      "brier_score": 0.6969,
-      "win_rate": 24.6,
-      "trades_count": 619,
+      "brier_score": 0.6973,
+      "win_rate": 24.5,
+      "trades_count": 620,
       "kelly_multiplier": 0.4,
-      "reliability": 0.5124,
+      "reliability": 0.513,
       "resolution": 0.0,
       "status": "REDUCED"
     },
@@ -2634,11 +2634,11 @@
       "status": "REDUCED"
     },
     "S12": {
-      "brier_score": 0.4286,
-      "win_rate": 47.7,
-      "trades_count": 344,
+      "brier_score": 0.4297,
+      "win_rate": 47.5,
+      "trades_count": 345,
       "kelly_multiplier": 0.4,
-      "reliability": 0.1791,
+      "reliability": 0.1803,
       "resolution": 0.0,
       "status": "REDUCED"
     },
