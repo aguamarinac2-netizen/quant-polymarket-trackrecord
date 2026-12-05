@@ -1,6 +1,19 @@
 {
-  "updated_at": 1796450816.7165976,
+  "updated_at": 1796451116.9550562,
   "reflections": [
+    {
+      "id": "REFL-1796451027435",
+      "trade_id": "S20:1144471:No:BUY",
+      "strategy_id": "S20",
+      "market_title": "Will Satoshi move any Bitcoin in 2026?",
+      "predicted_prob": 0.96,
+      "outcome": 0,
+      "pnl": -0.12,
+      "brier_error": 0.9216,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1796451027.4353733
+    },
     {
       "id": "REFL-1796447089891",
       "trade_id": "S20:1115677:No:BUY",
@@ -2587,19 +2600,6 @@
       "root_cause": "Divergencia de mercado estándar",
       "actionable_rule": "Mantener monitorización habitual.",
       "created_at": 1794693979.2178564
-    },
-    {
-      "id": "REFL-1794688747355",
-      "trade_id": "S20:701875:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "Will Pump.fun dip to $0.0010 by December 31, 2026?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.48,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1794688747.355024
     }
   ],
   "strategy_weights": {
@@ -2616,11 +2616,11 @@
   },
   "strategy_brier_scores": {
     "S20": {
-      "brier_score": 0.6973,
+      "brier_score": 0.6976,
       "win_rate": 24.5,
-      "trades_count": 620,
+      "trades_count": 621,
       "kelly_multiplier": 0.4,
-      "reliability": 0.513,
+      "reliability": 0.5136,
       "resolution": 0.0,
       "status": "REDUCED"
     },
