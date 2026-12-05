@@ -1,6 +1,19 @@
 {
-  "updated_at": 1796500309.9858882,
+  "updated_at": 1796500795.3402443,
   "reflections": [
+    {
+      "id": "REFL-1796500595325",
+      "trade_id": "S20:1361055:No:BUY",
+      "strategy_id": "S20",
+      "market_title": "Will New York Giants win the 2027 NFL NFC Championship?",
+      "predicted_prob": 0.96,
+      "outcome": 0,
+      "pnl": -0.05,
+      "brier_error": 0.9216,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1796500595.3255548
+    },
     {
       "id": "REFL-1796488284825",
       "trade_id": "S20:1323320:No:BUY",
@@ -2587,19 +2600,6 @@
       "root_cause": "Divergencia de mercado estándar",
       "actionable_rule": "Mantener monitorización habitual.",
       "created_at": 1794701591.2851336
-    },
-    {
-      "id": "REFL-1794701591258",
-      "trade_id": "S20:1116062:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "Will Trump endorse María Corina Machado for Venezuela president in 2026?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.12,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1794701591.2584481
     }
   ],
   "strategy_weights": {
@@ -2616,11 +2616,11 @@
   },
   "strategy_brier_scores": {
     "S20": {
-      "brier_score": 0.6961,
+      "brier_score": 0.6965,
       "win_rate": 24.6,
-      "trades_count": 625,
+      "trades_count": 626,
       "kelly_multiplier": 0.4,
-      "reliability": 0.5112,
+      "reliability": 0.5118,
       "resolution": 0.0,
       "status": "REDUCED"
     },
