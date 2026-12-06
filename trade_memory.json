@@ -1,6 +1,32 @@
 {
-  "updated_at": 1796576818.7574072,
+  "updated_at": 1796577602.4199872,
   "reflections": [
+    {
+      "id": "REFL-1796577601629",
+      "trade_id": "S20:1295979:No:BUY",
+      "strategy_id": "S20",
+      "market_title": "Will OpenAI announce a watch in 2026?",
+      "predicted_prob": 0.96,
+      "outcome": 0,
+      "pnl": -0.05,
+      "brier_error": 0.9216,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1796577601.6291091
+    },
+    {
+      "id": "REFL-1796577601588",
+      "trade_id": "S20:1295978:No:BUY",
+      "strategy_id": "S20",
+      "market_title": "Will OpenAI announce a necklace-style wearable in 2026?",
+      "predicted_prob": 0.96,
+      "outcome": 0,
+      "pnl": -0.05,
+      "brier_error": 0.9216,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1796577601.5888803
+    },
     {
       "id": "REFL-1796574025497",
       "trade_id": "S20:1349147:No:BUY",
@@ -2574,32 +2600,6 @@
       "root_cause": "Divergencia de mercado estándar",
       "actionable_rule": "Mantener monitorización habitual.",
       "created_at": 1794807450.5815232
-    },
-    {
-      "id": "REFL-1794794756103",
-      "trade_id": "S20:950145:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "Trump, Putin, and Zelensky meet together before 2027?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.05,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1794794756.1031113
-    },
-    {
-      "id": "REFL-1794766617966",
-      "trade_id": "S20:666822:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "U.S. agrees to a new trade deal with \"Indonesia\" before 2027?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.1,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1794766617.966175
     }
   ],
   "strategy_weights": {
@@ -2616,11 +2616,11 @@
   },
   "strategy_brier_scores": {
     "S20": {
-      "brier_score": 0.6979,
+      "brier_score": 0.6986,
       "win_rate": 24.4,
-      "trades_count": 634,
+      "trades_count": 636,
       "kelly_multiplier": 0.4,
-      "reliability": 0.5139,
+      "reliability": 0.515,
       "resolution": 0.0,
       "status": "REDUCED"
     },
