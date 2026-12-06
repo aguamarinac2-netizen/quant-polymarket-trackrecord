@@ -1,6 +1,19 @@
 {
-  "updated_at": 1796532724.3316169,
+  "updated_at": 1796533325.6631699,
   "reflections": [
+    {
+      "id": "REFL-1796533154471",
+      "trade_id": "S12:734872:Yes:BUY",
+      "strategy_id": "S12",
+      "market_title": "Will Donald Trump visit Kansas in 2026?",
+      "predicted_prob": 0.9,
+      "outcome": 0,
+      "pnl": -0.06,
+      "brier_error": 0.81,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1796533154.471977
+    },
     {
       "id": "REFL-1796532338880",
       "trade_id": "S20:1357399:No:BUY",
@@ -2587,19 +2600,6 @@
       "root_cause": "Divergencia de mercado estándar",
       "actionable_rule": "Mantener monitorización habitual.",
       "created_at": 1794710988.3036604
-    },
-    {
-      "id": "REFL-1794701596460",
-      "trade_id": "S20:1124255:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "Will the Eurozone's 2026 Annual Inflation be between 1.0% and 1.2%?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.03,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1794701596.460808
     }
   ],
   "strategy_weights": {
@@ -2634,11 +2634,11 @@
       "status": "REDUCED"
     },
     "S12": {
-      "brier_score": 0.4273,
-      "win_rate": 47.8,
-      "trades_count": 347,
+      "brier_score": 0.426,
+      "win_rate": 48.0,
+      "trades_count": 350,
       "kelly_multiplier": 0.4,
-      "reliability": 0.1778,
+      "reliability": 0.1764,
       "resolution": 0.0,
       "status": "REDUCED"
     },
