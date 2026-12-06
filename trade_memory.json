@@ -1,6 +1,19 @@
 {
-  "updated_at": 1796578503.9155817,
+  "updated_at": 1796578625.0827641,
   "reflections": [
+    {
+      "id": "REFL-1796578551154",
+      "trade_id": "S20:1295984:No:BUY",
+      "strategy_id": "S20",
+      "market_title": "Will OpenAI announce a head-mounted display in 2026?",
+      "predicted_prob": 0.96,
+      "outcome": 0,
+      "pnl": -0.07,
+      "brier_error": 0.9216,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1796578551.1549766
+    },
     {
       "id": "REFL-1796577601629",
       "trade_id": "S20:1295979:No:BUY",
@@ -2587,19 +2600,6 @@
       "root_cause": "Divergencia de mercado estándar",
       "actionable_rule": "Mantener monitorización habitual.",
       "created_at": 1794810704.7554097
-    },
-    {
-      "id": "REFL-1794807450581",
-      "trade_id": "S20:1038647:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "Will Titan launch a token by December 31, 2026?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.08,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1794807450.5815232
     }
   ],
   "strategy_weights": {
@@ -2616,11 +2616,11 @@
   },
   "strategy_brier_scores": {
     "S20": {
-      "brier_score": 0.6986,
-      "win_rate": 24.4,
-      "trades_count": 636,
+      "brier_score": 0.6989,
+      "win_rate": 24.3,
+      "trades_count": 637,
       "kelly_multiplier": 0.4,
-      "reliability": 0.515,
+      "reliability": 0.5156,
       "resolution": 0.0,
       "status": "REDUCED"
     },

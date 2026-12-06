@@ -87043,7 +87043,8 @@
       "realized_pnl_pct": -0.2,
       "close_reason": "\u23f1\ufe0f Time-Stop 48h (Capital liberado: rotaci\u00f3n r\u00e1pida tras 48.0h estancado)",
       "closed_at": "2026-12-06T17:20:01.360028+00:00",
-      "engine": "paper"
+      "engine": "paper",
+      "ai_post_mortem_done": true
     },
     "S20:1295979:No:BUY": {
       "trade_id": "S20:1295979:No:BUY",
@@ -87089,7 +87090,8 @@
       "realized_pnl_pct": -0.2,
       "close_reason": "\u23f1\ufe0f Time-Stop 48h (Capital liberado: rotaci\u00f3n r\u00e1pida tras 48.0h estancado)",
       "closed_at": "2026-12-06T17:20:01.360067+00:00",
-      "engine": "paper"
+      "engine": "paper",
+      "ai_post_mortem_done": true
     },
     "S20:1295984:No:BUY": {
       "trade_id": "S20:1295984:No:BUY",
@@ -87105,7 +87107,7 @@
       "order_type": "LIMIT",
       "entry_price": 0.9649,
       "signal_entry_price": 0.963,
-      "current_price": 0.9695,
+      "current_price": 0.961,
       "target_price": 0.998,
       "stop_loss": 0.9148,
       "initial_stop_loss": 0.9148,
@@ -87128,13 +87130,13 @@
       "risk_reward_ratio": 0.73,
       "horizon": "medium_long",
       "horizon_label": "\ud83d\uddd3\ufe0f Largo (>15d)",
-      "status": "OPEN",
-      "unrealized_pnl_usd": 0.05,
-      "unrealized_pnl_pct": 0.48,
-      "realized_pnl_usd": 0.0,
-      "realized_pnl_pct": 0.0,
-      "close_reason": null,
-      "closed_at": null,
+      "status": "LOST",
+      "unrealized_pnl_usd": -0.04,
+      "unrealized_pnl_pct": -0.4,
+      "realized_pnl_usd": -0.07,
+      "realized_pnl_pct": -0.4,
+      "close_reason": "\u23f1\ufe0f Time-Stop 48h (Capital liberado: rotaci\u00f3n r\u00e1pida tras 48.0h estancado)",
+      "closed_at": "2026-12-06T17:35:51.036667+00:00",
       "engine": "paper"
     },
     "S20:676789:No:BUY": {
@@ -87243,7 +87245,7 @@
       "order_type": "LIMIT",
       "entry_price": 0.9765,
       "signal_entry_price": 0.9745,
-      "current_price": 0.9795,
+      "current_price": 0.98,
       "target_price": 0.998,
       "stop_loss": 0.9258,
       "initial_stop_loss": 0.9258,
@@ -87267,8 +87269,8 @@
       "horizon": "medium_long",
       "horizon_label": "\ud83d\uddd3\ufe0f Largo (>15d)",
       "status": "OPEN",
-      "unrealized_pnl_usd": 0.03,
-      "unrealized_pnl_pct": 0.31,
+      "unrealized_pnl_usd": 0.04,
+      "unrealized_pnl_pct": 0.36,
       "realized_pnl_usd": 0.0,
       "realized_pnl_pct": 0.0,
       "close_reason": null,
@@ -87797,7 +87799,7 @@
       "order_type": "LIMIT",
       "entry_price": 0.9594,
       "signal_entry_price": 0.9575,
-      "current_price": 0.9605,
+      "current_price": 0.96,
       "target_price": 0.998,
       "stop_loss": 0.9096,
       "initial_stop_loss": 0.9096,
@@ -87822,7 +87824,7 @@
       "horizon_label": "\ud83d\uddd3\ufe0f Largo (>15d)",
       "status": "OPEN",
       "unrealized_pnl_usd": 0.01,
-      "unrealized_pnl_pct": 0.11,
+      "unrealized_pnl_pct": 0.06,
       "realized_pnl_usd": 0.0,
       "realized_pnl_pct": 0.0,
       "close_reason": null,
@@ -87968,5 +87970,5 @@
       "engine": "paper"
     }
   },
-  "updated_at": "2026-12-06T17:20:01.360639+00:00"
+  "updated_at": "2026-12-06T17:35:51.037166+00:00"
 }
