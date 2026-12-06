@@ -1,6 +1,19 @@
 {
-  "updated_at": 1796539902.1755295,
+  "updated_at": 1796540566.0578594,
   "reflections": [
+    {
+      "id": "REFL-1796540294253",
+      "trade_id": "S20:1183736:No:BUY",
+      "strategy_id": "S20",
+      "market_title": "Kadyrov out as Head of the Chechen Republic by December 31, 2026?",
+      "predicted_prob": 0.96,
+      "outcome": 0,
+      "pnl": -0.05,
+      "brier_error": 0.9216,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1796540294.2538955
+    },
     {
       "id": "REFL-1796533154471",
       "trade_id": "S12:734872:Yes:BUY",
@@ -2587,19 +2600,6 @@
       "root_cause": "Divergencia de mercado estándar",
       "actionable_rule": "Mantener monitorización habitual.",
       "created_at": 1794715252.661248
-    },
-    {
-      "id": "REFL-1794710988303",
-      "trade_id": "S20:1131150:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "Will the Doge-1 Lunar Mission launch by December 31, 2026?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.63,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1794710988.3036604
     }
   ],
   "strategy_weights": {
@@ -2616,11 +2616,11 @@
   },
   "strategy_brier_scores": {
     "S20": {
-      "brier_score": 0.6965,
+      "brier_score": 0.6968,
       "win_rate": 24.6,
-      "trades_count": 630,
+      "trades_count": 631,
       "kelly_multiplier": 0.4,
-      "reliability": 0.5117,
+      "reliability": 0.5123,
       "resolution": 0.0,
       "status": "REDUCED"
     },
