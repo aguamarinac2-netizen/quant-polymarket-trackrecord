@@ -1,6 +1,19 @@
 {
-  "updated_at": 1796531820.3494825,
+  "updated_at": 1796532422.981017,
   "reflections": [
+    {
+      "id": "REFL-1796532338880",
+      "trade_id": "S20:1357399:No:BUY",
+      "strategy_id": "S20",
+      "market_title": "Will the Seattle Seahawks win the 2027 NFL league championship?",
+      "predicted_prob": 0.96,
+      "outcome": 0,
+      "pnl": -0.09,
+      "brier_error": 0.9216,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1796532338.8801606
+    },
     {
       "id": "REFL-1796527890079",
       "trade_id": "S20:694939:No:BUY",
@@ -2587,19 +2600,6 @@
       "root_cause": "Divergencia de mercado estándar",
       "actionable_rule": "Mantener monitorización habitual.",
       "created_at": 1794701596.460808
-    },
-    {
-      "id": "REFL-1794701591343",
-      "trade_id": "S20:1122051:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "Will US annex any territory in 2026?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.02,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1794701591.3438349
     }
   ],
   "strategy_weights": {
@@ -2616,11 +2616,11 @@
   },
   "strategy_brier_scores": {
     "S20": {
-      "brier_score": 0.6961,
+      "brier_score": 0.6965,
       "win_rate": 24.6,
-      "trades_count": 629,
+      "trades_count": 630,
       "kelly_multiplier": 0.4,
-      "reliability": 0.5112,
+      "reliability": 0.5117,
       "resolution": 0.0,
       "status": "REDUCED"
     },
