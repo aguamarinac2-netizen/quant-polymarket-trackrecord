@@ -1,6 +1,19 @@
 {
-  "updated_at": 1796560648.7138078,
+  "updated_at": 1796561311.5775416,
   "reflections": [
+    {
+      "id": "REFL-1796560955205",
+      "trade_id": "S20:1361063:No:BUY",
+      "strategy_id": "S20",
+      "market_title": "Will Carolina Panthers win the 2027 NFL NFC Championship?",
+      "predicted_prob": 0.96,
+      "outcome": 0,
+      "pnl": -0.01,
+      "brier_error": 0.9216,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1796560955.205979
+    },
     {
       "id": "REFL-1796544133647",
       "trade_id": "S12:1138614:Yes:BUY",
@@ -2587,19 +2600,6 @@
       "root_cause": "Divergencia de mercado estándar",
       "actionable_rule": "Mantener monitorización habitual.",
       "created_at": 1794732029.8053017
-    },
-    {
-      "id": "REFL-1794724787324",
-      "trade_id": "S20:676784:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "Anduril IPO before 2027?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.06,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1794724787.3242748
     }
   ],
   "strategy_weights": {
@@ -2616,11 +2616,11 @@
   },
   "strategy_brier_scores": {
     "S20": {
-      "brier_score": 0.6968,
-      "win_rate": 24.6,
-      "trades_count": 631,
+      "brier_score": 0.6972,
+      "win_rate": 24.5,
+      "trades_count": 632,
       "kelly_multiplier": 0.4,
-      "reliability": 0.5123,
+      "reliability": 0.5128,
       "resolution": 0.0,
       "status": "REDUCED"
     },
