@@ -1,6 +1,19 @@
 {
-  "updated_at": 1796588523.0480185,
+  "updated_at": 1796589367.7444851,
   "reflections": [
+    {
+      "id": "REFL-1796589209544",
+      "trade_id": "S20:1057916:No:BUY",
+      "strategy_id": "S20",
+      "market_title": "Will Bitcoin dip to $15,000 by December 31, 2026?",
+      "predicted_prob": 0.96,
+      "outcome": 0,
+      "pnl": -0.03,
+      "brier_error": 0.9216,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1796589209.544402
+    },
     {
       "id": "REFL-1796579516506",
       "trade_id": "S20:676789:No:BUY",
@@ -2587,19 +2600,6 @@
       "root_cause": "Divergencia de mercado estándar",
       "actionable_rule": "Mantener monitorización habitual.",
       "created_at": 1794840440.5040784
-    },
-    {
-      "id": "REFL-1794811698305",
-      "trade_id": "S20:1130722:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "Will Kendrick Lamar be the Billboard #1 top artist in 2026?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.07,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1794811698.3056035
     }
   ],
   "strategy_weights": {
@@ -2616,11 +2616,11 @@
   },
   "strategy_brier_scores": {
     "S20": {
-      "brier_score": 0.6993,
+      "brier_score": 0.6996,
       "win_rate": 24.3,
-      "trades_count": 638,
+      "trades_count": 639,
       "kelly_multiplier": 0.4,
-      "reliability": 0.5161,
+      "reliability": 0.5167,
       "resolution": 0.0,
       "status": "REDUCED"
     },
