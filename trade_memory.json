@@ -1,6 +1,32 @@
 {
-  "updated_at": 1796527359.1884062,
+  "updated_at": 1796527900.684494,
   "reflections": [
+    {
+      "id": "REFL-1796527890079",
+      "trade_id": "S20:694939:No:BUY",
+      "strategy_id": "S20",
+      "market_title": "Will Ubisoft be acquired before 2027?",
+      "predicted_prob": 0.96,
+      "outcome": 0,
+      "pnl": -0.05,
+      "brier_error": 0.9216,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1796527890.0792305
+    },
+    {
+      "id": "REFL-1796527525797",
+      "trade_id": "S20:665727:No:BUY",
+      "strategy_id": "S20",
+      "market_title": "Will Iran withdraw from the NPT before 2027?",
+      "predicted_prob": 0.96,
+      "outcome": 0,
+      "pnl": -0.08,
+      "brier_error": 0.9216,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1796527525.797582
+    },
     {
       "id": "REFL-1796500595325",
       "trade_id": "S20:1361055:No:BUY",
@@ -2574,32 +2600,6 @@
       "root_cause": "Divergencia de mercado estándar",
       "actionable_rule": "Mantener monitorización habitual.",
       "created_at": 1794701591.3438349
-    },
-    {
-      "id": "REFL-1794701591308",
-      "trade_id": "S20:1117275:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "Insurrection Act invoked by December 31?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.07,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1794701591.3085542
-    },
-    {
-      "id": "REFL-1794701591285",
-      "trade_id": "S20:1117256:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "Mahmoud Abbas out as Palestinian President by December 31?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.01,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1794701591.2851336
     }
   ],
   "strategy_weights": {
@@ -2616,11 +2616,11 @@
   },
   "strategy_brier_scores": {
     "S20": {
-      "brier_score": 0.6954,
-      "win_rate": 24.7,
-      "trades_count": 627,
+      "brier_score": 0.6961,
+      "win_rate": 24.6,
+      "trades_count": 629,
       "kelly_multiplier": 0.4,
-      "reliability": 0.5101,
+      "reliability": 0.5112,
       "resolution": 0.0,
       "status": "REDUCED"
     },
