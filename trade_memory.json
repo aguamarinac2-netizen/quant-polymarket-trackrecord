@@ -1,6 +1,19 @@
 {
-  "updated_at": 1796543526.1898646,
+  "updated_at": 1796544133.6713789,
   "reflections": [
+    {
+      "id": "REFL-1796544133647",
+      "trade_id": "S12:1138614:Yes:BUY",
+      "strategy_id": "S12",
+      "market_title": "Will Mariah Carey have a #1 song on the Billboard Hot 100 in 2026?",
+      "predicted_prob": 0.9,
+      "outcome": 0,
+      "pnl": -0.04,
+      "brier_error": 0.81,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1796544133.6471102
+    },
     {
       "id": "REFL-1796540294253",
       "trade_id": "S20:1183736:No:BUY",
@@ -2587,19 +2600,6 @@
       "root_cause": "Divergencia de mercado estándar",
       "actionable_rule": "Mantener monitorización habitual.",
       "created_at": 1794724787.3242748
-    },
-    {
-      "id": "REFL-1794715252661",
-      "trade_id": "S20:666819:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "U.S. agrees to a new trade deal with \"Canada\" before 2027?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.07,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1794715252.661248
     }
   ],
   "strategy_weights": {
@@ -2634,11 +2634,11 @@
       "status": "REDUCED"
     },
     "S12": {
-      "brier_score": 0.426,
-      "win_rate": 48.0,
-      "trades_count": 350,
+      "brier_score": 0.4271,
+      "win_rate": 47.9,
+      "trades_count": 351,
       "kelly_multiplier": 0.4,
-      "reliability": 0.1764,
+      "reliability": 0.1776,
       "resolution": 0.0,
       "status": "REDUCED"
     },
