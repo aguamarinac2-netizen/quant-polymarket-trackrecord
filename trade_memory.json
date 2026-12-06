@@ -1,6 +1,19 @@
 {
-  "updated_at": 1796565107.6202514,
+  "updated_at": 1796565831.4535558,
   "reflections": [
+    {
+      "id": "REFL-1796565441263",
+      "trade_id": "S20:1168141:Yes:BUY",
+      "strategy_id": "S20",
+      "market_title": "Will the upper bound of the target federal funds rate be 4.25% at the end of 202",
+      "predicted_prob": 0.96,
+      "outcome": 0,
+      "pnl": -0.07,
+      "brier_error": 0.9216,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1796565441.263673
+    },
     {
       "id": "REFL-1796560955205",
       "trade_id": "S20:1361063:No:BUY",
@@ -2587,19 +2600,6 @@
       "root_cause": "Divergencia de mercado estándar",
       "actionable_rule": "Mantener monitorización habitual.",
       "created_at": 1794751813.6681917
-    },
-    {
-      "id": "REFL-1794732029805",
-      "trade_id": "S20:1114327:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "Delcy Rodríguez out as leader of Venezuela by December 31, 2026?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.01,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1794732029.8053017
     }
   ],
   "strategy_weights": {
@@ -2616,11 +2616,11 @@
   },
   "strategy_brier_scores": {
     "S20": {
-      "brier_score": 0.6972,
+      "brier_score": 0.6975,
       "win_rate": 24.5,
-      "trades_count": 632,
+      "trades_count": 633,
       "kelly_multiplier": 0.4,
-      "reliability": 0.5128,
+      "reliability": 0.5134,
       "resolution": 0.0,
       "status": "REDUCED"
     },
