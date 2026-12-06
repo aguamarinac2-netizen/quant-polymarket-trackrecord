@@ -1,6 +1,19 @@
 {
-  "updated_at": 1796579410.0840976,
+  "updated_at": 1796579530.9101217,
   "reflections": [
+    {
+      "id": "REFL-1796579516506",
+      "trade_id": "S20:676789:No:BUY",
+      "strategy_id": "S20",
+      "market_title": "Remote IPO before 2027?",
+      "predicted_prob": 0.96,
+      "outcome": 0,
+      "pnl": -0.05,
+      "brier_error": 0.9216,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1796579516.506045
+    },
     {
       "id": "REFL-1796578551154",
       "trade_id": "S20:1295984:No:BUY",
@@ -2587,19 +2600,6 @@
       "root_cause": "Divergencia de mercado estándar",
       "actionable_rule": "Mantener monitorización habitual.",
       "created_at": 1794811698.3056035
-    },
-    {
-      "id": "REFL-1794810704755",
-      "trade_id": "S20:1124829:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "EU/NATO country announces peacekeeping force in Ukraine by December 31?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.01,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1794810704.7554097
     }
   ],
   "strategy_weights": {
@@ -2616,11 +2616,11 @@
   },
   "strategy_brier_scores": {
     "S20": {
-      "brier_score": 0.6989,
+      "brier_score": 0.6993,
       "win_rate": 24.3,
-      "trades_count": 637,
+      "trades_count": 638,
       "kelly_multiplier": 0.4,
-      "reliability": 0.5156,
+      "reliability": 0.5161,
       "resolution": 0.0,
       "status": "REDUCED"
     },
