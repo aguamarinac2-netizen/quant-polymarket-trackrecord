@@ -1,6 +1,32 @@
 {
-  "updated_at": 1796669726.244604,
+  "updated_at": 1796670449.152351,
   "reflections": [
+    {
+      "id": "REFL-1796670101299",
+      "trade_id": "S12:690683:Yes:BUY",
+      "strategy_id": "S12",
+      "market_title": "Will Variational launch a token by December 31, 2026?",
+      "predicted_prob": 0.9,
+      "outcome": 0,
+      "pnl": -0.84,
+      "brier_error": 0.81,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1796670101.2994156
+    },
+    {
+      "id": "REFL-1796670101108",
+      "trade_id": "S12:690683:Yes:BUY",
+      "strategy_id": "S12",
+      "market_title": "Will Variational launch a token by December 31, 2026?",
+      "predicted_prob": 0.9,
+      "outcome": 0,
+      "pnl": -0.84,
+      "brier_error": 0.81,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1796670101.1083276
+    },
     {
       "id": "REFL-1796641964687",
       "trade_id": "S20:1356655:No:BUY",
@@ -2574,32 +2600,6 @@
       "root_cause": "Divergencia de mercado estándar",
       "actionable_rule": "Mantener monitorización habitual.",
       "created_at": 1794870792.2789905
-    },
-    {
-      "id": "REFL-1794861554179",
-      "trade_id": "S20:1124834:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "US x Russia military clash by December 31, 2026?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.06,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1794861554.179728
-    },
-    {
-      "id": "REFL-1794842659057",
-      "trade_id": "S20:1125393:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "Will S&P 500 (SPX) hit $6,200 (LOW) in December?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.12,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1794842659.057133
     }
   ],
   "strategy_weights": {
@@ -2634,11 +2634,11 @@
       "status": "REDUCED"
     },
     "S12": {
-      "brier_score": 0.4259,
-      "win_rate": 48.0,
-      "trades_count": 352,
+      "brier_score": 0.4281,
+      "win_rate": 47.7,
+      "trades_count": 354,
       "kelly_multiplier": 0.4,
-      "reliability": 0.1763,
+      "reliability": 0.1786,
       "resolution": 0.0,
       "status": "REDUCED"
     },
