@@ -1,6 +1,19 @@
 {
-  "updated_at": 1796671296.759955,
+  "updated_at": 1796671536.9576688,
   "reflections": [
+    {
+      "id": "REFL-1796671374464",
+      "trade_id": "S20:690683:Yes:BUY",
+      "strategy_id": "S20",
+      "market_title": "Will Variational launch a token by December 31, 2026?",
+      "predicted_prob": 0.96,
+      "outcome": 0,
+      "pnl": -0.77,
+      "brier_error": 0.9216,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1796671374.4649453
+    },
     {
       "id": "REFL-1796670101299",
       "trade_id": "S12:690683:Yes:BUY",
@@ -2587,19 +2600,6 @@
       "root_cause": "Divergencia de mercado estándar",
       "actionable_rule": "Mantener monitorización habitual.",
       "created_at": 1794874397.5133815
-    },
-    {
-      "id": "REFL-1794870792278",
-      "trade_id": "S20:813508:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "Lecornu  out as French PM by December 31, 2026?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.22,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1794870792.2789905
     }
   ],
   "strategy_weights": {
@@ -2616,11 +2616,11 @@
   },
   "strategy_brier_scores": {
     "S20": {
-      "brier_score": 0.6946,
+      "brier_score": 0.6949,
       "win_rate": 24.8,
-      "trades_count": 645,
+      "trades_count": 646,
       "kelly_multiplier": 0.4,
-      "reliability": 0.5088,
+      "reliability": 0.5093,
       "resolution": 0.0,
       "status": "REDUCED"
     },
