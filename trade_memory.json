@@ -1,6 +1,19 @@
 {
-  "updated_at": 1796641716.865908,
+  "updated_at": 1796642499.9490242,
   "reflections": [
+    {
+      "id": "REFL-1796641964687",
+      "trade_id": "S20:1356655:No:BUY",
+      "strategy_id": "S20",
+      "market_title": "Will MetaMask launch a token by December 31, 2026?",
+      "predicted_prob": 0.96,
+      "outcome": 0,
+      "pnl": -0.03,
+      "brier_error": 0.9216,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1796641964.6870744
+    },
     {
       "id": "REFL-1796589209544",
       "trade_id": "S20:1057916:No:BUY",
@@ -2587,19 +2600,6 @@
       "root_cause": "Divergencia de mercado estándar",
       "actionable_rule": "Mantener monitorización habitual.",
       "created_at": 1794842659.057133
-    },
-    {
-      "id": "REFL-1794840440504",
-      "trade_id": "S20:692261:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "Will Pete Buttigieg announce a Presidential run before 2027?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.07,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1794840440.5040784
     }
   ],
   "strategy_weights": {
@@ -2616,11 +2616,11 @@
   },
   "strategy_brier_scores": {
     "S20": {
-      "brier_score": 0.6942,
+      "brier_score": 0.6946,
       "win_rate": 24.8,
-      "trades_count": 644,
+      "trades_count": 645,
       "kelly_multiplier": 0.4,
-      "reliability": 0.5082,
+      "reliability": 0.5088,
       "resolution": 0.0,
       "status": "REDUCED"
     },
