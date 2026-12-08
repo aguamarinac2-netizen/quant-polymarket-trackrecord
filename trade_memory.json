@@ -1,6 +1,19 @@
 {
-  "updated_at": 1796696830.5476277,
+  "updated_at": 1796697433.2272573,
   "reflections": [
+    {
+      "id": "REFL-1796697292135",
+      "trade_id": "S20:700398:No:BUY",
+      "strategy_id": "S20",
+      "market_title": "Will OpenAI be acquired before 2027?",
+      "predicted_prob": 0.96,
+      "outcome": 0,
+      "pnl": -0.05,
+      "brier_error": 0.9216,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1796697292.1351137
+    },
     {
       "id": "REFL-1796695982417",
       "trade_id": "S20:676804:No:BUY",
@@ -2587,19 +2600,6 @@
       "root_cause": "Divergencia de mercado estándar",
       "actionable_rule": "Mantener monitorización habitual.",
       "created_at": 1794874397.565186
-    },
-    {
-      "id": "REFL-1794874397541",
-      "trade_id": "S20:1125395:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "Will S&P 500 (SPX) hit $5,200 (LOW) in December?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.11,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1794874397.5417075
     }
   ],
   "strategy_weights": {
@@ -2616,11 +2616,11 @@
   },
   "strategy_brier_scores": {
     "S20": {
-      "brier_score": 0.6931,
-      "win_rate": 25.0,
-      "trades_count": 649,
+      "brier_score": 0.6935,
+      "win_rate": 24.9,
+      "trades_count": 650,
       "kelly_multiplier": 0.4,
-      "reliability": 0.5066,
+      "reliability": 0.5071,
       "resolution": 0.0,
       "status": "REDUCED"
     },
