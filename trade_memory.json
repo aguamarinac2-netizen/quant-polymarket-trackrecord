@@ -1,6 +1,19 @@
 {
-  "updated_at": 1796763624.497329,
+  "updated_at": 1796764047.6048415,
   "reflections": [
+    {
+      "id": "REFL-1796763933834",
+      "trade_id": "S20:1357385:No:BUY",
+      "strategy_id": "S20",
+      "market_title": "Will the Jacksonville Jaguars win the 2027 NFL league championship?",
+      "predicted_prob": 0.96,
+      "outcome": 0,
+      "pnl": -0.09,
+      "brier_error": 0.9216,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1796763933.8345177
+    },
     {
       "id": "REFL-1796736217734",
       "trade_id": "S20:1192821:No:BUY",
@@ -2587,19 +2600,6 @@
       "root_cause": "Divergencia de mercado estándar",
       "actionable_rule": "Mantener monitorización habitual.",
       "created_at": 1794955907.1793275
-    },
-    {
-      "id": "REFL-1794924621034",
-      "trade_id": "S20:681144:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "Will Ukraine agree to cede territory to Russia before 2027?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.15,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1794924621.0343268
     }
   ],
   "strategy_weights": {
@@ -2616,11 +2616,11 @@
   },
   "strategy_brier_scores": {
     "S20": {
-      "brier_score": 0.6903,
-      "win_rate": 25.3,
-      "trades_count": 657,
+      "brier_score": 0.6907,
+      "win_rate": 25.2,
+      "trades_count": 658,
       "kelly_multiplier": 0.4,
-      "reliability": 0.5022,
+      "reliability": 0.5027,
       "resolution": 0.0,
       "status": "REDUCED"
     },
