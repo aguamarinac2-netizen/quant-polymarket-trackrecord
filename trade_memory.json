@@ -1,6 +1,19 @@
 {
-  "updated_at": 1796736119.4206057,
+  "updated_at": 1796736542.6009626,
   "reflections": [
+    {
+      "id": "REFL-1796736217734",
+      "trade_id": "S20:1192821:No:BUY",
+      "strategy_id": "S20",
+      "market_title": "Will China’s 2026 annual GDP growth (Y/Y) be between 5.0% and 6.0%?",
+      "predicted_prob": 0.96,
+      "outcome": 0,
+      "pnl": 0.0,
+      "brier_error": 0.9216,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1796736217.7349226
+    },
     {
       "id": "REFL-1796736101252",
       "trade_id": "S20:1250830:Yes:BUY",
@@ -2587,19 +2600,6 @@
       "root_cause": "Divergencia de mercado estándar",
       "actionable_rule": "Mantener monitorización habitual.",
       "created_at": 1794924621.0343268
-    },
-    {
-      "id": "REFL-1794904834927",
-      "trade_id": "S20:1131161:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "Lai Ching-te out as President of Taiwan by December 31, 2026?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.17,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1794904834.9278462
     }
   ],
   "strategy_weights": {
@@ -2616,11 +2616,11 @@
   },
   "strategy_brier_scores": {
     "S20": {
-      "brier_score": 0.691,
+      "brier_score": 0.6914,
       "win_rate": 25.2,
-      "trades_count": 655,
+      "trades_count": 656,
       "kelly_multiplier": 0.4,
-      "reliability": 0.5033,
+      "reliability": 0.5038,
       "resolution": 0.0,
       "status": "REDUCED"
     },

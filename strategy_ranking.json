@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T13:22:18.204860+00:00",
+  "generated_at": "2026-12-08T13:29:31.757000+00:00",
   "campaign": "demo-15d",
   "strategies": [
     {
@@ -59,8 +59,8 @@
     {
       "strategy_code": "FLB",
       "strategy_name": "D: Favorite-Longshot",
-      "total": 17,
-      "open": 0,
+      "total": 18,
+      "open": 1,
       "won": 6,
       "lost": 11,
       "realized_pnl_usd": -1.12,
@@ -68,7 +68,7 @@
       "partial_fills": 0,
       "by_source": {
         "research": {
-          "total": 17,
+          "total": 18,
           "won": 6,
           "lost": 11,
           "net_pnl_usd": -1.49
@@ -167,9 +167,9 @@
     {
       "strategy_code": "S20",
       "strategy_name": "Oracle Sniping",
-      "total": 672,
+      "total": 673,
       "open": 17,
-      "won": 258,
+      "won": 259,
       "lost": 397,
       "realized_pnl_usd": -56.82,
       "unrealized_pnl_usd": -23.81,
@@ -182,14 +182,14 @@
           "net_pnl_usd": 3.3
         },
         "research": {
-          "total": 671,
-          "won": 257,
+          "total": 672,
+          "won": 258,
           "lost": 397,
           "net_pnl_usd": -83.93
         }
       },
-      "closed": 655,
-      "win_rate_pct": 39.4,
+      "closed": 656,
+      "win_rate_pct": 39.5,
       "net_pnl_usd": -80.63,
       "avg_book_slippage_bps": null,
       "verdict": "DESCARTAR"
