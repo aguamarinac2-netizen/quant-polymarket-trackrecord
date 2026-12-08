@@ -1,6 +1,19 @@
 {
-  "updated_at": 1796695923.2569597,
+  "updated_at": 1796696527.6381793,
   "reflections": [
+    {
+      "id": "REFL-1796695982417",
+      "trade_id": "S20:676804:No:BUY",
+      "strategy_id": "S20",
+      "market_title": "Will OpenAI launch a new consumer hardware product by December 31, 2026?",
+      "predicted_prob": 0.96,
+      "outcome": 0,
+      "pnl": -0.12,
+      "brier_error": 0.9216,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1796695982.4171824
+    },
     {
       "id": "REFL-1796671374464",
       "trade_id": "S20:690683:Yes:BUY",
@@ -2587,19 +2600,6 @@
       "root_cause": "Divergencia de mercado estándar",
       "actionable_rule": "Mantener monitorización habitual.",
       "created_at": 1794874397.5417075
-    },
-    {
-      "id": "REFL-1794874397513",
-      "trade_id": "S20:1125394:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "Will S&P 500 (SPX) hit $5,800 (LOW) in December?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.02,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1794874397.5133815
     }
   ],
   "strategy_weights": {
@@ -2616,11 +2616,11 @@
   },
   "strategy_brier_scores": {
     "S20": {
-      "brier_score": 0.6928,
+      "brier_score": 0.6931,
       "win_rate": 25.0,
-      "trades_count": 648,
+      "trades_count": 649,
       "kelly_multiplier": 0.4,
-      "reliability": 0.506,
+      "reliability": 0.5066,
       "resolution": 0.0,
       "status": "REDUCED"
     },
