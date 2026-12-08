@@ -1,6 +1,19 @@
 {
-  "updated_at": 1796732014.5232084,
+  "updated_at": 1796732497.2763243,
   "reflections": [
+    {
+      "id": "REFL-1796732282932",
+      "trade_id": "S20:1323318:No:BUY",
+      "strategy_id": "S20",
+      "market_title": "Will the US federal government take a stake in OpenAI?",
+      "predicted_prob": 0.96,
+      "outcome": 0,
+      "pnl": -2.41,
+      "brier_error": 0.9216,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1796732282.9326222
+    },
     {
       "id": "REFL-1796697292135",
       "trade_id": "S20:700398:No:BUY",
@@ -2587,19 +2600,6 @@
       "root_cause": "Divergencia de mercado estándar",
       "actionable_rule": "Mantener monitorización habitual.",
       "created_at": 1794874402.6337636
-    },
-    {
-      "id": "REFL-1794874397565",
-      "trade_id": "S20:1058988:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "Will any Category 4 hurricane make landfall in the US in before 2027?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.02,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1794874397.565186
     }
   ],
   "strategy_weights": {
@@ -2616,11 +2616,11 @@
   },
   "strategy_brier_scores": {
     "S20": {
-      "brier_score": 0.6903,
-      "win_rate": 25.3,
-      "trades_count": 653,
+      "brier_score": 0.6907,
+      "win_rate": 25.2,
+      "trades_count": 654,
       "kelly_multiplier": 0.4,
-      "reliability": 0.5022,
+      "reliability": 0.5027,
       "resolution": 0.0,
       "status": "REDUCED"
     },
