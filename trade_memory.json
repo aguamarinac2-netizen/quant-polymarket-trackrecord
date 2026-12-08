@@ -1,6 +1,45 @@
 {
-  "updated_at": 1796735636.7661157,
+  "updated_at": 1796736119.4206057,
   "reflections": [
+    {
+      "id": "REFL-1796736101252",
+      "trade_id": "S20:1250830:Yes:BUY",
+      "strategy_id": "S20",
+      "market_title": "Will there be at least 7500 measles cases in the U.S. in 2026?",
+      "predicted_prob": 0.96,
+      "outcome": 0,
+      "pnl": -0.09,
+      "brier_error": 0.9216,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1796736101.2520905
+    },
+    {
+      "id": "REFL-1796736101224",
+      "trade_id": "S12:1250830:Yes:BUY",
+      "strategy_id": "S12",
+      "market_title": "Will there be at least 7500 measles cases in the U.S. in 2026?",
+      "predicted_prob": 0.9,
+      "outcome": 0,
+      "pnl": -0.2,
+      "brier_error": 0.81,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1796736101.2248342
+    },
+    {
+      "id": "REFL-1796736101001",
+      "trade_id": "S12:1250830:Yes:BUY",
+      "strategy_id": "S12",
+      "market_title": "Will there be at least 7500 measles cases in the U.S. in 2026?",
+      "predicted_prob": 0.9,
+      "outcome": 0,
+      "pnl": -0.1,
+      "brier_error": 0.81,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1796736101.0012298
+    },
     {
       "id": "REFL-1796732282932",
       "trade_id": "S20:1323318:No:BUY",
@@ -2561,45 +2600,6 @@
       "root_cause": "Divergencia de mercado estándar",
       "actionable_rule": "Mantener monitorización habitual.",
       "created_at": 1794904834.9278462
-    },
-    {
-      "id": "REFL-1794888060627",
-      "trade_id": "S20:690651:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "Will Felix Protocol launch a token by December 31, 2026?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.09,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1794888060.6277113
-    },
-    {
-      "id": "REFL-1794883795140",
-      "trade_id": "S20:1132824:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "Will Argentina’s annual inflation in 2026 be between 25% and 29.9%?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.07,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1794883795.1402075
-    },
-    {
-      "id": "REFL-1794874402633",
-      "trade_id": "S20:700395:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "Will Lovable be acquired before 2027?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.06,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1794874402.6337636
     }
   ],
   "strategy_weights": {
@@ -2616,11 +2616,11 @@
   },
   "strategy_brier_scores": {
     "S20": {
-      "brier_score": 0.6907,
+      "brier_score": 0.691,
       "win_rate": 25.2,
-      "trades_count": 654,
+      "trades_count": 655,
       "kelly_multiplier": 0.4,
-      "reliability": 0.5027,
+      "reliability": 0.5033,
       "resolution": 0.0,
       "status": "REDUCED"
     },
@@ -2634,11 +2634,11 @@
       "status": "REDUCED"
     },
     "S12": {
-      "brier_score": 0.4281,
-      "win_rate": 47.7,
-      "trades_count": 354,
+      "brier_score": 0.4302,
+      "win_rate": 47.5,
+      "trades_count": 356,
       "kelly_multiplier": 0.4,
-      "reliability": 0.1786,
+      "reliability": 0.1809,
       "resolution": 0.0,
       "status": "REDUCED"
     },
