@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T03:53:18.246023+00:00",
+  "generated_at": "2026-12-09T04:02:40.300854+00:00",
   "campaign": "demo-15d",
   "strategies": [
     {
@@ -113,24 +113,24 @@
     {
       "strategy_code": "S24",
       "strategy_name": "S24: Order Flow Imbalance",
-      "total": 15,
-      "open": 1,
+      "total": 16,
+      "open": 2,
       "won": 4,
       "lost": 10,
       "realized_pnl_usd": -19.01,
-      "unrealized_pnl_usd": -5.61,
+      "unrealized_pnl_usd": -5.19,
       "partial_fills": 0,
       "by_source": {
         "research": {
-          "total": 15,
+          "total": 16,
           "won": 4,
           "lost": 10,
-          "net_pnl_usd": -24.62
+          "net_pnl_usd": -24.2
         }
       },
       "closed": 14,
       "win_rate_pct": 28.6,
-      "net_pnl_usd": -24.62,
+      "net_pnl_usd": -24.2,
       "avg_book_slippage_bps": null,
       "verdict": "DESCARTAR"
     },
