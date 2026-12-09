@@ -1,6 +1,19 @@
 {
-  "updated_at": 1796822327.7103279,
+  "updated_at": 1796822509.2530603,
   "reflections": [
+    {
+      "id": "REFL-1796822400460",
+      "trade_id": "S20:1321866:No:BUY",
+      "strategy_id": "S20",
+      "market_title": "Canva IPO before 2027?",
+      "predicted_prob": 0.96,
+      "outcome": 0,
+      "pnl": -1.75,
+      "brier_error": 0.9216,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1796822400.4609363
+    },
     {
       "id": "REFL-1796820142033",
       "trade_id": "S20:668329:No:BUY",
@@ -2587,19 +2600,6 @@
       "root_cause": "Divergencia de mercado estándar",
       "actionable_rule": "Mantener monitorización habitual.",
       "created_at": 1794984502.76735
-    },
-    {
-      "id": "REFL-1794983511096",
-      "trade_id": "S20:950854:Yes:BUY",
-      "strategy_id": "S20",
-      "market_title": "Will the S&P 500 have the best performance in 2026?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.07,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1794983511.0963545
     }
   ],
   "strategy_weights": {
@@ -2616,11 +2616,11 @@
   },
   "strategy_brier_scores": {
     "S20": {
-      "brier_score": 0.6887,
-      "win_rate": 25.5,
-      "trades_count": 664,
+      "brier_score": 0.689,
+      "win_rate": 25.4,
+      "trades_count": 665,
       "kelly_multiplier": 0.4,
-      "reliability": 0.4996,
+      "reliability": 0.5001,
       "resolution": 0.0,
       "status": "REDUCED"
     },
