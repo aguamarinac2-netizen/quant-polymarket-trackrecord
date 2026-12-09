@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T02:47:21.184712+00:00",
+  "generated_at": "2026-12-09T02:52:58.262838+00:00",
   "campaign": "demo-15d",
   "strategies": [
     {
@@ -60,25 +60,25 @@
       "strategy_code": "FLB",
       "strategy_name": "D: Favorite-Longshot",
       "total": 19,
-      "open": 2,
-      "won": 6,
+      "open": 1,
+      "won": 7,
       "lost": 11,
-      "realized_pnl_usd": -1.12,
-      "unrealized_pnl_usd": -0.5,
+      "realized_pnl_usd": 0.01,
+      "unrealized_pnl_usd": 0.71,
       "partial_fills": 0,
       "by_source": {
         "research": {
           "total": 19,
-          "won": 6,
+          "won": 7,
           "lost": 11,
-          "net_pnl_usd": -1.62
+          "net_pnl_usd": 0.72
         }
       },
-      "closed": 17,
-      "win_rate_pct": 35.3,
-      "net_pnl_usd": -1.62,
+      "closed": 18,
+      "win_rate_pct": 38.9,
+      "net_pnl_usd": 0.72,
       "avg_book_slippage_bps": null,
-      "verdict": "DESCARTAR"
+      "verdict": "PROMETEDORA"
     },
     {
       "strategy_code": "MM",
@@ -142,7 +142,7 @@
       "won": 198,
       "lost": 158,
       "realized_pnl_usd": -37.11,
-      "unrealized_pnl_usd": -18.11,
+      "unrealized_pnl_usd": -18.13,
       "partial_fills": 0,
       "by_source": {
         "realistic": {
@@ -155,12 +155,12 @@
           "total": 233,
           "won": 118,
           "lost": 112,
-          "net_pnl_usd": -50.36
+          "net_pnl_usd": -50.38
         }
       },
       "closed": 356,
       "win_rate_pct": 55.6,
-      "net_pnl_usd": -55.22,
+      "net_pnl_usd": -55.24,
       "avg_book_slippage_bps": null,
       "verdict": "DESCARTAR"
     },
@@ -172,7 +172,7 @@
       "won": 261,
       "lost": 399,
       "realized_pnl_usd": -56.43,
-      "unrealized_pnl_usd": -23.04,
+      "unrealized_pnl_usd": -22.97,
       "partial_fills": 0,
       "by_source": {
         "realistic": {
@@ -185,12 +185,12 @@
           "total": 678,
           "won": 260,
           "lost": 399,
-          "net_pnl_usd": -82.77
+          "net_pnl_usd": -82.7
         }
       },
       "closed": 660,
       "win_rate_pct": 39.5,
-      "net_pnl_usd": -79.47,
+      "net_pnl_usd": -79.4,
       "avg_book_slippage_bps": null,
       "verdict": "DESCARTAR"
     },
