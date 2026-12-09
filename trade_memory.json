@@ -1,6 +1,19 @@
 {
-  "updated_at": 1796791913.0285664,
+  "updated_at": 1796792574.5158012,
   "reflections": [
+    {
+      "id": "REFL-1796792426252",
+      "trade_id": "S20:1215430:Yes:BUY",
+      "strategy_id": "S20",
+      "market_title": "Will UK annual GDP growth in 2026 be between 1% and 2%?",
+      "predicted_prob": 0.96,
+      "outcome": 0,
+      "pnl": -0.05,
+      "brier_error": 0.9216,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1796792426.252228
+    },
     {
       "id": "REFL-1796789084503",
       "trade_id": "S24:559664:Yes:BUY",
@@ -2587,19 +2600,6 @@
       "root_cause": "Divergencia de mercado estándar",
       "actionable_rule": "Mantener monitorización habitual.",
       "created_at": 1794980255.4067168
-    },
-    {
-      "id": "REFL-1794967562498",
-      "trade_id": "S20:666657:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "Will Robert F. Kennedy Jr. leave the Trump administration before 2027?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.08,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1794967562.4982715
     }
   ],
   "strategy_weights": {
@@ -2616,11 +2616,11 @@
   },
   "strategy_brier_scores": {
     "S20": {
-      "brier_score": 0.69,
+      "brier_score": 0.6903,
       "win_rate": 25.3,
-      "trades_count": 660,
+      "trades_count": 661,
       "kelly_multiplier": 0.4,
-      "reliability": 0.5017,
+      "reliability": 0.5022,
       "resolution": 0.0,
       "status": "REDUCED"
     },
