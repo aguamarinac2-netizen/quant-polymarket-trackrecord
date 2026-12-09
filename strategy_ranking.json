@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T22:52:59.601894+00:00",
+  "generated_at": "2026-12-09T23:06:55.735354+00:00",
   "campaign": "demo-15d",
   "strategies": [
     {
@@ -64,19 +64,19 @@
       "won": 7,
       "lost": 11,
       "realized_pnl_usd": 0.01,
-      "unrealized_pnl_usd": 0.74,
+      "unrealized_pnl_usd": 0.71,
       "partial_fills": 0,
       "by_source": {
         "research": {
           "total": 19,
           "won": 7,
           "lost": 11,
-          "net_pnl_usd": 0.75
+          "net_pnl_usd": 0.72
         }
       },
       "closed": 18,
       "win_rate_pct": 38.9,
-      "net_pnl_usd": 0.75,
+      "net_pnl_usd": 0.72,
       "avg_book_slippage_bps": null,
       "verdict": "PROMETEDORA"
     },
@@ -118,19 +118,19 @@
       "won": 5,
       "lost": 10,
       "realized_pnl_usd": -19.08,
-      "unrealized_pnl_usd": -5.17,
+      "unrealized_pnl_usd": -5.62,
       "partial_fills": 0,
       "by_source": {
         "research": {
           "total": 17,
           "won": 5,
           "lost": 10,
-          "net_pnl_usd": -24.25
+          "net_pnl_usd": -24.7
         }
       },
       "closed": 15,
       "win_rate_pct": 33.3,
-      "net_pnl_usd": -24.25,
+      "net_pnl_usd": -24.7,
       "avg_book_slippage_bps": null,
       "verdict": "DESCARTAR"
     },
@@ -142,7 +142,7 @@
       "won": 198,
       "lost": 158,
       "realized_pnl_usd": -37.11,
-      "unrealized_pnl_usd": -17.82,
+      "unrealized_pnl_usd": -17.73,
       "partial_fills": 0,
       "by_source": {
         "realistic": {
@@ -155,24 +155,24 @@
           "total": 234,
           "won": 118,
           "lost": 112,
-          "net_pnl_usd": -50.07
+          "net_pnl_usd": -49.98
         }
       },
       "closed": 356,
       "win_rate_pct": 55.6,
-      "net_pnl_usd": -54.93,
+      "net_pnl_usd": -54.84,
       "avg_book_slippage_bps": null,
       "verdict": "DESCARTAR"
     },
     {
       "strategy_code": "S20",
       "strategy_name": "Oracle Sniping",
-      "total": 684,
-      "open": 16,
+      "total": 685,
+      "open": 17,
       "won": 266,
       "lost": 402,
       "realized_pnl_usd": -58.43,
-      "unrealized_pnl_usd": -24.26,
+      "unrealized_pnl_usd": -23.99,
       "partial_fills": 0,
       "by_source": {
         "realistic": {
@@ -182,15 +182,15 @@
           "net_pnl_usd": 3.3
         },
         "research": {
-          "total": 683,
+          "total": 684,
           "won": 265,
           "lost": 402,
-          "net_pnl_usd": -85.99
+          "net_pnl_usd": -85.72
         }
       },
       "closed": 668,
       "win_rate_pct": 39.8,
-      "net_pnl_usd": -82.69,
+      "net_pnl_usd": -82.42,
       "avg_book_slippage_bps": null,
       "verdict": "DESCARTAR"
     },
