@@ -1,6 +1,19 @@
 {
-  "updated_at": 1796836037.016904,
+  "updated_at": 1796836820.6139135,
   "reflections": [
+    {
+      "id": "REFL-1796836725387",
+      "trade_id": "S20:694938:No:BUY",
+      "strategy_id": "S20",
+      "market_title": "Will Viking Therapeutics be acquired before 2027?",
+      "predicted_prob": 0.96,
+      "outcome": 0,
+      "pnl": -0.23,
+      "brier_error": 0.9216,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1796836725.387643
+    },
     {
       "id": "REFL-1796833980080",
       "trade_id": "S20:1090496:No:BUY",
@@ -2587,19 +2600,6 @@
       "root_cause": "Divergencia de mercado estándar",
       "actionable_rule": "Mantener monitorización habitual.",
       "created_at": 1795039591.130101
-    },
-    {
-      "id": "REFL-1795015464787",
-      "trade_id": "S20:692259:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "Will Gavin Newsom announce a Presidential run before 2027?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.04,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1795015464.7871103
     }
   ],
   "strategy_weights": {
@@ -2616,11 +2616,11 @@
   },
   "strategy_brier_scores": {
     "S20": {
-      "brier_score": 0.6897,
+      "brier_score": 0.69,
       "win_rate": 25.3,
-      "trades_count": 667,
+      "trades_count": 668,
       "kelly_multiplier": 0.4,
-      "reliability": 0.5012,
+      "reliability": 0.5017,
       "resolution": 0.0,
       "status": "REDUCED"
     },
