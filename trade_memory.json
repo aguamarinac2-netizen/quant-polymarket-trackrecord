@@ -1,6 +1,19 @@
 {
-  "updated_at": 1796819861.5517416,
+  "updated_at": 1796820521.9818673,
   "reflections": [
+    {
+      "id": "REFL-1796820142033",
+      "trade_id": "S20:668329:No:BUY",
+      "strategy_id": "S20",
+      "market_title": "Will Mamadu Iaia Djaló win the 2025 Guinea-Bissau presidential election?",
+      "predicted_prob": 0.98,
+      "outcome": 0,
+      "pnl": -0.03,
+      "brier_error": 0.9604,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1796820142.0339522
+    },
     {
       "id": "REFL-1796792426252",
       "trade_id": "S20:1215430:Yes:BUY",
@@ -2587,19 +2600,6 @@
       "root_cause": "Divergencia de mercado estándar",
       "actionable_rule": "Mantener monitorización habitual.",
       "created_at": 1794983511.0963545
-    },
-    {
-      "id": "REFL-1794980255406",
-      "trade_id": "S20:670058:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "NYSE marketwide circuit breaker before 2027?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.07,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1794980255.4067168
     }
   ],
   "strategy_weights": {
@@ -2616,11 +2616,11 @@
   },
   "strategy_brier_scores": {
     "S20": {
-      "brier_score": 0.6882,
+      "brier_score": 0.6887,
       "win_rate": 25.5,
-      "trades_count": 663,
+      "trades_count": 664,
       "kelly_multiplier": 0.4,
-      "reliability": 0.499,
+      "reliability": 0.4996,
       "resolution": 0.0,
       "status": "REDUCED"
     },
