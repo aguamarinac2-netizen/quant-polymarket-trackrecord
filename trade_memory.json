@@ -1,6 +1,19 @@
 {
-  "updated_at": 1796822509.2530603,
+  "updated_at": 1796823231.4907112,
   "reflections": [
+    {
+      "id": "REFL-1796822729589",
+      "trade_id": "S20:1357389:No:BUY",
+      "strategy_id": "S20",
+      "market_title": "Will the Los Angeles Rams win the 2027 NFL league championship?",
+      "predicted_prob": 0.96,
+      "outcome": 0,
+      "pnl": -0.02,
+      "brier_error": 0.9216,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1796822729.589481
+    },
     {
       "id": "REFL-1796822400460",
       "trade_id": "S20:1321866:No:BUY",
@@ -2587,19 +2600,6 @@
       "root_cause": "Divergencia de mercado estándar",
       "actionable_rule": "Mantener monitorización habitual.",
       "created_at": 1794991528.183494
-    },
-    {
-      "id": "REFL-1794984502767",
-      "trade_id": "S20:1122084:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "OKX IPO in 2026?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.13,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1794984502.76735
     }
   ],
   "strategy_weights": {
@@ -2616,11 +2616,11 @@
   },
   "strategy_brier_scores": {
     "S20": {
-      "brier_score": 0.689,
+      "brier_score": 0.6894,
       "win_rate": 25.4,
-      "trades_count": 665,
+      "trades_count": 666,
       "kelly_multiplier": 0.4,
-      "reliability": 0.5001,
+      "reliability": 0.5007,
       "resolution": 0.0,
       "status": "REDUCED"
     },
