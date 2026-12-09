@@ -1,6 +1,19 @@
 {
-  "updated_at": 1796788901.7511933,
+  "updated_at": 1796789201.975948,
   "reflections": [
+    {
+      "id": "REFL-1796789084503",
+      "trade_id": "S24:559664:Yes:BUY",
+      "strategy_id": "S24",
+      "market_title": "Will Raphael Warnock win the 2028 Democratic presidential nomination?",
+      "predicted_prob": 0.76,
+      "outcome": 0,
+      "pnl": -0.07,
+      "brier_error": 0.5776,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1796789084.5037525
+    },
     {
       "id": "REFL-1796767794075",
       "trade_id": "S20:1357380:No:BUY",
@@ -2587,19 +2600,6 @@
       "root_cause": "Divergencia de mercado estándar",
       "actionable_rule": "Mantener monitorización habitual.",
       "created_at": 1794967562.4982715
-    },
-    {
-      "id": "REFL-1794956002062",
-      "trade_id": "S20:1098290:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "Will Nicolás Maduro be sentenced to between 20 and 40 years in prison?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.6,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1794956002.0626512
     }
   ],
   "strategy_weights": {
@@ -2679,11 +2679,11 @@
       "status": "REDUCED"
     },
     "S24": {
-      "brier_score": 0.4662,
-      "win_rate": 21.4,
-      "trades_count": 14,
+      "brier_score": 0.4736,
+      "win_rate": 20.0,
+      "trades_count": 15,
       "kelly_multiplier": 0.4,
-      "reliability": 0.2978,
+      "reliability": 0.3136,
       "resolution": 0.0,
       "status": "REDUCED"
     },
