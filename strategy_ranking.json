@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T18:41:08.234526+00:00",
+  "generated_at": "2026-12-10T18:52:29.522054+00:00",
   "campaign": "demo-15d",
   "strategies": [
     {
@@ -142,7 +142,7 @@
       "won": 201,
       "lost": 158,
       "realized_pnl_usd": -35.97,
-      "unrealized_pnl_usd": -16.74,
+      "unrealized_pnl_usd": -16.72,
       "partial_fills": 0,
       "by_source": {
         "realistic": {
@@ -155,24 +155,24 @@
           "total": 234,
           "won": 120,
           "lost": 112,
-          "net_pnl_usd": -48.97
+          "net_pnl_usd": -48.95
         }
       },
       "closed": 359,
       "win_rate_pct": 56.0,
-      "net_pnl_usd": -52.71,
+      "net_pnl_usd": -52.69,
       "avg_book_slippage_bps": null,
       "verdict": "DESCARTAR"
     },
     {
       "strategy_code": "S20",
       "strategy_name": "Oracle Sniping",
-      "total": 690,
-      "open": 15,
+      "total": 692,
+      "open": 17,
       "won": 271,
       "lost": 404,
       "realized_pnl_usd": -58.25,
-      "unrealized_pnl_usd": -24.07,
+      "unrealized_pnl_usd": -24.02,
       "partial_fills": 0,
       "by_source": {
         "realistic": {
@@ -182,15 +182,15 @@
           "net_pnl_usd": 3.3
         },
         "research": {
-          "total": 689,
+          "total": 691,
           "won": 270,
           "lost": 404,
-          "net_pnl_usd": -85.62
+          "net_pnl_usd": -85.57
         }
       },
       "closed": 675,
       "win_rate_pct": 40.1,
-      "net_pnl_usd": -82.32,
+      "net_pnl_usd": -82.27,
       "avg_book_slippage_bps": null,
       "verdict": "DESCARTAR"
     },
