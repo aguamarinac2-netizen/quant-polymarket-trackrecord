@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T02:07:37.543438+00:00",
+  "generated_at": "2026-12-10T02:22:29.495807+00:00",
   "campaign": "demo-15d",
   "strategies": [
     {
@@ -64,19 +64,19 @@
       "won": 7,
       "lost": 11,
       "realized_pnl_usd": 0.01,
-      "unrealized_pnl_usd": 0.71,
+      "unrealized_pnl_usd": 0.7,
       "partial_fills": 0,
       "by_source": {
         "research": {
           "total": 19,
           "won": 7,
           "lost": 11,
-          "net_pnl_usd": 0.72
+          "net_pnl_usd": 0.71
         }
       },
       "closed": 18,
       "win_rate_pct": 38.9,
-      "net_pnl_usd": 0.72,
+      "net_pnl_usd": 0.71,
       "avg_book_slippage_bps": null,
       "verdict": "PROMETEDORA"
     },
@@ -113,8 +113,8 @@
     {
       "strategy_code": "S24",
       "strategy_name": "S24: Order Flow Imbalance",
-      "total": 17,
-      "open": 1,
+      "total": 18,
+      "open": 2,
       "won": 5,
       "lost": 11,
       "realized_pnl_usd": -19.56,
@@ -122,7 +122,7 @@
       "partial_fills": 0,
       "by_source": {
         "research": {
-          "total": 17,
+          "total": 18,
           "won": 5,
           "lost": 11,
           "net_pnl_usd": -25.26
@@ -142,7 +142,7 @@
       "won": 198,
       "lost": 158,
       "realized_pnl_usd": -37.11,
-      "unrealized_pnl_usd": -17.84,
+      "unrealized_pnl_usd": -17.79,
       "partial_fills": 0,
       "by_source": {
         "realistic": {
@@ -155,12 +155,12 @@
           "total": 234,
           "won": 118,
           "lost": 112,
-          "net_pnl_usd": -50.09
+          "net_pnl_usd": -50.04
         }
       },
       "closed": 356,
       "win_rate_pct": 55.6,
-      "net_pnl_usd": -54.95,
+      "net_pnl_usd": -54.9,
       "avg_book_slippage_bps": null,
       "verdict": "DESCARTAR"
     },
@@ -172,7 +172,7 @@
       "won": 267,
       "lost": 402,
       "realized_pnl_usd": -58.34,
-      "unrealized_pnl_usd": -24.08,
+      "unrealized_pnl_usd": -23.99,
       "partial_fills": 0,
       "by_source": {
         "realistic": {
@@ -185,12 +185,12 @@
           "total": 684,
           "won": 266,
           "lost": 402,
-          "net_pnl_usd": -85.72
+          "net_pnl_usd": -85.63
         }
       },
       "closed": 669,
       "win_rate_pct": 39.9,
-      "net_pnl_usd": -82.42,
+      "net_pnl_usd": -82.33,
       "avg_book_slippage_bps": null,
       "verdict": "DESCARTAR"
     },
