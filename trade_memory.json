@@ -1,6 +1,19 @@
 {
-  "updated_at": 1796910725.921924,
+  "updated_at": 1796910846.752656,
   "reflections": [
+    {
+      "id": "REFL-1796910837603",
+      "trade_id": "FLB:559663:No:BUY",
+      "strategy_id": "FLB",
+      "market_title": "Will J.B. Pritzker win the 2028 Democratic presidential nomination?",
+      "predicted_prob": 0.6,
+      "outcome": 0,
+      "pnl": -0.15,
+      "brier_error": 0.36,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1796910837.6036496
+    },
     {
       "id": "REFL-1796908447908",
       "trade_id": "S20:559706:No:BUY",
@@ -2587,19 +2600,6 @@
       "root_cause": "Divergencia de mercado estándar",
       "actionable_rule": "Mantener monitorización habitual.",
       "created_at": 1795047210.3776793
-    },
-    {
-      "id": "REFL-1795047205203",
-      "trade_id": "S20:665265:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "Will Donald Trump visit Germany in 2026?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.08,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1795047205.20359
     }
   ],
   "strategy_weights": {
@@ -2697,11 +2697,11 @@
       "status": "REDUCED"
     },
     "FLB": {
-      "brier_score": 0.3378,
-      "win_rate": 11.1,
-      "trades_count": 18,
+      "brier_score": 0.3389,
+      "win_rate": 10.5,
+      "trades_count": 19,
       "kelly_multiplier": 0.4,
-      "reliability": 0.239,
+      "reliability": 0.2448,
       "resolution": 0.0,
       "status": "REDUCED"
     }
