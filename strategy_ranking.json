@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T05:38:14.575330+00:00",
+  "generated_at": "2026-12-10T05:53:02.069478+00:00",
   "campaign": "demo-15d",
   "strategies": [
     {
@@ -118,19 +118,19 @@
       "won": 5,
       "lost": 11,
       "realized_pnl_usd": -19.56,
-      "unrealized_pnl_usd": -5.72,
+      "unrealized_pnl_usd": -5.67,
       "partial_fills": 0,
       "by_source": {
         "research": {
           "total": 18,
           "won": 5,
           "lost": 11,
-          "net_pnl_usd": -25.28
+          "net_pnl_usd": -25.23
         }
       },
       "closed": 16,
       "win_rate_pct": 31.2,
-      "net_pnl_usd": -25.28,
+      "net_pnl_usd": -25.23,
       "avg_book_slippage_bps": null,
       "verdict": "DESCARTAR"
     },
@@ -142,7 +142,7 @@
       "won": 199,
       "lost": 158,
       "realized_pnl_usd": -36.99,
-      "unrealized_pnl_usd": -17.8,
+      "unrealized_pnl_usd": -17.7,
       "partial_fills": 0,
       "by_source": {
         "realistic": {
@@ -155,24 +155,24 @@
           "total": 234,
           "won": 119,
           "lost": 112,
-          "net_pnl_usd": -49.93
+          "net_pnl_usd": -49.83
         }
       },
       "closed": 357,
       "win_rate_pct": 55.7,
-      "net_pnl_usd": -54.79,
+      "net_pnl_usd": -54.69,
       "avg_book_slippage_bps": null,
       "verdict": "DESCARTAR"
     },
     {
       "strategy_code": "S20",
       "strategy_name": "Oracle Sniping",
-      "total": 687,
-      "open": 18,
+      "total": 688,
+      "open": 19,
       "won": 267,
       "lost": 402,
       "realized_pnl_usd": -58.34,
-      "unrealized_pnl_usd": -24.03,
+      "unrealized_pnl_usd": -23.93,
       "partial_fills": 0,
       "by_source": {
         "realistic": {
@@ -182,15 +182,15 @@
           "net_pnl_usd": 3.3
         },
         "research": {
-          "total": 686,
+          "total": 687,
           "won": 266,
           "lost": 402,
-          "net_pnl_usd": -85.67
+          "net_pnl_usd": -85.57
         }
       },
       "closed": 669,
       "win_rate_pct": 39.9,
-      "net_pnl_usd": -82.37,
+      "net_pnl_usd": -82.27,
       "avg_book_slippage_bps": null,
       "verdict": "DESCARTAR"
     },
