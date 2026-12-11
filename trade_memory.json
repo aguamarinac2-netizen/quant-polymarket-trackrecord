@@ -1,6 +1,19 @@
 {
-  "updated_at": 1796965049.9291618,
+  "updated_at": 1796965594.262576,
   "reflections": [
+    {
+      "id": "REFL-1796965191727",
+      "trade_id": "S20:1348502:No:BUY",
+      "strategy_id": "S20",
+      "market_title": "Will South Korea’s 2026 Annual Inflation be at least 3.0%?",
+      "predicted_prob": 0.96,
+      "outcome": 0,
+      "pnl": -0.03,
+      "brier_error": 0.9216,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1796965191.7275357
+    },
     {
       "id": "REFL-1796961920636",
       "trade_id": "S24:559664:No:BUY",
@@ -2587,19 +2600,6 @@
       "root_cause": "Divergencia de mercado estándar",
       "actionable_rule": "Mantener monitorización habitual.",
       "created_at": 1795153060.23762
-    },
-    {
-      "id": "REFL-1795140369316",
-      "trade_id": "S20:701829:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "Will Chainlink reach $20 by December 31, 2026?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.06,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1795140369.3161898
     }
   ],
   "strategy_weights": {
@@ -2616,11 +2616,11 @@
   },
   "strategy_brier_scores": {
     "S20": {
-      "brier_score": 0.6857,
-      "win_rate": 25.8,
-      "trades_count": 679,
+      "brier_score": 0.686,
+      "win_rate": 25.7,
+      "trades_count": 680,
       "kelly_multiplier": 0.4,
-      "reliability": 0.495,
+      "reliability": 0.4956,
       "resolution": 0.0,
       "status": "REDUCED"
     },
