@@ -1,6 +1,19 @@
 {
-  "updated_at": 1797025931.2625847,
+  "updated_at": 1797026500.0670207,
   "reflections": [
+    {
+      "id": "REFL-1797026500045",
+      "trade_id": "S20:1370611:No:BUY",
+      "strategy_id": "S20",
+      "market_title": "Will Anthropic be the first company to have an AI model hit 1550 on Chatbot Aren",
+      "predicted_prob": 0.96,
+      "outcome": 0,
+      "pnl": -0.79,
+      "brier_error": 0.9216,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1797026500.0457957
+    },
     {
       "id": "REFL-1796968114827",
       "trade_id": "S20:1361082:No:BUY",
@@ -2587,19 +2600,6 @@
       "root_cause": "Divergencia de mercado estándar",
       "actionable_rule": "Mantener monitorización habitual.",
       "created_at": 1795188272.2975552
-    },
-    {
-      "id": "REFL-1795157309687",
-      "trade_id": "S20:701858:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "Will Pump.fun reach $0.0090 by December 31, 2026?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.08,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1795157309.68755
     }
   ],
   "strategy_weights": {
@@ -2616,11 +2616,11 @@
   },
   "strategy_brier_scores": {
     "S20": {
-      "brier_score": 0.6844,
+      "brier_score": 0.6847,
       "win_rate": 25.9,
-      "trades_count": 683,
+      "trades_count": 684,
       "kelly_multiplier": 0.4,
-      "reliability": 0.493,
+      "reliability": 0.4935,
       "resolution": 0.0,
       "status": "REDUCED"
     },
