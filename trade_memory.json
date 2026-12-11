@@ -1,6 +1,19 @@
 {
-  "updated_at": 1796961431.193726,
+  "updated_at": 1796962034.5316796,
   "reflections": [
+    {
+      "id": "REFL-1796961920636",
+      "trade_id": "S24:559664:No:BUY",
+      "strategy_id": "S24",
+      "market_title": "Will Raphael Warnock win the 2028 Democratic presidential nomination?",
+      "predicted_prob": 0.76,
+      "outcome": 0,
+      "pnl": -0.08,
+      "brier_error": 0.5776,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1796961920.636719
+    },
     {
       "id": "REFL-1796961063905",
       "trade_id": "S20:561280:No:BUY",
@@ -2587,19 +2600,6 @@
       "root_cause": "Divergencia de mercado estándar",
       "actionable_rule": "Mantener monitorización habitual.",
       "created_at": 1795140369.3161898
-    },
-    {
-      "id": "REFL-1795128807914",
-      "trade_id": "S20:1090451:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "Will Alexander Volkanovski be the next fighter to be ranked first in the UFC Pou",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.08,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1795128807.914746
     }
   ],
   "strategy_weights": {
@@ -2679,11 +2679,11 @@
       "status": "REDUCED"
     },
     "S24": {
-      "brier_score": 0.4801,
-      "win_rate": 18.8,
-      "trades_count": 16,
+      "brier_score": 0.4858,
+      "win_rate": 17.6,
+      "trades_count": 17,
       "kelly_multiplier": 0.4,
-      "reliability": 0.3278,
+      "reliability": 0.3405,
       "resolution": 0.0,
       "status": "REDUCED"
     },
