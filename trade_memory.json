@@ -1,6 +1,19 @@
 {
-  "updated_at": 1796967767.9200087,
+  "updated_at": 1796968372.3287444,
   "reflections": [
+    {
+      "id": "REFL-1796968114827",
+      "trade_id": "S20:1361082:No:BUY",
+      "strategy_id": "S20",
+      "market_title": "Will New England Patriots win the 2027 NFL AFC Championship?",
+      "predicted_prob": 0.96,
+      "outcome": 0,
+      "pnl": -0.02,
+      "brier_error": 0.9216,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1796968114.827775
+    },
     {
       "id": "REFL-1796965191727",
       "trade_id": "S20:1348502:No:BUY",
@@ -2587,19 +2600,6 @@
       "root_cause": "Divergencia de mercado estándar",
       "actionable_rule": "Mantener monitorización habitual.",
       "created_at": 1795157309.68755
-    },
-    {
-      "id": "REFL-1795153060237",
-      "trade_id": "S20:1068684:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "Will Rabby launch a token by December 31, 2026?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.08,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1795153060.23762
     }
   ],
   "strategy_weights": {
@@ -2616,11 +2616,11 @@
   },
   "strategy_brier_scores": {
     "S20": {
-      "brier_score": 0.686,
+      "brier_score": 0.6864,
       "win_rate": 25.7,
-      "trades_count": 680,
+      "trades_count": 681,
       "kelly_multiplier": 0.4,
-      "reliability": 0.4956,
+      "reliability": 0.4961,
       "resolution": 0.0,
       "status": "REDUCED"
     },
