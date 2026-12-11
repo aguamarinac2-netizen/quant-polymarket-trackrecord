@@ -13999,14 +13999,14 @@
       "order_type": "LIMIT",
       "entry_price": 0.9469,
       "signal_entry_price": 0.945,
-      "current_price": 0.9835,
+      "current_price": 0.9855,
       "target_price": 0.99,
-      "stop_loss": 0.8883,
+      "stop_loss": 0.9658,
       "initial_stop_loss": 0.8883,
-      "peak_price": 0.9835,
-      "break_even_active": false,
-      "trailing_stop_active": false,
-      "trailing_stop_price": null,
+      "peak_price": 0.9855,
+      "break_even_active": true,
+      "trailing_stop_active": true,
+      "trailing_stop_price": 0.9658,
       "shares": 10.54,
       "position_size_usd": 9.98,
       "execution_price": 0.9469,
@@ -14023,8 +14023,8 @@
       "horizon": "medium_long",
       "horizon_label": "\ud83d\uddd3\ufe0f Largo (>15d)",
       "status": "OPEN",
-      "unrealized_pnl_usd": 0.39,
-      "unrealized_pnl_pct": 3.87,
+      "unrealized_pnl_usd": 0.41,
+      "unrealized_pnl_pct": 4.08,
       "realized_pnl_usd": 0.0,
       "realized_pnl_pct": 0.0,
       "close_reason": null,
@@ -15015,7 +15015,8 @@
       "realized_pnl_pct": 5.67,
       "close_reason": "\ud83c\udfaf Take Profit alcanzado ($0.990 >= $0.990)",
       "closed_at": "2026-12-10T16:43:26.390715+00:00",
-      "engine": "paper"
+      "engine": "paper",
+      "ai_post_mortem_done": true
     },
     "S12:1175525:Yes:BUY": {
       "trade_id": "S12:1175525:Yes:BUY",
@@ -15054,15 +15055,15 @@
       "risk_reward_ratio": 0.79,
       "horizon": "medium_long",
       "horizon_label": "\ud83d\uddd3\ufe0f Largo (>15d)",
-      "status": "OPEN",
+      "status": "LOST",
       "unrealized_pnl_usd": -0.02,
       "unrealized_pnl_pct": -0.2,
-      "realized_pnl_usd": 0.0,
-      "realized_pnl_pct": 0.0,
-      "close_reason": null,
-      "closed_at": null,
+      "realized_pnl_usd": -0.07,
+      "realized_pnl_pct": -0.2,
+      "close_reason": "\u23f1\ufe0f Time-Stop 48h (Capital liberado: rotaci\u00f3n r\u00e1pida tras 48.0h estancado)",
+      "closed_at": "2026-12-11T01:24:06.468843+00:00",
       "engine": "paper"
     }
   },
-  "updated_at": "2026-12-10T16:43:26.390761+00:00"
+  "updated_at": "2026-12-11T01:24:06.468864+00:00"
 }

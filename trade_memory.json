@@ -1,6 +1,32 @@
 {
-  "updated_at": 1796952086.1088054,
+  "updated_at": 1796952448.268785,
   "reflections": [
+    {
+      "id": "REFL-1796952246692",
+      "trade_id": "S12:1175525:Yes:BUY",
+      "strategy_id": "S12",
+      "market_title": "Will Coingecko be acquired in 2026?",
+      "predicted_prob": 0.9,
+      "outcome": 0,
+      "pnl": -0.07,
+      "brier_error": 0.81,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1796952246.6929426
+    },
+    {
+      "id": "REFL-1796952246495",
+      "trade_id": "S12:1175525:Yes:BUY",
+      "strategy_id": "S12",
+      "market_title": "Will Coingecko be acquired in 2026?",
+      "predicted_prob": 0.9,
+      "outcome": 0,
+      "pnl": -0.07,
+      "brier_error": 0.81,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1796952246.4952989
+    },
     {
       "id": "REFL-1796950676220",
       "trade_id": "S20:1361087:No:BUY",
@@ -2574,32 +2600,6 @@
       "root_cause": "Divergencia de mercado estándar",
       "actionable_rule": "Mantener monitorización habitual.",
       "created_at": 1795128714.679614
-    },
-    {
-      "id": "REFL-1795097428144",
-      "trade_id": "S20:716823:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "Extended FDV above $500M one day after launch?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.11,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1795097428.1448874
-    },
-    {
-      "id": "REFL-1795077641714",
-      "trade_id": "S20:1168140:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "Will the upper bound of the target federal funds rate be 4.0% at the end of 2026",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.11,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1795077641.7141542
     }
   ],
   "strategy_weights": {
@@ -2634,11 +2634,11 @@
       "status": "REDUCED"
     },
     "S12": {
-      "brier_score": 0.4267,
-      "win_rate": 47.9,
-      "trades_count": 359,
+      "brier_score": 0.4288,
+      "win_rate": 47.6,
+      "trades_count": 361,
       "kelly_multiplier": 0.4,
-      "reliability": 0.1771,
+      "reliability": 0.1794,
       "resolution": 0.0,
       "status": "REDUCED"
     },
