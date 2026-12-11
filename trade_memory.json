@@ -1,6 +1,19 @@
 {
-  "updated_at": 1797030096.3399646,
+  "updated_at": 1797030398.945143,
   "reflections": [
+    {
+      "id": "REFL-1797030360993",
+      "trade_id": "S20:1370609:No:BUY",
+      "strategy_id": "S20",
+      "market_title": "Will OpenAI be the first company to have an AI model hit 1550 on Chatbot Arena i",
+      "predicted_prob": 0.96,
+      "outcome": 0,
+      "pnl": -0.09,
+      "brier_error": 0.9216,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1797030360.993219
+    },
     {
       "id": "REFL-1797026500045",
       "trade_id": "S20:1370611:No:BUY",
@@ -2587,19 +2600,6 @@
       "root_cause": "Divergencia de mercado estándar",
       "actionable_rule": "Mantener monitorización habitual.",
       "created_at": 1795207168.9185514
-    },
-    {
-      "id": "REFL-1795188272297",
-      "trade_id": "S20:701922:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "Will UNI reach $15.50 by December 31, 2026?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.08,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1795188272.2975552
     }
   ],
   "strategy_weights": {
@@ -2616,11 +2616,11 @@
   },
   "strategy_brier_scores": {
     "S20": {
-      "brier_score": 0.6847,
-      "win_rate": 25.9,
-      "trades_count": 684,
+      "brier_score": 0.6851,
+      "win_rate": 25.8,
+      "trades_count": 685,
       "kelly_multiplier": 0.4,
-      "reliability": 0.4935,
+      "reliability": 0.4941,
       "resolution": 0.0,
       "status": "REDUCED"
     },
