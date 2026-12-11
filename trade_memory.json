@@ -1,6 +1,19 @@
 {
-  "updated_at": 1796950641.7999432,
+  "updated_at": 1796951243.7229187,
   "reflections": [
+    {
+      "id": "REFL-1796950676220",
+      "trade_id": "S20:1361087:No:BUY",
+      "strategy_id": "S20",
+      "market_title": "Will Pittsburgh Steelers win the 2027 NFL AFC Championship?",
+      "predicted_prob": 0.96,
+      "outcome": 0,
+      "pnl": -0.07,
+      "brier_error": 0.9216,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1796950676.2203374
+    },
     {
       "id": "REFL-1796920290374",
       "trade_id": "S20:1013250:No:BUY",
@@ -2587,19 +2600,6 @@
       "root_cause": "Divergencia de mercado estándar",
       "actionable_rule": "Mantener monitorización habitual.",
       "created_at": 1795077641.7141542
-    },
-    {
-      "id": "REFL-1795060868255",
-      "trade_id": "S20:690660:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "Will prjx launch a token by December 31, 2026?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.08,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1795060868.255861
     }
   ],
   "strategy_weights": {
@@ -2616,11 +2616,11 @@
   },
   "strategy_brier_scores": {
     "S20": {
-      "brier_score": 0.686,
+      "brier_score": 0.6863,
       "win_rate": 25.7,
-      "trades_count": 676,
+      "trades_count": 677,
       "kelly_multiplier": 0.4,
-      "reliability": 0.4955,
+      "reliability": 0.496,
       "resolution": 0.0,
       "status": "REDUCED"
     },
