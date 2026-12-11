@@ -1,6 +1,19 @@
 {
-  "updated_at": 1797032268.9710834,
+  "updated_at": 1797032812.8732412,
   "reflections": [
+    {
+      "id": "REFL-1797032682739",
+      "trade_id": "S20:1068728:No:BUY",
+      "strategy_id": "S20",
+      "market_title": "Will USDT market cap hit $200B before 2027?",
+      "predicted_prob": 0.96,
+      "outcome": 0,
+      "pnl": -1.67,
+      "brier_error": 0.9216,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1797032682.7394621
+    },
     {
       "id": "REFL-1797030360993",
       "trade_id": "S20:1370609:No:BUY",
@@ -2587,19 +2600,6 @@
       "root_cause": "Divergencia de mercado estándar",
       "actionable_rule": "Mantener monitorización habitual.",
       "created_at": 1795218106.5718532
-    },
-    {
-      "id": "REFL-1795207168918",
-      "trade_id": "S20:677027:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "Will the 10-year Treasury yield hit 5.7% before 2027?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.04,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1795207168.9185514
     }
   ],
   "strategy_weights": {
@@ -2616,11 +2616,11 @@
   },
   "strategy_brier_scores": {
     "S20": {
-      "brier_score": 0.6851,
+      "brier_score": 0.6854,
       "win_rate": 25.8,
-      "trades_count": 685,
+      "trades_count": 686,
       "kelly_multiplier": 0.4,
-      "reliability": 0.4941,
+      "reliability": 0.4946,
       "resolution": 0.0,
       "status": "REDUCED"
     },
