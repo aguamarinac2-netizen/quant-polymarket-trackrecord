@@ -1,28 +1,28 @@
 {
-  "generated_at": "2026-12-11T22:07:09.016945+00:00",
+  "generated_at": "2026-12-11T22:16:49.263870+00:00",
   "campaign": "demo-15d",
   "strategies": [
     {
       "strategy_code": "S03",
       "strategy_name": "S03: Nothing Ever Happens",
       "total": 12,
-      "open": 1,
-      "won": 10,
+      "open": 0,
+      "won": 11,
       "lost": 1,
-      "realized_pnl_usd": 16.35,
-      "unrealized_pnl_usd": 23.8,
+      "realized_pnl_usd": 20.84,
+      "unrealized_pnl_usd": 24.29,
       "partial_fills": 0,
       "by_source": {
         "research": {
           "total": 12,
-          "won": 10,
+          "won": 11,
           "lost": 1,
-          "net_pnl_usd": 40.15
+          "net_pnl_usd": 45.13
         }
       },
-      "closed": 11,
-      "win_rate_pct": 90.9,
-      "net_pnl_usd": 40.15,
+      "closed": 12,
+      "win_rate_pct": 91.7,
+      "net_pnl_usd": 45.13,
       "avg_book_slippage_bps": null,
       "verdict": "CANDIDATA_REAL"
     },
@@ -172,7 +172,7 @@
       "won": 277,
       "lost": 407,
       "realized_pnl_usd": -58.12,
-      "unrealized_pnl_usd": -23.43,
+      "unrealized_pnl_usd": -23.47,
       "partial_fills": 0,
       "by_source": {
         "realistic": {
@@ -185,12 +185,12 @@
           "total": 705,
           "won": 276,
           "lost": 407,
-          "net_pnl_usd": -84.85
+          "net_pnl_usd": -84.89
         }
       },
       "closed": 684,
       "win_rate_pct": 40.5,
-      "net_pnl_usd": -81.55,
+      "net_pnl_usd": -81.59,
       "avg_book_slippage_bps": null,
       "verdict": "DESCARTAR"
     },
