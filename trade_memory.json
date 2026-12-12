@@ -1,6 +1,19 @@
 {
-  "updated_at": 1797067329.6561625,
+  "updated_at": 1797067993.7528121,
   "reflections": [
+    {
+      "id": "REFL-1797067872553",
+      "trade_id": "S20:920404:No:BUY",
+      "strategy_id": "S20",
+      "market_title": "Variational FDV above $2B one day after launch?",
+      "predicted_prob": 0.96,
+      "outcome": 0,
+      "pnl": -0.21,
+      "brier_error": 0.9216,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1797067872.553032
+    },
     {
       "id": "REFL-1797054757764",
       "trade_id": "S20:678445:No:BUY",
@@ -2587,19 +2600,6 @@
       "root_cause": "Divergencia de mercado estándar",
       "actionable_rule": "Mantener monitorización habitual.",
       "created_at": 1795220009.9412808
-    },
-    {
-      "id": "REFL-1795220009914",
-      "trade_id": "S20:1131482:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "Will a country leave BRICS in 2026?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.11,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1795220009.914575
     }
   ],
   "strategy_weights": {
@@ -2616,11 +2616,11 @@
   },
   "strategy_brier_scores": {
     "S20": {
-      "brier_score": 0.6861,
+      "brier_score": 0.6864,
       "win_rate": 25.7,
-      "trades_count": 688,
+      "trades_count": 689,
       "kelly_multiplier": 0.4,
-      "reliability": 0.4957,
+      "reliability": 0.4962,
       "resolution": 0.0,
       "status": "REDUCED"
     },
