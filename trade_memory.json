@@ -1,6 +1,19 @@
 {
-  "updated_at": 1797070708.0171,
+  "updated_at": 1797070888.1558466,
   "reflections": [
+    {
+      "id": "REFL-1797070876343",
+      "trade_id": "S20:676997:No:BUY",
+      "strategy_id": "S20",
+      "market_title": "Will Nicki Minaj release a new song in 2026?",
+      "predicted_prob": 0.96,
+      "outcome": 0,
+      "pnl": -0.07,
+      "brier_error": 0.9216,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1797070876.3433683
+    },
     {
       "id": "REFL-1797067872553",
       "trade_id": "S20:920404:No:BUY",
@@ -2587,19 +2600,6 @@
       "root_cause": "Divergencia de mercado estándar",
       "actionable_rule": "Mantener monitorización habitual.",
       "created_at": 1795220015.127792
-    },
-    {
-      "id": "REFL-1795220009941",
-      "trade_id": "S20:665326:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "Will the US recognize Palestine before 2027?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.06,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1795220009.9412808
     }
   ],
   "strategy_weights": {
@@ -2616,11 +2616,11 @@
   },
   "strategy_brier_scores": {
     "S20": {
-      "brier_score": 0.6864,
+      "brier_score": 0.6868,
       "win_rate": 25.7,
-      "trades_count": 689,
+      "trades_count": 690,
       "kelly_multiplier": 0.4,
-      "reliability": 0.4962,
+      "reliability": 0.4967,
       "resolution": 0.0,
       "status": "REDUCED"
     },
