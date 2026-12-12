@@ -1,6 +1,19 @@
 {
-  "updated_at": 1797087124.6724162,
+  "updated_at": 1797087848.5314586,
   "reflections": [
+    {
+      "id": "REFL-1797087279132",
+      "trade_id": "S20:1294328:No:BUY",
+      "strategy_id": "S20",
+      "market_title": "Will OpenAI release a social network in 2026?",
+      "predicted_prob": 0.96,
+      "outcome": 0,
+      "pnl": -0.07,
+      "brier_error": 0.9216,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1797087279.13301
+    },
     {
       "id": "REFL-1797070876343",
       "trade_id": "S20:676997:No:BUY",
@@ -2587,19 +2600,6 @@
       "root_cause": "Divergencia de mercado estándar",
       "actionable_rule": "Mantener monitorización habitual.",
       "created_at": 1795220020.1863675
-    },
-    {
-      "id": "REFL-1795220015127",
-      "trade_id": "S20:700396:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "Will Perplexity AI be acquired before 2027?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.17,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1795220015.127792
     }
   ],
   "strategy_weights": {
@@ -2616,11 +2616,11 @@
   },
   "strategy_brier_scores": {
     "S20": {
-      "brier_score": 0.6868,
-      "win_rate": 25.7,
-      "trades_count": 690,
+      "brier_score": 0.6871,
+      "win_rate": 25.6,
+      "trades_count": 691,
       "kelly_multiplier": 0.4,
-      "reliability": 0.4967,
+      "reliability": 0.4972,
       "resolution": 0.0,
       "status": "REDUCED"
     },
