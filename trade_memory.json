@@ -1,6 +1,19 @@
 {
-  "updated_at": 1797054730.3256407,
+  "updated_at": 1797055394.5983732,
   "reflections": [
+    {
+      "id": "REFL-1797054757764",
+      "trade_id": "S20:678445:No:BUY",
+      "strategy_id": "S20",
+      "market_title": "Will Spider-Man: Brand New Day have the best domestic opening weekend in 2026?",
+      "predicted_prob": 0.96,
+      "outcome": 0,
+      "pnl": -0.12,
+      "brier_error": 0.9216,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1797054757.7646737
+    },
     {
       "id": "REFL-1797049286856",
       "trade_id": "S20:1038568:No:BUY",
@@ -2587,19 +2600,6 @@
       "root_cause": "Divergencia de mercado estándar",
       "actionable_rule": "Mantener monitorización habitual.",
       "created_at": 1795220009.914575
-    },
-    {
-      "id": "REFL-1795220004976",
-      "trade_id": "S20:943525:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "Will Daylight launch a token by December 31, 2026?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.07,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1795220004.976897
     }
   ],
   "strategy_weights": {
@@ -2616,11 +2616,11 @@
   },
   "strategy_brier_scores": {
     "S20": {
-      "brier_score": 0.6857,
-      "win_rate": 25.8,
-      "trades_count": 687,
+      "brier_score": 0.6861,
+      "win_rate": 25.7,
+      "trades_count": 688,
       "kelly_multiplier": 0.4,
-      "reliability": 0.4951,
+      "reliability": 0.4957,
       "resolution": 0.0,
       "status": "REDUCED"
     },
