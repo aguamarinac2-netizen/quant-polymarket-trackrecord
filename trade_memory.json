@@ -1,6 +1,19 @@
 {
-  "updated_at": 1797146569.551238,
+  "updated_at": 1797147471.775967,
   "reflections": [
+    {
+      "id": "REFL-1797147110150",
+      "trade_id": "S20:1250957:No:BUY",
+      "strategy_id": "S20",
+      "market_title": "Will there be at least 12500 measles cases in the U.S. in 2026?",
+      "predicted_prob": 0.96,
+      "outcome": 0,
+      "pnl": -0.07,
+      "brier_error": 0.9216,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1797147110.1504807
+    },
     {
       "id": "REFL-1797140006124",
       "trade_id": "S12:1372803:Yes:BUY",
@@ -2587,19 +2600,6 @@
       "root_cause": "Divergencia de mercado estándar",
       "actionable_rule": "Mantener monitorización habitual.",
       "created_at": 1795301521.2038653
-    },
-    {
-      "id": "REFL-1795270233352",
-      "trade_id": "S20:668331:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "Will João Bernardo Vieira win the 2025 Guinea-Bissau presidential election?",
-      "predicted_prob": 0.98,
-      "outcome": 0,
-      "pnl": -0.05,
-      "brier_error": 0.9604,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1795270233.3524997
     }
   ],
   "strategy_weights": {
@@ -2616,11 +2616,11 @@
   },
   "strategy_brier_scores": {
     "S20": {
-      "brier_score": 0.6822,
+      "brier_score": 0.6825,
       "win_rate": 26.1,
-      "trades_count": 696,
+      "trades_count": 697,
       "kelly_multiplier": 0.4,
-      "reliability": 0.4897,
+      "reliability": 0.4902,
       "resolution": 0.0,
       "status": "REDUCED"
     },
