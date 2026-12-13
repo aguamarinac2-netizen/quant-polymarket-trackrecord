@@ -1,6 +1,32 @@
 {
-  "updated_at": 1797127621.9708254,
+  "updated_at": 1797128526.4099174,
   "reflections": [
+    {
+      "id": "REFL-1797128227210",
+      "trade_id": "S12:1073792:Yes:BUY",
+      "strategy_id": "S12",
+      "market_title": "Will there be between 14 and 16 earthquakes of magnitude 7.0 or higher worldwide",
+      "predicted_prob": 0.9,
+      "outcome": 0,
+      "pnl": -0.17,
+      "brier_error": 0.81,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1797128227.2104104
+    },
+    {
+      "id": "REFL-1797128227000",
+      "trade_id": "S12:1073792:Yes:BUY",
+      "strategy_id": "S12",
+      "market_title": "Will there be between 14 and 16 earthquakes of magnitude 7.0 or higher worldwide",
+      "predicted_prob": 0.9,
+      "outcome": 0,
+      "pnl": -0.17,
+      "brier_error": 0.81,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1797128227.0001972
+    },
     {
       "id": "REFL-1797087279132",
       "trade_id": "S20:1294328:No:BUY",
@@ -2574,32 +2600,6 @@
       "root_cause": "Divergencia de mercado estándar",
       "actionable_rule": "Mantener monitorización habitual.",
       "created_at": 1795250448.9877803
-    },
-    {
-      "id": "REFL-1795233673686",
-      "trade_id": "S20:677407:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "China x Taiwan military clash before 2027?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.07,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1795233673.6866245
-    },
-    {
-      "id": "REFL-1795220020186",
-      "trade_id": "S20:676777:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "Discord IPO before 2027?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.03,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1795220020.1863675
     }
   ],
   "strategy_weights": {
@@ -2634,11 +2634,11 @@
       "status": "REDUCED"
     },
     "S12": {
-      "brier_score": 0.4288,
-      "win_rate": 47.6,
-      "trades_count": 361,
+      "brier_score": 0.4309,
+      "win_rate": 47.4,
+      "trades_count": 363,
       "kelly_multiplier": 0.4,
-      "reliability": 0.1794,
+      "reliability": 0.1816,
       "resolution": 0.0,
       "status": "REDUCED"
     },
