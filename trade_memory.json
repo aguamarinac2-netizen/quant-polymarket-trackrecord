@@ -1,6 +1,19 @@
 {
-  "updated_at": 1797164613.2080367,
+  "updated_at": 1797165456.6655438,
   "reflections": [
+    {
+      "id": "REFL-1797165058491",
+      "trade_id": "S20:1363329:No:BUY",
+      "strategy_id": "S20",
+      "market_title": "Will Trump wear a Yarmulke in 2026?",
+      "predicted_prob": 0.96,
+      "outcome": 0,
+      "pnl": -0.05,
+      "brier_error": 0.9216,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1797165058.4919412
+    },
     {
       "id": "REFL-1797147110150",
       "trade_id": "S20:1250957:No:BUY",
@@ -2587,19 +2600,6 @@
       "root_cause": "Divergencia de mercado estándar",
       "actionable_rule": "Mantener monitorización habitual.",
       "created_at": 1795301614.4632342
-    },
-    {
-      "id": "REFL-1795301521203",
-      "trade_id": "S20:668328:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "Will Umaro Sissoco Embaló win the 2025 Guinea-Bissau presidential election?",
-      "predicted_prob": 0.98,
-      "outcome": 0,
-      "pnl": -0.06,
-      "brier_error": 0.9604,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1795301521.2038653
     }
   ],
   "strategy_weights": {
@@ -2616,11 +2616,11 @@
   },
   "strategy_brier_scores": {
     "S20": {
-      "brier_score": 0.6825,
-      "win_rate": 26.1,
-      "trades_count": 697,
+      "brier_score": 0.6819,
+      "win_rate": 26.2,
+      "trades_count": 699,
       "kelly_multiplier": 0.4,
-      "reliability": 0.4902,
+      "reliability": 0.4893,
       "resolution": 0.0,
       "status": "REDUCED"
     },
