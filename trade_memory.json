@@ -1,6 +1,19 @@
 {
-  "updated_at": 1797174569.9230638,
+  "updated_at": 1797175292.648389,
   "reflections": [
+    {
+      "id": "REFL-1797174759047",
+      "trade_id": "S12:1131457:Yes:BUY",
+      "strategy_id": "S12",
+      "market_title": "Will SpaceX have between 140-159 launches in 2026?",
+      "predicted_prob": 0.9,
+      "outcome": 0,
+      "pnl": -0.2,
+      "brier_error": 0.81,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1797174759.0476475
+    },
     {
       "id": "REFL-1797165058491",
       "trade_id": "S20:1363329:No:BUY",
@@ -2587,19 +2600,6 @@
       "root_cause": "Divergencia de mercado estándar",
       "actionable_rule": "Mantener monitorización habitual.",
       "created_at": 1795325867.8304458
-    },
-    {
-      "id": "REFL-1795301614463",
-      "trade_id": "S20:666823:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "U.S. agrees to a new trade deal with \"Argentina\" before 2027?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.07,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1795301614.4632342
     }
   ],
   "strategy_weights": {
@@ -2634,11 +2634,11 @@
       "status": "REDUCED"
     },
     "S12": {
-      "brier_score": 0.433,
-      "win_rate": 47.1,
-      "trades_count": 365,
+      "brier_score": 0.434,
+      "win_rate": 47.0,
+      "trades_count": 366,
       "kelly_multiplier": 0.4,
-      "reliability": 0.1838,
+      "reliability": 0.1849,
       "resolution": 0.0,
       "status": "REDUCED"
     },
