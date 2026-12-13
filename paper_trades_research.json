@@ -90380,7 +90380,8 @@
       "realized_pnl_pct": -1.25,
       "close_reason": "\u23f1\ufe0f Time-Stop 48h (Capital liberado: rotaci\u00f3n r\u00e1pida tras 48.0h estancado)",
       "closed_at": "2026-12-13T02:17:07.045708+00:00",
-      "engine": "paper"
+      "engine": "paper",
+      "ai_post_mortem_done": true
     },
     "S20:1357392:No:BUY": {
       "trade_id": "S20:1357392:No:BUY",
@@ -90419,13 +90420,13 @@
       "risk_reward_ratio": 0.52,
       "horizon": "medium_long",
       "horizon_label": "\ud83d\uddd3\ufe0f Largo (>15d)",
-      "status": "OPEN",
+      "status": "WON",
       "unrealized_pnl_usd": 0.1,
       "unrealized_pnl_pct": 1.04,
-      "realized_pnl_usd": 0.0,
-      "realized_pnl_pct": 0.0,
-      "close_reason": null,
-      "closed_at": null,
+      "realized_pnl_usd": 0.07,
+      "realized_pnl_pct": 1.04,
+      "close_reason": "\u23f1\ufe0f Time-Stop 48h (Capital liberado: rotaci\u00f3n r\u00e1pida tras 48.0h estancado)",
+      "closed_at": "2026-12-13T02:39:35.960120+00:00",
       "engine": "paper"
     },
     "S12:1372803:Yes:BUY": {
@@ -90442,7 +90443,7 @@
       "order_type": "LIMIT",
       "entry_price": 0.9324,
       "signal_entry_price": 0.9305,
-      "current_price": 0.93,
+      "current_price": 0.928,
       "target_price": 0.99,
       "stop_loss": 0.8747,
       "initial_stop_loss": 0.8747,
@@ -90466,8 +90467,8 @@
       "horizon": "medium_long",
       "horizon_label": "\ud83d\uddd3\ufe0f Largo (>15d)",
       "status": "OPEN",
-      "unrealized_pnl_usd": -0.03,
-      "unrealized_pnl_pct": -0.26,
+      "unrealized_pnl_usd": -0.05,
+      "unrealized_pnl_pct": -0.47,
       "realized_pnl_usd": 0.0,
       "realized_pnl_pct": 0.0,
       "close_reason": null,
@@ -90580,7 +90581,7 @@
       "order_type": "LIMIT",
       "entry_price": 0.9544,
       "signal_entry_price": 0.9525,
-      "current_price": 0.9755,
+      "current_price": 0.975,
       "target_price": 0.998,
       "stop_loss": 0.9049,
       "initial_stop_loss": 0.9049,
@@ -90605,7 +90606,7 @@
       "horizon_label": "\ud83d\uddd3\ufe0f Largo (>15d)",
       "status": "OPEN",
       "unrealized_pnl_usd": 0.22,
-      "unrealized_pnl_pct": 2.21,
+      "unrealized_pnl_pct": 2.16,
       "realized_pnl_usd": 0.0,
       "realized_pnl_pct": 0.0,
       "close_reason": null,
@@ -91214,5 +91215,5 @@
       "engine": "paper"
     }
   },
-  "updated_at": "2026-12-13T02:17:07.046330+00:00"
+  "updated_at": "2026-12-13T02:39:35.960621+00:00"
 }
