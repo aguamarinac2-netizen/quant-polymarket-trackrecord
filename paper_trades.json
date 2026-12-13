@@ -15265,11 +15265,11 @@
       "order_type": "LIMIT",
       "entry_price": 0.9399,
       "signal_entry_price": 0.938,
-      "current_price": 0.9375,
+      "current_price": 0.7145,
       "target_price": 0.99,
       "stop_loss": 0.8817,
       "initial_stop_loss": 0.8817,
-      "peak_price": 0.9385,
+      "peak_price": 0.949,
       "break_even_active": false,
       "trailing_stop_active": false,
       "trailing_stop_price": null,
@@ -15288,13 +15288,13 @@
       "risk_reward_ratio": 0.92,
       "horizon": "flash",
       "horizon_label": "\u26a1 Flash (<48h)",
-      "status": "OPEN",
-      "unrealized_pnl_usd": -0.03,
-      "unrealized_pnl_pct": -0.26,
-      "realized_pnl_usd": 0.0,
-      "realized_pnl_pct": 0.0,
-      "close_reason": null,
-      "closed_at": null,
+      "status": "LOST",
+      "unrealized_pnl_usd": -2.39,
+      "unrealized_pnl_pct": -23.98,
+      "realized_pnl_usd": -2.44,
+      "realized_pnl_pct": -23.98,
+      "close_reason": "\ud83d\uded1 Stop Loss activado ($0.715 <= $0.882)",
+      "closed_at": "2026-12-13T20:02:03.113085+00:00",
       "engine": "paper"
     },
     "S12:1394404:Yes:BUY": {
@@ -15311,7 +15311,7 @@
       "order_type": "LIMIT",
       "entry_price": 0.9649,
       "signal_entry_price": 0.963,
-      "current_price": 0.9649,
+      "current_price": 0.963,
       "target_price": 0.99,
       "stop_loss": 0.9052,
       "initial_stop_loss": 0.9052,
@@ -15335,8 +15335,8 @@
       "horizon": "medium_long",
       "horizon_label": "\ud83d\uddd3\ufe0f Largo (>15d)",
       "status": "OPEN",
-      "unrealized_pnl_usd": 0.0,
-      "unrealized_pnl_pct": 0.0,
+      "unrealized_pnl_usd": -0.02,
+      "unrealized_pnl_pct": -0.2,
       "realized_pnl_usd": 0.0,
       "realized_pnl_pct": 0.0,
       "close_reason": null,
@@ -15344,5 +15344,5 @@
       "engine": "paper"
     }
   },
-  "updated_at": "2026-12-13T14:40:36.417125+00:00"
+  "updated_at": "2026-12-13T20:02:03.113123+00:00"
 }
