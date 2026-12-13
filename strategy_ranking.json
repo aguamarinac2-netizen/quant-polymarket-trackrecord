@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T05:22:54.874865+00:00",
+  "generated_at": "2026-12-13T05:37:18.256449+00:00",
   "campaign": "demo-15d",
   "strategies": [
     {
@@ -138,41 +138,41 @@
       "strategy_code": "S12",
       "strategy_name": "S12: High Prob Harvesting",
       "total": 372,
-      "open": 9,
+      "open": 7,
       "won": 201,
-      "lost": 162,
-      "realized_pnl_usd": -36.45,
-      "unrealized_pnl_usd": -17.23,
+      "lost": 164,
+      "realized_pnl_usd": -36.61,
+      "unrealized_pnl_usd": -17.21,
       "partial_fills": 0,
       "by_source": {
         "realistic": {
           "total": 133,
           "won": 81,
-          "lost": 48,
-          "net_pnl_usd": -4.13
+          "lost": 49,
+          "net_pnl_usd": -4.21
         },
         "research": {
           "total": 239,
           "won": 120,
-          "lost": 114,
-          "net_pnl_usd": -49.55
+          "lost": 115,
+          "net_pnl_usd": -49.61
         }
       },
-      "closed": 363,
-      "win_rate_pct": 55.4,
-      "net_pnl_usd": -53.68,
+      "closed": 365,
+      "win_rate_pct": 55.1,
+      "net_pnl_usd": -53.82,
       "avg_book_slippage_bps": null,
       "verdict": "DESCARTAR"
     },
     {
       "strategy_code": "S20",
       "strategy_name": "Oracle Sniping",
-      "total": 708,
-      "open": 12,
+      "total": 709,
+      "open": 13,
       "won": 283,
       "lost": 413,
       "realized_pnl_usd": -59.86,
-      "unrealized_pnl_usd": -24.64,
+      "unrealized_pnl_usd": -24.45,
       "partial_fills": 0,
       "by_source": {
         "realistic": {
@@ -182,15 +182,15 @@
           "net_pnl_usd": 3.3
         },
         "research": {
-          "total": 707,
+          "total": 708,
           "won": 282,
           "lost": 413,
-          "net_pnl_usd": -87.8
+          "net_pnl_usd": -87.61
         }
       },
       "closed": 696,
       "win_rate_pct": 40.7,
-      "net_pnl_usd": -84.5,
+      "net_pnl_usd": -84.31,
       "avg_book_slippage_bps": null,
       "verdict": "DESCARTAR"
     },

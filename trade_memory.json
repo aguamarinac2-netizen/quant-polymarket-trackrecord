@@ -1,6 +1,32 @@
 {
-  "updated_at": 1797139325.294271,
+  "updated_at": 1797140233.4594638,
   "reflections": [
+    {
+      "id": "REFL-1797140006124",
+      "trade_id": "S12:1372803:Yes:BUY",
+      "strategy_id": "S12",
+      "market_title": "Will the sender of the “I beat Bush” email to Epstein not be revealed in 2026?",
+      "predicted_prob": 0.9,
+      "outcome": 0,
+      "pnl": -0.08,
+      "brier_error": 0.81,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1797140006.1243184
+    },
+    {
+      "id": "REFL-1797140005932",
+      "trade_id": "S12:1372803:Yes:BUY",
+      "strategy_id": "S12",
+      "market_title": "Will the sender of the “I beat Bush” email to Epstein not be revealed in 2026?",
+      "predicted_prob": 0.9,
+      "outcome": 0,
+      "pnl": -0.08,
+      "brier_error": 0.81,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1797140005.932847
+    },
     {
       "id": "REFL-1797128227210",
       "trade_id": "S12:1073792:Yes:BUY",
@@ -2574,32 +2600,6 @@
       "root_cause": "Divergencia de mercado estándar",
       "actionable_rule": "Mantener monitorización habitual.",
       "created_at": 1795270233.3524997
-    },
-    {
-      "id": "REFL-1795263406758",
-      "trade_id": "S20:651327:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "Will Gavin Newsom announce a Presidential run by December 31, 2026?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.02,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1795263406.758437
-    },
-    {
-      "id": "REFL-1795250448987",
-      "trade_id": "S20:680601:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "Negative GDP growth in 2026?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.05,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1795250448.9877803
     }
   ],
   "strategy_weights": {
@@ -2634,11 +2634,11 @@
       "status": "REDUCED"
     },
     "S12": {
-      "brier_score": 0.4309,
-      "win_rate": 47.4,
-      "trades_count": 363,
+      "brier_score": 0.433,
+      "win_rate": 47.1,
+      "trades_count": 365,
       "kelly_multiplier": 0.4,
-      "reliability": 0.1816,
+      "reliability": 0.1838,
       "resolution": 0.0,
       "status": "REDUCED"
     },
