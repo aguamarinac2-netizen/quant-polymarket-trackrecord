@@ -1,6 +1,19 @@
 {
-  "updated_at": 1797244614.8795316,
+  "updated_at": 1797244977.341901,
   "reflections": [
+    {
+      "id": "REFL-1797244782807",
+      "trade_id": "S24:561232:Yes:BUY",
+      "strategy_id": "S24",
+      "market_title": "Will Pete Buttigieg win the 2028 US Presidential Election?",
+      "predicted_prob": 0.76,
+      "outcome": 0,
+      "pnl": -1.53,
+      "brier_error": 0.5776,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1797244782.8076394
+    },
     {
       "id": "REFL-1797224342574",
       "trade_id": "S12:1132823:Yes:BUY",
@@ -2587,19 +2600,6 @@
       "root_cause": "Divergencia de mercado estándar",
       "actionable_rule": "Mantener monitorización habitual.",
       "created_at": 1795392829.028492
-    },
-    {
-      "id": "REFL-1795392819390",
-      "trade_id": "S20:1185461:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "Kristi Noem impeached in 2026?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.05,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1795392819.3906488
     }
   ],
   "strategy_weights": {
@@ -2679,11 +2679,11 @@
       "status": "REDUCED"
     },
     "S24": {
-      "brier_score": 0.4858,
-      "win_rate": 17.6,
-      "trades_count": 17,
+      "brier_score": 0.4909,
+      "win_rate": 16.7,
+      "trades_count": 18,
       "kelly_multiplier": 0.4,
-      "reliability": 0.3405,
+      "reliability": 0.352,
       "resolution": 0.0,
       "status": "REDUCED"
     },
