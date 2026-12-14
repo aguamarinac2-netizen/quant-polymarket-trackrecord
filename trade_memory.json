@@ -1,6 +1,19 @@
 {
-  "updated_at": 1797277017.3008533,
+  "updated_at": 1797277499.0874894,
   "reflections": [
+    {
+      "id": "REFL-1797277044302",
+      "trade_id": "S20:666824:No:BUY",
+      "strategy_id": "S20",
+      "market_title": "U.S. agrees to a new trade deal with \"Vietnam\" before 2027?",
+      "predicted_prob": 0.96,
+      "outcome": 0,
+      "pnl": -1.4,
+      "brier_error": 0.9216,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1797277044.302588
+    },
     {
       "id": "REFL-1797244782807",
       "trade_id": "S24:561232:Yes:BUY",
@@ -2587,19 +2600,6 @@
       "root_cause": "Divergencia de mercado estándar",
       "actionable_rule": "Mantener monitorización habitual.",
       "created_at": 1795406478.4722123
-    },
-    {
-      "id": "REFL-1795392829028",
-      "trade_id": "S20:1198966:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "Von der Leyen out as European Commission President in 2026?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.04,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1795392829.028492
     }
   ],
   "strategy_weights": {
@@ -2616,11 +2616,11 @@
   },
   "strategy_brier_scores": {
     "S20": {
-      "brier_score": 0.6797,
+      "brier_score": 0.68,
       "win_rate": 26.4,
-      "trades_count": 704,
+      "trades_count": 705,
       "kelly_multiplier": 0.4,
-      "reliability": 0.4859,
+      "reliability": 0.4864,
       "resolution": 0.0,
       "status": "REDUCED"
     },

@@ -1,7 +1,7 @@
 {
   "campaign_start": "2026-10-14T04:34:58.147871+00:00",
   "campaign_name": "demo-15d",
-  "updated_at": "2026-12-14T19:37:09.394053+00:00",
+  "updated_at": "2026-12-14T19:45:18.400571+00:00",
   "files": {
     "CAMPAIGN_REPORT.md": {
       "bytes": 1195,
@@ -16,16 +16,16 @@
       "sha256": "388b3a811d0697f3f4c8f3238fe24c7a039f9c9a834441d3a079020db627b021"
     },
     "ledger.jsonl": {
-      "bytes": 4368950,
-      "sha256": "cf03c0d06339a2e99e13a352cbbdc18cf9fd7e26373098e8bc4effcd31e72cda"
+      "bytes": 4369957,
+      "sha256": "09044b1e46fb60636b29d71a851e21e6d249c38ed0858c5179ffad77ecb55a19"
     },
     "strategy_ranking.json": {
       "bytes": 6751,
-      "sha256": "1540a1db4f94c05ad67ca3f2940258b15281e749fa4a620f60161d3781b9fba0"
+      "sha256": "25afae5f7ba74f6c07513bfc5c690f937c3b9acd1936193b66a06030a90389f0"
     },
     "trades_all.csv": {
-      "bytes": 1132764,
-      "sha256": "fba810b56df8c7bd8c6f0c41303bfcdf712fb6a3befdb7dbbef1df885a9f9011"
+      "bytes": 1132844,
+      "sha256": "8dde5c6bfa841250ba953135004cf3fbc1f73a38d8b49ee7bfdc1680b3cb42b2"
     }
   },
   "trade_counts": {
@@ -40,10 +40,10 @@
   "hybrid": {
     "orders_executed": 6,
     "rejection_reasons": {
-      "sin libro real disponible": 251375484,
-      "sin liquidez al precio límite": 16821478
+      "sin libro real disponible": 251382049,
+      "sin liquidez al precio límite": 16822762
     },
-    "rejections_total": 268196962,
-    "log_updated_at": "2026-12-14T19:37:09.499730+00:00"
+    "rejections_total": 268204811,
+    "log_updated_at": "2026-12-14T19:45:15.664027+00:00"
   }
 }
