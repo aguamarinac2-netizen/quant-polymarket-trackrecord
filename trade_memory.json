@@ -1,6 +1,19 @@
 {
-  "updated_at": 1797285093.6177027,
+  "updated_at": 1797285637.2382782,
   "reflections": [
+    {
+      "id": "REFL-1797285252712",
+      "trade_id": "S20:1395451:Yes:BUY",
+      "strategy_id": "S20",
+      "market_title": "Will the Democratic Party win the popular vote in the 2026 U.S. House of Represe",
+      "predicted_prob": 0.98,
+      "outcome": 0,
+      "pnl": -0.6,
+      "brier_error": 0.9604,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1797285252.7125397
+    },
     {
       "id": "REFL-1797277825451",
       "trade_id": "S12:1131457:Yes:BUY",
@@ -2587,19 +2600,6 @@
       "root_cause": "Divergencia de mercado estándar",
       "actionable_rule": "Mantener monitorización habitual.",
       "created_at": 1795448533.829386
-    },
-    {
-      "id": "REFL-1795436214007",
-      "trade_id": "S20:1076686:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "Will Somaliland join the Abraham Accords before 2027?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.07,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1795436214.0072362
     }
   ],
   "strategy_weights": {
@@ -2616,11 +2616,11 @@
   },
   "strategy_brier_scores": {
     "S20": {
-      "brier_score": 0.68,
-      "win_rate": 26.4,
-      "trades_count": 705,
+      "brier_score": 0.6804,
+      "win_rate": 26.3,
+      "trades_count": 706,
       "kelly_multiplier": 0.4,
-      "reliability": 0.4864,
+      "reliability": 0.487,
       "resolution": 0.0,
       "status": "REDUCED"
     },
