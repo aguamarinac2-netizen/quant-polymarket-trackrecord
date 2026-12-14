@@ -1,6 +1,19 @@
 {
-  "updated_at": 1797277499.0874894,
+  "updated_at": 1797277980.7214663,
   "reflections": [
+    {
+      "id": "REFL-1797277825451",
+      "trade_id": "S12:1131457:Yes:BUY",
+      "strategy_id": "S12",
+      "market_title": "Will SpaceX have between 140-159 launches in 2026?",
+      "predicted_prob": 0.9,
+      "outcome": 0,
+      "pnl": -0.0,
+      "brier_error": 0.81,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1797277825.4519374
+    },
     {
       "id": "REFL-1797277044302",
       "trade_id": "S20:666824:No:BUY",
@@ -2587,19 +2600,6 @@
       "root_cause": "Divergencia de mercado estándar",
       "actionable_rule": "Mantener monitorización habitual.",
       "created_at": 1795436214.0072362
-    },
-    {
-      "id": "REFL-1795406478472",
-      "trade_id": "S20:1090098:Yes:BUY",
-      "strategy_id": "S20",
-      "market_title": "Will Ciryl Gane be the UFC Heavyweight Champion on December 31, 2026?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.04,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1795406478.4722123
     }
   ],
   "strategy_weights": {
@@ -2634,11 +2634,11 @@
       "status": "REDUCED"
     },
     "S12": {
-      "brier_score": 0.4371,
-      "win_rate": 46.6,
-      "trades_count": 369,
+      "brier_score": 0.4381,
+      "win_rate": 46.5,
+      "trades_count": 370,
       "kelly_multiplier": 0.4,
-      "reliability": 0.1882,
+      "reliability": 0.1893,
       "resolution": 0.0,
       "status": "REDUCED"
     },
