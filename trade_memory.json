@@ -1,6 +1,19 @@
 {
-  "updated_at": 1797294988.7477725,
+  "updated_at": 1797295530.2178774,
   "reflections": [
+    {
+      "id": "REFL-1797295197439",
+      "trade_id": "S20:666659:No:BUY",
+      "strategy_id": "S20",
+      "market_title": "Will Pete Hegseth leave the Trump administration before 2027?",
+      "predicted_prob": 0.96,
+      "outcome": 0,
+      "pnl": -0.08,
+      "brier_error": 0.9216,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1797295197.4397345
+    },
     {
       "id": "REFL-1797285252712",
       "trade_id": "S20:1395451:Yes:BUY",
@@ -2587,19 +2600,6 @@
       "root_cause": "Divergencia de mercado estándar",
       "actionable_rule": "Mantener monitorización habitual.",
       "created_at": 1795474328.927779
-    },
-    {
-      "id": "REFL-1795448533829",
-      "trade_id": "S20:1228209:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "Huddle FDV above $100M one day after launch?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.58,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1795448533.829386
     }
   ],
   "strategy_weights": {
@@ -2616,11 +2616,11 @@
   },
   "strategy_brier_scores": {
     "S20": {
-      "brier_score": 0.6804,
+      "brier_score": 0.6808,
       "win_rate": 26.3,
-      "trades_count": 706,
+      "trades_count": 707,
       "kelly_multiplier": 0.4,
-      "reliability": 0.487,
+      "reliability": 0.4875,
       "resolution": 0.0,
       "status": "REDUCED"
     },
