@@ -1,6 +1,32 @@
 {
-  "updated_at": 1797298241.6173728,
+  "updated_at": 1797298667.2367744,
   "reflections": [
+    {
+      "id": "REFL-1797298667219",
+      "trade_id": "S12:1234161:Yes:BUY",
+      "strategy_id": "S12",
+      "market_title": "Will the official USD to ARS exchange rate be 1600.00 or higher at the end of De",
+      "predicted_prob": 0.9,
+      "outcome": 0,
+      "pnl": -0.03,
+      "brier_error": 0.81,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1797298667.2194648
+    },
+    {
+      "id": "REFL-1797298667068",
+      "trade_id": "S12:1234161:Yes:BUY",
+      "strategy_id": "S12",
+      "market_title": "Will the official USD to ARS exchange rate be 1600.00 or higher at the end of De",
+      "predicted_prob": 0.9,
+      "outcome": 0,
+      "pnl": -0.03,
+      "brier_error": 0.81,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1797298667.068299
+    },
     {
       "id": "REFL-1797295197439",
       "trade_id": "S20:666659:No:BUY",
@@ -2574,32 +2600,6 @@
       "root_cause": "Divergencia de mercado estándar",
       "actionable_rule": "Mantener monitorización habitual.",
       "created_at": 1795485987.0228817
-    },
-    {
-      "id": "REFL-1795474422806",
-      "trade_id": "S20:1176221:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "U.S. agrees to a new trade deal with \"Taiwan\" before 2027?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.01,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1795474422.806811
-    },
-    {
-      "id": "REFL-1795474328927",
-      "trade_id": "S20:732180:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "Felix Protocol FDV above $25M one day after launch?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.07,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1795474328.927779
     }
   ],
   "strategy_weights": {
@@ -2634,11 +2634,11 @@
       "status": "REDUCED"
     },
     "S12": {
-      "brier_score": 0.4381,
-      "win_rate": 46.5,
-      "trades_count": 370,
+      "brier_score": 0.4401,
+      "win_rate": 46.2,
+      "trades_count": 372,
       "kelly_multiplier": 0.4,
-      "reliability": 0.1893,
+      "reliability": 0.1915,
       "resolution": 0.0,
       "status": "REDUCED"
     },
