@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T17:54:32.593229+00:00",
+  "generated_at": "2026-12-16T18:07:18.221477+00:00",
   "campaign": "demo-15d",
   "strategies": [
     {
@@ -138,29 +138,29 @@
       "strategy_code": "S12",
       "strategy_name": "S12: High Prob Harvesting",
       "total": 384,
-      "open": 7,
+      "open": 5,
       "won": 209,
-      "lost": 168,
-      "realized_pnl_usd": -40.19,
-      "unrealized_pnl_usd": -19.32,
+      "lost": 170,
+      "realized_pnl_usd": -41.67,
+      "unrealized_pnl_usd": -20.66,
       "partial_fills": 0,
       "by_source": {
         "realistic": {
           "total": 139,
           "won": 85,
-          "lost": 50,
-          "net_pnl_usd": -6.63
+          "lost": 51,
+          "net_pnl_usd": -8.04
         },
         "research": {
           "total": 245,
           "won": 124,
-          "lost": 118,
-          "net_pnl_usd": -52.88
+          "lost": 119,
+          "net_pnl_usd": -54.29
         }
       },
-      "closed": 377,
-      "win_rate_pct": 55.4,
-      "net_pnl_usd": -59.51,
+      "closed": 379,
+      "win_rate_pct": 55.1,
+      "net_pnl_usd": -62.33,
       "avg_book_slippage_bps": null,
       "verdict": "DESCARTAR"
     },
@@ -198,11 +198,11 @@
       "strategy_code": "S20",
       "strategy_name": "Oracle Sniping",
       "total": 725,
-      "open": 12,
+      "open": 11,
       "won": 290,
-      "lost": 423,
-      "realized_pnl_usd": -61.45,
-      "unrealized_pnl_usd": -25.7,
+      "lost": 424,
+      "realized_pnl_usd": -62.19,
+      "unrealized_pnl_usd": -26.38,
       "partial_fills": 0,
       "by_source": {
         "realistic": {
@@ -214,13 +214,13 @@
         "research": {
           "total": 724,
           "won": 289,
-          "lost": 423,
-          "net_pnl_usd": -90.45
+          "lost": 424,
+          "net_pnl_usd": -91.87
         }
       },
-      "closed": 713,
-      "win_rate_pct": 40.7,
-      "net_pnl_usd": -87.15,
+      "closed": 714,
+      "win_rate_pct": 40.6,
+      "net_pnl_usd": -88.57,
       "avg_book_slippage_bps": null,
       "verdict": "DESCARTAR"
     },

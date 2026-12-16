@@ -1,6 +1,45 @@
 {
-  "updated_at": 1797443642.8837843,
+  "updated_at": 1797444427.6255832,
   "reflections": [
+    {
+      "id": "REFL-1797443744097",
+      "trade_id": "S20:948639:Yes:BUY",
+      "strategy_id": "S20",
+      "market_title": "Will David Sacks leave the Trump administration before 2027?",
+      "predicted_prob": 0.96,
+      "outcome": 0,
+      "pnl": -0.74,
+      "brier_error": 0.9216,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1797443744.097265
+    },
+    {
+      "id": "REFL-1797443744069",
+      "trade_id": "S12:948639:Yes:BUY",
+      "strategy_id": "S12",
+      "market_title": "Will David Sacks leave the Trump administration before 2027?",
+      "predicted_prob": 0.9,
+      "outcome": 0,
+      "pnl": -0.74,
+      "brier_error": 0.81,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1797443744.06937
+    },
+    {
+      "id": "REFL-1797443743838",
+      "trade_id": "S12:948639:Yes:BUY",
+      "strategy_id": "S12",
+      "market_title": "Will David Sacks leave the Trump administration before 2027?",
+      "predicted_prob": 0.9,
+      "outcome": 0,
+      "pnl": -0.74,
+      "brier_error": 0.81,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1797443743.838722
+    },
     {
       "id": "REFL-1797428366065",
       "trade_id": "S20:692276:No:BUY",
@@ -2561,45 +2600,6 @@
       "root_cause": "Divergencia de mercado estándar",
       "actionable_rule": "Mantener monitorización habitual.",
       "created_at": 1795563343.5988796
-    },
-    {
-      "id": "REFL-1795562020091",
-      "trade_id": "S20:716942:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "Will there be at least 10000 measles cases in the U.S. in 2026?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.03,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1795562020.091359
-    },
-    {
-      "id": "REFL-1795558008394",
-      "trade_id": "S20:1058997:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "Natural Disaster in 2026?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.03,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1795558008.3949318
-    },
-    {
-      "id": "REFL-1795531664944",
-      "trade_id": "S20:705807:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "Reya FDV above $150M one day after launch?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.06,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1795531664.9449825
     }
   ],
   "strategy_weights": {
@@ -2616,11 +2616,11 @@
   },
   "strategy_brier_scores": {
     "S20": {
-      "brier_score": 0.6789,
+      "brier_score": 0.6793,
       "win_rate": 26.5,
-      "trades_count": 713,
+      "trades_count": 714,
       "kelly_multiplier": 0.4,
-      "reliability": 0.4847,
+      "reliability": 0.4852,
       "resolution": 0.0,
       "status": "REDUCED"
     },
@@ -2634,11 +2634,11 @@
       "status": "REDUCED"
     },
     "S12": {
-      "brier_score": 0.4365,
-      "win_rate": 46.7,
-      "trades_count": 377,
+      "brier_score": 0.4385,
+      "win_rate": 46.4,
+      "trades_count": 379,
       "kelly_multiplier": 0.4,
-      "reliability": 0.1876,
+      "reliability": 0.1898,
       "resolution": 0.0,
       "status": "REDUCED"
     },
