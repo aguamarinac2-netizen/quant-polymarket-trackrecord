@@ -1,6 +1,19 @@
 {
-  "updated_at": 1797396698.172671,
+  "updated_at": 1797397606.732941,
   "reflections": [
+    {
+      "id": "REFL-1797397143549",
+      "trade_id": "S12:1353091:Yes:BUY",
+      "strategy_id": "S12",
+      "market_title": "Will India’s 2026 Annual Inflation be at least 4.50%?",
+      "predicted_prob": 0.9,
+      "outcome": 0,
+      "pnl": -0.05,
+      "brier_error": 0.81,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1797397143.549112
+    },
     {
       "id": "REFL-1797356434631",
       "trade_id": "S20:1357377:No:BUY",
@@ -2587,19 +2600,6 @@
       "root_cause": "Divergencia de mercado estándar",
       "actionable_rule": "Mantener monitorización habitual.",
       "created_at": 1795502922.712911
-    },
-    {
-      "id": "REFL-1795501932540",
-      "trade_id": "S20:701606:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "Will XRP dip to $0.40 by December 31, 2026?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.07,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1795501932.5400245
     }
   ],
   "strategy_weights": {
@@ -2634,11 +2634,11 @@
       "status": "REDUCED"
     },
     "S12": {
-      "brier_score": 0.4355,
-      "win_rate": 46.8,
-      "trades_count": 376,
+      "brier_score": 0.4365,
+      "win_rate": 46.7,
+      "trades_count": 377,
       "kelly_multiplier": 0.4,
-      "reliability": 0.1866,
+      "reliability": 0.1876,
       "resolution": 0.0,
       "status": "REDUCED"
     },
