@@ -1,6 +1,19 @@
 {
-  "updated_at": 1797428324.6991265,
+  "updated_at": 1797429107.275849,
   "reflections": [
+    {
+      "id": "REFL-1797428366065",
+      "trade_id": "S20:692276:No:BUY",
+      "strategy_id": "S20",
+      "market_title": "Will Rahm Emanuel announce a Presidential run before 2027?",
+      "predicted_prob": 0.96,
+      "outcome": 0,
+      "pnl": -0.12,
+      "brier_error": 0.9216,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1797428366.0657415
+    },
     {
       "id": "REFL-1797397143549",
       "trade_id": "S12:1353091:Yes:BUY",
@@ -2587,19 +2600,6 @@
       "root_cause": "Divergencia de mercado estándar",
       "actionable_rule": "Mantener monitorización habitual.",
       "created_at": 1795531664.9449825
-    },
-    {
-      "id": "REFL-1795502922712",
-      "trade_id": "S20:1287621:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "Abstract FDV above $2.5B one day after launch?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.06,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1795502922.712911
     }
   ],
   "strategy_weights": {
@@ -2616,11 +2616,11 @@
   },
   "strategy_brier_scores": {
     "S20": {
-      "brier_score": 0.6786,
+      "brier_score": 0.6789,
       "win_rate": 26.5,
-      "trades_count": 712,
+      "trades_count": 713,
       "kelly_multiplier": 0.4,
-      "reliability": 0.4842,
+      "reliability": 0.4847,
       "resolution": 0.0,
       "status": "REDUCED"
     },
