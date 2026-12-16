@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T14:53:58.463123+00:00",
+  "generated_at": "2026-12-16T15:08:06.266317+00:00",
   "campaign": "demo-15d",
   "strategies": [
     {
@@ -113,8 +113,8 @@
     {
       "strategy_code": "S24",
       "strategy_name": "S24: Order Flow Imbalance",
-      "total": 18,
-      "open": 0,
+      "total": 19,
+      "open": 1,
       "won": 5,
       "lost": 13,
       "realized_pnl_usd": -21.17,
@@ -122,7 +122,7 @@
       "partial_fills": 0,
       "by_source": {
         "research": {
-          "total": 18,
+          "total": 19,
           "won": 5,
           "lost": 13,
           "net_pnl_usd": -28.01
@@ -142,7 +142,7 @@
       "won": 209,
       "lost": 168,
       "realized_pnl_usd": -40.19,
-      "unrealized_pnl_usd": -19.83,
+      "unrealized_pnl_usd": -19.71,
       "partial_fills": 0,
       "by_source": {
         "realistic": {
@@ -155,12 +155,12 @@
           "total": 244,
           "won": 124,
           "lost": 118,
-          "net_pnl_usd": -53.12
+          "net_pnl_usd": -53.0
         }
       },
       "closed": 377,
       "win_rate_pct": 55.4,
-      "net_pnl_usd": -60.02,
+      "net_pnl_usd": -59.9,
       "avg_book_slippage_bps": null,
       "verdict": "DESCARTAR"
     },
@@ -202,7 +202,7 @@
       "won": 290,
       "lost": 423,
       "realized_pnl_usd": -61.45,
-      "unrealized_pnl_usd": -25.69,
+      "unrealized_pnl_usd": -25.6,
       "partial_fills": 0,
       "by_source": {
         "realistic": {
@@ -215,12 +215,12 @@
           "total": 723,
           "won": 289,
           "lost": 423,
-          "net_pnl_usd": -90.44
+          "net_pnl_usd": -90.35
         }
       },
       "closed": 713,
       "win_rate_pct": 40.7,
-      "net_pnl_usd": -87.14,
+      "net_pnl_usd": -87.05,
       "avg_book_slippage_bps": null,
       "verdict": "DESCARTAR"
     },
