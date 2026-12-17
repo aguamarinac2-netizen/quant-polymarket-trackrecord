@@ -1,6 +1,19 @@
 {
-  "updated_at": 1797523119.4736903,
+  "updated_at": 1797523663.2701356,
   "reflections": [
+    {
+      "id": "REFL-1797523296276",
+      "trade_id": "S20:668333:No:BUY",
+      "strategy_id": "S20",
+      "market_title": "Will Fernando Dias da Costa win the 2025 Guinea-Bissau presidential election?",
+      "predicted_prob": 0.98,
+      "outcome": 0,
+      "pnl": -2.0,
+      "brier_error": 0.9604,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1797523296.2768703
+    },
     {
       "id": "REFL-1797495411113",
       "trade_id": "S24:561239:Yes:BUY",
@@ -2587,19 +2600,6 @@
       "root_cause": "Divergencia de mercado estándar",
       "actionable_rule": "Mantener monitorización habitual.",
       "created_at": 1795572837.811745
-    },
-    {
-      "id": "REFL-1795565635487",
-      "trade_id": "S20:1287615:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "Abstract FDV above $400M one day after launch?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.06,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1795565635.4878638
     }
   ],
   "strategy_weights": {
@@ -2616,11 +2616,11 @@
   },
   "strategy_brier_scores": {
     "S20": {
-      "brier_score": 0.6796,
+      "brier_score": 0.68,
       "win_rate": 26.4,
-      "trades_count": 715,
+      "trades_count": 716,
       "kelly_multiplier": 0.4,
-      "reliability": 0.4857,
+      "reliability": 0.4863,
       "resolution": 0.0,
       "status": "REDUCED"
     },
