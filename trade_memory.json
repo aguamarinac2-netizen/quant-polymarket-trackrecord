@@ -1,6 +1,19 @@
 {
-  "updated_at": 1797530295.9859653,
+  "updated_at": 1797530841.4334664,
   "reflections": [
+    {
+      "id": "REFL-1797530362506",
+      "trade_id": "FLB:561233:No:BUY",
+      "strategy_id": "FLB",
+      "market_title": "Will Josh Shapiro win the 2028 US Presidential Election?",
+      "predicted_prob": 0.6,
+      "outcome": 0,
+      "pnl": -0.05,
+      "brier_error": 0.36,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1797530362.506974
+    },
     {
       "id": "REFL-1797523296276",
       "trade_id": "S20:668333:No:BUY",
@@ -2587,19 +2600,6 @@
       "root_cause": "Divergencia de mercado estándar",
       "actionable_rule": "Mantener monitorización habitual.",
       "created_at": 1795575096.1380444
-    },
-    {
-      "id": "REFL-1795572837811",
-      "trade_id": "S20:1294073:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "Hurupay FDV above $100M one day after launch?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.59,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1795572837.811745
     }
   ],
   "strategy_weights": {
@@ -2697,11 +2697,11 @@
       "status": "REDUCED"
     },
     "FLB": {
-      "brier_score": 0.34,
-      "win_rate": 10.0,
-      "trades_count": 20,
+      "brier_score": 0.341,
+      "win_rate": 9.5,
+      "trades_count": 21,
       "kelly_multiplier": 0.4,
-      "reliability": 0.25,
+      "reliability": 0.2548,
       "resolution": 0.0,
       "status": "REDUCED"
     }

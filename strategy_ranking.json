@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T17:59:09.940933+00:00",
+  "generated_at": "2026-12-17T18:07:39.593273+00:00",
   "campaign": "demo-15d",
   "strategies": [
     {
@@ -60,23 +60,23 @@
       "strategy_code": "FLB",
       "strategy_name": "D: Favorite-Longshot",
       "total": 21,
-      "open": 1,
+      "open": 0,
       "won": 7,
-      "lost": 13,
-      "realized_pnl_usd": -0.25,
+      "lost": 14,
+      "realized_pnl_usd": -0.3,
       "unrealized_pnl_usd": 0.6,
       "partial_fills": 0,
       "by_source": {
         "research": {
           "total": 21,
           "won": 7,
-          "lost": 13,
-          "net_pnl_usd": 0.35
+          "lost": 14,
+          "net_pnl_usd": 0.3
         }
       },
-      "closed": 20,
-      "win_rate_pct": 35.0,
-      "net_pnl_usd": 0.35,
+      "closed": 21,
+      "win_rate_pct": 33.3,
+      "net_pnl_usd": 0.3,
       "avg_book_slippage_bps": null,
       "verdict": "PROMETEDORA"
     },
@@ -142,7 +142,7 @@
       "won": 209,
       "lost": 170,
       "realized_pnl_usd": -41.67,
-      "unrealized_pnl_usd": -20.45,
+      "unrealized_pnl_usd": -20.44,
       "partial_fills": 0,
       "by_source": {
         "realistic": {
@@ -155,12 +155,12 @@
           "total": 245,
           "won": 124,
           "lost": 119,
-          "net_pnl_usd": -54.08
+          "net_pnl_usd": -54.07
         }
       },
       "closed": 379,
       "win_rate_pct": 55.1,
-      "net_pnl_usd": -62.12,
+      "net_pnl_usd": -62.11,
       "avg_book_slippage_bps": null,
       "verdict": "DESCARTAR"
     },
@@ -202,7 +202,7 @@
       "won": 292,
       "lost": 426,
       "realized_pnl_usd": -63.4,
-      "unrealized_pnl_usd": -26.91,
+      "unrealized_pnl_usd": -26.99,
       "partial_fills": 0,
       "by_source": {
         "realistic": {
@@ -215,12 +215,12 @@
           "total": 729,
           "won": 291,
           "lost": 426,
-          "net_pnl_usd": -93.61
+          "net_pnl_usd": -93.69
         }
       },
       "closed": 718,
       "win_rate_pct": 40.7,
-      "net_pnl_usd": -90.31,
+      "net_pnl_usd": -90.39,
       "avg_book_slippage_bps": null,
       "verdict": "DESCARTAR"
     },
