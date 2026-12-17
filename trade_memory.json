@@ -1,6 +1,19 @@
 {
-  "updated_at": 1797494201.208169,
+  "updated_at": 1797494804.371139,
   "reflections": [
+    {
+      "id": "REFL-1797494678050",
+      "trade_id": "FLB:561241:No:BUY",
+      "strategy_id": "FLB",
+      "market_title": "Will JB Pritzker win the 2028 US Presidential Election?",
+      "predicted_prob": 0.6,
+      "outcome": 0,
+      "pnl": -0.11,
+      "brier_error": 0.36,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1797494678.050189
+    },
     {
       "id": "REFL-1797493250307",
       "trade_id": "S20:561241:No:BUY",
@@ -2587,19 +2600,6 @@
       "root_cause": "Divergencia de mercado estándar",
       "actionable_rule": "Mantener monitorización habitual.",
       "created_at": 1795565626.2979114
-    },
-    {
-      "id": "REFL-1795563718587",
-      "trade_id": "S20:1126694:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "Will Cristiano Ronaldo announce his retirement in 2026?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.1,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1795563718.5879188
     }
   ],
   "strategy_weights": {
@@ -2697,11 +2697,11 @@
       "status": "REDUCED"
     },
     "FLB": {
-      "brier_score": 0.3389,
-      "win_rate": 10.5,
-      "trades_count": 19,
+      "brier_score": 0.34,
+      "win_rate": 10.0,
+      "trades_count": 20,
       "kelly_multiplier": 0.4,
-      "reliability": 0.2448,
+      "reliability": 0.25,
       "resolution": 0.0,
       "status": "REDUCED"
     }
