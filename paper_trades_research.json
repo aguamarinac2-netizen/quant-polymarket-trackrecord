@@ -91759,7 +91759,7 @@
       "order_type": "LIMIT",
       "entry_price": 0.9549,
       "signal_entry_price": 0.953,
-      "current_price": 0.9835,
+      "current_price": 0.984,
       "target_price": 0.998,
       "stop_loss": 0.9053,
       "initial_stop_loss": 0.9053,
@@ -91784,7 +91784,7 @@
       "horizon_label": "\u26a1 Flash (<48h)",
       "status": "OPEN",
       "unrealized_pnl_usd": 0.3,
-      "unrealized_pnl_pct": 3.0,
+      "unrealized_pnl_pct": 3.05,
       "realized_pnl_usd": 0.0,
       "realized_pnl_pct": 0.0,
       "close_reason": null,
@@ -91929,7 +91929,8 @@
       "realized_pnl_pct": -0.2,
       "close_reason": "\u23f1\ufe0f Time-Stop 48h (Capital liberado: rotaci\u00f3n r\u00e1pida tras 48.0h estancado)",
       "closed_at": "2026-12-17T17:59:22.364047+00:00",
-      "engine": "paper"
+      "engine": "paper",
+      "ai_post_mortem_done": true
     },
     "S12:691340:Yes:BUY": {
       "trade_id": "S12:691340:Yes:BUY",
@@ -92597,14 +92598,14 @@
       "order_type": "LIMIT",
       "entry_price": 0.9519,
       "signal_entry_price": 0.95,
-      "current_price": 0.9535,
+      "current_price": 0.9995,
       "target_price": 0.998,
-      "stop_loss": 0.9025,
+      "stop_loss": 0.9795,
       "initial_stop_loss": 0.9025,
-      "peak_price": 0.9535,
-      "break_even_active": false,
-      "trailing_stop_active": false,
-      "trailing_stop_price": null,
+      "peak_price": 0.9995,
+      "break_even_active": true,
+      "trailing_stop_active": true,
+      "trailing_stop_price": 0.9795,
       "shares": 10.49,
       "position_size_usd": 9.98,
       "execution_price": 0.9519,
@@ -92620,13 +92621,13 @@
       "risk_reward_ratio": 1.01,
       "horizon": "flash",
       "horizon_label": "\u26a1 Flash (<48h)",
-      "status": "OPEN",
-      "unrealized_pnl_usd": 0.02,
-      "unrealized_pnl_pct": 0.17,
-      "realized_pnl_usd": 0.0,
-      "realized_pnl_pct": 0.0,
-      "close_reason": null,
-      "closed_at": null,
+      "status": "WON",
+      "unrealized_pnl_usd": 0.5,
+      "unrealized_pnl_pct": 5.0,
+      "realized_pnl_usd": 0.46,
+      "realized_pnl_pct": 5.0,
+      "close_reason": "\ud83c\udfaf Take Profit alcanzado ($1.000 >= $0.998)",
+      "closed_at": "2026-12-17T18:08:00.798126+00:00",
       "engine": "paper"
     },
     "S20:666665:No:BUY": {
@@ -92676,5 +92677,5 @@
       "engine": "paper"
     }
   },
-  "updated_at": "2026-12-17T17:59:22.364369+00:00"
+  "updated_at": "2026-12-17T18:08:00.798252+00:00"
 }
