@@ -1,6 +1,19 @@
 {
-  "updated_at": 1797538434.2613716,
+  "updated_at": 1797538923.689653,
   "reflections": [
+    {
+      "id": "REFL-1797538641343",
+      "trade_id": "S20:1399396:Yes:BUY",
+      "strategy_id": "S20",
+      "market_title": "Will there be between 115m and 120m votes cast in the 2026 U.S. House of Represe",
+      "predicted_prob": 0.98,
+      "outcome": 0,
+      "pnl": -0.0,
+      "brier_error": 0.9604,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1797538641.3431947
+    },
     {
       "id": "REFL-1797530362506",
       "trade_id": "FLB:561233:No:BUY",
@@ -2587,19 +2600,6 @@
       "root_cause": "Divergencia de mercado estándar",
       "actionable_rule": "Mantener monitorización habitual.",
       "created_at": 1795579285.6802154
-    },
-    {
-      "id": "REFL-1795575096138",
-      "trade_id": "S20:1186445:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "Will Monero hit $1000 in 2026?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.24,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1795575096.1380444
     }
   ],
   "strategy_weights": {
@@ -2616,11 +2616,11 @@
   },
   "strategy_brier_scores": {
     "S20": {
-      "brier_score": 0.6771,
+      "brier_score": 0.6775,
       "win_rate": 26.7,
-      "trades_count": 719,
+      "trades_count": 720,
       "kelly_multiplier": 0.4,
-      "reliability": 0.4821,
+      "reliability": 0.4827,
       "resolution": 0.0,
       "status": "REDUCED"
     },
