@@ -1,6 +1,19 @@
 {
-  "updated_at": 1797548833.1588628,
+  "updated_at": 1797549256.7582433,
   "reflections": [
+    {
+      "id": "REFL-1797549178661",
+      "trade_id": "S20:1231857:No:BUY",
+      "strategy_id": "S20",
+      "market_title": "SCOTUS accepts sports event contract case by December 31, 2026?",
+      "predicted_prob": 0.96,
+      "outcome": 0,
+      "pnl": -0.04,
+      "brier_error": 0.9216,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1797549178.6613765
+    },
     {
       "id": "REFL-1797538641343",
       "trade_id": "S20:1399396:Yes:BUY",
@@ -2587,19 +2600,6 @@
       "root_cause": "Divergencia de mercado estándar",
       "actionable_rule": "Mantener monitorización habitual.",
       "created_at": 1795610849.5076182
-    },
-    {
-      "id": "REFL-1795579285680",
-      "trade_id": "S20:1287614:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "Abstract FDV above $200M one day after launch?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.04,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1795579285.6802154
     }
   ],
   "strategy_weights": {
@@ -2616,11 +2616,11 @@
   },
   "strategy_brier_scores": {
     "S20": {
-      "brier_score": 0.6757,
-      "win_rate": 26.9,
-      "trades_count": 722,
+      "brier_score": 0.676,
+      "win_rate": 26.8,
+      "trades_count": 723,
       "kelly_multiplier": 0.4,
-      "reliability": 0.4799,
+      "reliability": 0.4804,
       "resolution": 0.0,
       "status": "REDUCED"
     },
