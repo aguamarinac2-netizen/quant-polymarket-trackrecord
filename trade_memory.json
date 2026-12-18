@@ -1,6 +1,19 @@
 {
-  "updated_at": 1797624380.70288,
+  "updated_at": 1797625163.24834,
   "reflections": [
+    {
+      "id": "REFL-1797624440006",
+      "trade_id": "S20:948639:No:BUY",
+      "strategy_id": "S20",
+      "market_title": "Will David Sacks leave the Trump administration before 2027?",
+      "predicted_prob": 0.96,
+      "outcome": 0,
+      "pnl": -0.0,
+      "brier_error": 0.9216,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1797624440.0063293
+    },
     {
       "id": "REFL-1797587955461",
       "trade_id": "S20:665266:No:BUY",
@@ -2587,19 +2600,6 @@
       "root_cause": "Divergencia de mercado estándar",
       "actionable_rule": "Mantener monitorización habitual.",
       "created_at": 1795643422.358656
-    },
-    {
-      "id": "REFL-1795621341488",
-      "trade_id": "S20:701580:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "Will Solana dip to $20 by December 31, 2026?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.08,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1795621341.4880648
     }
   ],
   "strategy_weights": {
@@ -2616,11 +2616,11 @@
   },
   "strategy_brier_scores": {
     "S20": {
-      "brier_score": 0.6745,
+      "brier_score": 0.6748,
       "win_rate": 27.0,
-      "trades_count": 726,
+      "trades_count": 727,
       "kelly_multiplier": 0.4,
-      "reliability": 0.4781,
+      "reliability": 0.4786,
       "resolution": 0.0,
       "status": "REDUCED"
     },
