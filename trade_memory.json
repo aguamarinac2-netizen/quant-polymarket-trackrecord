@@ -1,6 +1,19 @@
 {
-  "updated_at": 1797587572.5112977,
+  "updated_at": 1797588116.5349648,
   "reflections": [
+    {
+      "id": "REFL-1797587955461",
+      "trade_id": "S20:665266:No:BUY",
+      "strategy_id": "S20",
+      "market_title": "Will Donald Trump visit South Korea in 2026?",
+      "predicted_prob": 0.96,
+      "outcome": 0,
+      "pnl": -0.02,
+      "brier_error": 0.9216,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1797587955.4610934
+    },
     {
       "id": "REFL-1797549178661",
       "trade_id": "S20:1231857:No:BUY",
@@ -2587,19 +2600,6 @@
       "root_cause": "Divergencia de mercado estándar",
       "actionable_rule": "Mantener monitorización habitual.",
       "created_at": 1795621341.4880648
-    },
-    {
-      "id": "REFL-1795610849507",
-      "trade_id": "S20:1319902:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "Will anyone be charged over Epstein disclosures?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.56,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1795610849.5076182
     }
   ],
   "strategy_weights": {
@@ -2616,11 +2616,11 @@
   },
   "strategy_brier_scores": {
     "S20": {
-      "brier_score": 0.6751,
+      "brier_score": 0.6754,
       "win_rate": 26.9,
-      "trades_count": 724,
+      "trades_count": 725,
       "kelly_multiplier": 0.4,
-      "reliability": 0.479,
+      "reliability": 0.4795,
       "resolution": 0.0,
       "status": "REDUCED"
     },
