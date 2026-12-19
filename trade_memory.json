@@ -1,6 +1,19 @@
 {
-  "updated_at": 1797707326.0409877,
+  "updated_at": 1797708169.2808533,
   "reflections": [
+    {
+      "id": "REFL-1797707644476",
+      "trade_id": "S20:1399397:No:BUY",
+      "strategy_id": "S20",
+      "market_title": "Will there be between 120m and 125m votes cast in the 2026 U.S. House of Represe",
+      "predicted_prob": 0.98,
+      "outcome": 0,
+      "pnl": -0.07,
+      "brier_error": 0.9604,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1797707644.4761395
+    },
     {
       "id": "REFL-1797624440006",
       "trade_id": "S20:948639:No:BUY",
@@ -2587,19 +2600,6 @@
       "root_cause": "Divergencia de mercado estándar",
       "actionable_rule": "Mantener monitorización habitual.",
       "created_at": 1795644571.8041987
-    },
-    {
-      "id": "REFL-1795643422358",
-      "trade_id": "S20:666581:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "Will Trump deport 300-400k people?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.59,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1795643422.358656
     }
   ],
   "strategy_weights": {
@@ -2616,11 +2616,11 @@
   },
   "strategy_brier_scores": {
     "S20": {
-      "brier_score": 0.6748,
-      "win_rate": 27.0,
-      "trades_count": 727,
+      "brier_score": 0.6752,
+      "win_rate": 26.9,
+      "trades_count": 728,
       "kelly_multiplier": 0.4,
-      "reliability": 0.4786,
+      "reliability": 0.4792,
       "resolution": 0.0,
       "status": "REDUCED"
     },
