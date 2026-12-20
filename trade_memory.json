@@ -1,6 +1,19 @@
 {
-  "updated_at": 1797793099.2127576,
+  "updated_at": 1797793639.6431012,
   "reflections": [
+    {
+      "id": "REFL-1797793415125",
+      "trade_id": "S20:1115638:No:BUY",
+      "strategy_id": "S20",
+      "market_title": "Will the US capture another world leader in 2026?",
+      "predicted_prob": 0.96,
+      "outcome": 0,
+      "pnl": -0.08,
+      "brier_error": 0.9216,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1797793415.1254327
+    },
     {
       "id": "REFL-1797781575993",
       "trade_id": "S12:1090201:Yes:BUY",
@@ -2587,19 +2600,6 @@
       "root_cause": "Divergencia de mercado estándar",
       "actionable_rule": "Mantener monitorización habitual.",
       "created_at": 1795663028.457637
-    },
-    {
-      "id": "REFL-1795658795817",
-      "trade_id": "S20:1294068:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "Hurupay FDV above $10M one day after launch?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.08,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1795658795.8171012
     }
   ],
   "strategy_weights": {
@@ -2616,11 +2616,11 @@
   },
   "strategy_brier_scores": {
     "S20": {
-      "brier_score": 0.6743,
+      "brier_score": 0.6746,
       "win_rate": 27.0,
-      "trades_count": 729,
+      "trades_count": 730,
       "kelly_multiplier": 0.4,
-      "reliability": 0.4778,
+      "reliability": 0.4783,
       "resolution": 0.0,
       "status": "REDUCED"
     },
