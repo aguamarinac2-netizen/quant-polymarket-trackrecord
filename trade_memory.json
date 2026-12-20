@@ -1,6 +1,32 @@
 {
-  "updated_at": 1797781369.6316295,
+  "updated_at": 1797781970.956078,
   "reflections": [
+    {
+      "id": "REFL-1797781575993",
+      "trade_id": "S12:1090201:Yes:BUY",
+      "strategy_id": "S12",
+      "market_title": "Will Islam Makhachev be ranked first in the UFC Pound-For-Pound Rankings at the ",
+      "predicted_prob": 0.9,
+      "outcome": 0,
+      "pnl": -0.02,
+      "brier_error": 0.81,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1797781575.9939666
+    },
+    {
+      "id": "REFL-1797781575824",
+      "trade_id": "S12:1090201:Yes:BUY",
+      "strategy_id": "S12",
+      "market_title": "Will Islam Makhachev be ranked first in the UFC Pound-For-Pound Rankings at the ",
+      "predicted_prob": 0.9,
+      "outcome": 0,
+      "pnl": -0.02,
+      "brier_error": 0.81,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1797781575.8246834
+    },
     {
       "id": "REFL-1797707644476",
       "trade_id": "S20:1399397:No:BUY",
@@ -2574,32 +2600,6 @@
       "root_cause": "Divergencia de mercado estándar",
       "actionable_rule": "Mantener monitorización habitual.",
       "created_at": 1795658795.8171012
-    },
-    {
-      "id": "REFL-1795647133699",
-      "trade_id": "S20:1287616:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "Abstract FDV above $600M one day after launch?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.06,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1795647133.6991856
-    },
-    {
-      "id": "REFL-1795644571804",
-      "trade_id": "S20:1162208:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "Will Revolut launch a USD stablecoin in 2026?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -1.77,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1795644571.8041987
     }
   ],
   "strategy_weights": {
@@ -2634,11 +2634,11 @@
       "status": "REDUCED"
     },
     "S12": {
-      "brier_score": 0.4286,
-      "win_rate": 47.7,
-      "trades_count": 388,
+      "brier_score": 0.4305,
+      "win_rate": 47.4,
+      "trades_count": 390,
       "kelly_multiplier": 0.4,
-      "reliability": 0.1791,
+      "reliability": 0.1812,
       "resolution": 0.0,
       "status": "REDUCED"
     },
