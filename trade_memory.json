@@ -1,6 +1,32 @@
 {
-  "updated_at": 1797881839.350019,
+  "updated_at": 1797882501.877864,
   "reflections": [
+    {
+      "id": "REFL-1797882303350",
+      "trade_id": "S20:1193304:No:BUY",
+      "strategy_id": "S20",
+      "market_title": "Will Eurozone annual GDP growth in 2026 be between 0% and 1.0%?",
+      "predicted_prob": 0.96,
+      "outcome": 0,
+      "pnl": -0.08,
+      "brier_error": 0.9216,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1797882303.3505096
+    },
+    {
+      "id": "REFL-1797882303322",
+      "trade_id": "S20:1131457:Yes:BUY",
+      "strategy_id": "S20",
+      "market_title": "Will SpaceX have between 140-159 launches in 2026?",
+      "predicted_prob": 0.96,
+      "outcome": 0,
+      "pnl": -0.04,
+      "brier_error": 0.9216,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1797882303.3227623
+    },
     {
       "id": "REFL-1797807272541",
       "trade_id": "S20:1124265:Yes:BUY",
@@ -2574,32 +2600,6 @@
       "root_cause": "Divergencia de mercado estándar",
       "actionable_rule": "Mantener monitorización habitual.",
       "created_at": 1795704476.9516885
-    },
-    {
-      "id": "REFL-1795675728411",
-      "trade_id": "S20:1057349:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "Jeffrey Epstein foul play confirmed by December 31, 2026?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.03,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1795675728.4111612
-    },
-    {
-      "id": "REFL-1795674737019",
-      "trade_id": "S20:687642:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "China x Japan military clash before 2027?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.02,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1795674737.0194526
     }
   ],
   "strategy_weights": {
@@ -2616,11 +2616,11 @@
   },
   "strategy_brier_scores": {
     "S20": {
-      "brier_score": 0.6741,
+      "brier_score": 0.6747,
       "win_rate": 27.0,
-      "trades_count": 732,
+      "trades_count": 734,
       "kelly_multiplier": 0.4,
-      "reliability": 0.4774,
+      "reliability": 0.4784,
       "resolution": 0.0,
       "status": "REDUCED"
     },
