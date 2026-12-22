@@ -1,6 +1,19 @@
 {
-  "updated_at": 1797911546.751417,
+  "updated_at": 1797912269.946225,
   "reflections": [
+    {
+      "id": "REFL-1797911582362",
+      "trade_id": "S20:1321868:No:BUY",
+      "strategy_id": "S20",
+      "market_title": "Ledger IPO before 2027?",
+      "predicted_prob": 0.96,
+      "outcome": 0,
+      "pnl": 0.0,
+      "brier_error": 0.9216,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1797911582.3626845
+    },
     {
       "id": "REFL-1797908215781",
       "trade_id": "S12:1132823:Yes:BUY",
@@ -2587,19 +2600,6 @@
       "root_cause": "Divergencia de mercado estándar",
       "actionable_rule": "Mantener monitorización habitual.",
       "created_at": 1795738433.915277
-    },
-    {
-      "id": "REFL-1795736149718",
-      "trade_id": "S20:1194695:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "Will Russia invade another country in 2026?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.04,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1795736149.718749
     }
   ],
   "strategy_weights": {
@@ -2616,11 +2616,11 @@
   },
   "strategy_brier_scores": {
     "S20": {
-      "brier_score": 0.6747,
-      "win_rate": 27.0,
-      "trades_count": 734,
+      "brier_score": 0.6751,
+      "win_rate": 26.9,
+      "trades_count": 735,
       "kelly_multiplier": 0.4,
-      "reliability": 0.4784,
+      "reliability": 0.4789,
       "resolution": 0.0,
       "status": "REDUCED"
     },
