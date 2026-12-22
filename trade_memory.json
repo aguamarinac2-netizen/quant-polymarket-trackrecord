@@ -1,6 +1,19 @@
 {
-  "updated_at": 1797916070.1145794,
+  "updated_at": 1797916793.4148738,
   "reflections": [
+    {
+      "id": "REFL-1797916718648",
+      "trade_id": "S20:561289:No:BUY",
+      "strategy_id": "S20",
+      "market_title": "Will John McEntee win the 2028 US Presidential Election?",
+      "predicted_prob": 0.96,
+      "outcome": 0,
+      "pnl": 0.0,
+      "brier_error": 0.9216,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1797916718.6485703
+    },
     {
       "id": "REFL-1797911582362",
       "trade_id": "S20:1321868:No:BUY",
@@ -2587,19 +2600,6 @@
       "root_cause": "Divergencia de mercado estándar",
       "actionable_rule": "Mantener monitorización habitual.",
       "created_at": 1795747904.8919468
-    },
-    {
-      "id": "REFL-1795738433915",
-      "trade_id": "S20:1294072:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "Hurupay FDV above $50M one day after launch?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.02,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1795738433.915277
     }
   ],
   "strategy_weights": {
@@ -2616,11 +2616,11 @@
   },
   "strategy_brier_scores": {
     "S20": {
-      "brier_score": 0.6751,
+      "brier_score": 0.6754,
       "win_rate": 26.9,
-      "trades_count": 735,
+      "trades_count": 736,
       "kelly_multiplier": 0.4,
-      "reliability": 0.4789,
+      "reliability": 0.4794,
       "resolution": 0.0,
       "status": "REDUCED"
     },
