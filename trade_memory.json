@@ -1,6 +1,32 @@
 {
-  "updated_at": 1797897094.1748521,
+  "updated_at": 1797897815.1437106,
   "reflections": [
+    {
+      "id": "REFL-1797897602542",
+      "trade_id": "S12:1124265:Yes:BUY",
+      "strategy_id": "S12",
+      "market_title": "Will the Eurozone's 2026 Annual Inflation be at least 3.1%?",
+      "predicted_prob": 0.9,
+      "outcome": 0,
+      "pnl": -0.06,
+      "brier_error": 0.81,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1797897602.5421433
+    },
+    {
+      "id": "REFL-1797897602326",
+      "trade_id": "S12:1124265:Yes:BUY",
+      "strategy_id": "S12",
+      "market_title": "Will the Eurozone's 2026 Annual Inflation be at least 3.1%?",
+      "predicted_prob": 0.9,
+      "outcome": 0,
+      "pnl": -0.06,
+      "brier_error": 0.81,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1797897602.326573
+    },
     {
       "id": "REFL-1797882303350",
       "trade_id": "S20:1193304:No:BUY",
@@ -2574,32 +2600,6 @@
       "root_cause": "Divergencia de mercado estándar",
       "actionable_rule": "Mantener monitorización habitual.",
       "created_at": 1795730814.0696635
-    },
-    {
-      "id": "REFL-1795706690237",
-      "trade_id": "S20:1294069:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "Hurupay FDV above $20M one day after launch?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.06,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1795706690.2372832
-    },
-    {
-      "id": "REFL-1795704476951",
-      "trade_id": "S20:667086:Yes:BUY",
-      "strategy_id": "S20",
-      "market_title": "Will Zelenskyy and Putin not meet before 2027?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.04,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1795704476.9516885
     }
   ],
   "strategy_weights": {
@@ -2634,11 +2634,11 @@
       "status": "REDUCED"
     },
     "S12": {
-      "brier_score": 0.4262,
-      "win_rate": 48.0,
-      "trades_count": 394,
+      "brier_score": 0.4282,
+      "win_rate": 47.7,
+      "trades_count": 396,
       "kelly_multiplier": 0.4,
-      "reliability": 0.1767,
+      "reliability": 0.1787,
       "resolution": 0.0,
       "status": "REDUCED"
     },
