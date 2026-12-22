@@ -1,6 +1,19 @@
 {
-  "updated_at": 1797926842.3261173,
+  "updated_at": 1797927624.7122893,
   "reflections": [
+    {
+      "id": "REFL-1797926932058",
+      "trade_id": "S20:1419324:No:BUY",
+      "strategy_id": "S20",
+      "market_title": "Will Ricardo Ruiz Velasco be arrested in 2026?",
+      "predicted_prob": 0.96,
+      "outcome": 0,
+      "pnl": -0.04,
+      "brier_error": 0.9216,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1797926932.058113
+    },
     {
       "id": "REFL-1797916718648",
       "trade_id": "S20:561289:No:BUY",
@@ -2587,19 +2600,6 @@
       "root_cause": "Divergencia de mercado estándar",
       "actionable_rule": "Mantener monitorización habitual.",
       "created_at": 1795752092.3504567
-    },
-    {
-      "id": "REFL-1795747904891",
-      "trade_id": "S20:1329554:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "H.R. 22 (SAVE Act) signed into law in 2026?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.01,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1795747904.8919468
     }
   ],
   "strategy_weights": {
@@ -2616,11 +2616,11 @@
   },
   "strategy_brier_scores": {
     "S20": {
-      "brier_score": 0.6754,
+      "brier_score": 0.6757,
       "win_rate": 26.9,
-      "trades_count": 736,
+      "trades_count": 737,
       "kelly_multiplier": 0.4,
-      "reliability": 0.4794,
+      "reliability": 0.4799,
       "resolution": 0.0,
       "status": "REDUCED"
     },
