@@ -1,6 +1,19 @@
 {
-  "updated_at": 1797907931.297793,
+  "updated_at": 1797908654.3429358,
   "reflections": [
+    {
+      "id": "REFL-1797908215781",
+      "trade_id": "S12:1132823:Yes:BUY",
+      "strategy_id": "S12",
+      "market_title": "Will Argentina’s annual inflation in 2026 be between 30% and 34.9%?",
+      "predicted_prob": 0.9,
+      "outcome": 0,
+      "pnl": -1.54,
+      "brier_error": 0.81,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1797908215.7815332
+    },
     {
       "id": "REFL-1797897602542",
       "trade_id": "S12:1124265:Yes:BUY",
@@ -2587,19 +2600,6 @@
       "root_cause": "Divergencia de mercado estándar",
       "actionable_rule": "Mantener monitorización habitual.",
       "created_at": 1795736149.718749
-    },
-    {
-      "id": "REFL-1795730814069",
-      "trade_id": "S20:716640:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "Theo FDV above $100M one day after launch?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.06,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1795730814.0696635
     }
   ],
   "strategy_weights": {
@@ -2634,11 +2634,11 @@
       "status": "REDUCED"
     },
     "S12": {
-      "brier_score": 0.4282,
-      "win_rate": 47.7,
-      "trades_count": 396,
+      "brier_score": 0.4291,
+      "win_rate": 47.6,
+      "trades_count": 397,
       "kelly_multiplier": 0.4,
-      "reliability": 0.1787,
+      "reliability": 0.1797,
       "resolution": 0.0,
       "status": "REDUCED"
     },
