@@ -93521,13 +93521,13 @@
       "risk_reward_ratio": 0.65,
       "horizon": "short",
       "horizon_label": "\ud83d\udcc5 Corto (<15d)",
-      "status": "OPEN",
+      "status": "LOST",
       "unrealized_pnl_usd": -0.02,
       "unrealized_pnl_pct": -0.2,
-      "realized_pnl_usd": 0.0,
-      "realized_pnl_pct": 0.0,
-      "close_reason": null,
-      "closed_at": null,
+      "realized_pnl_usd": -0.06,
+      "realized_pnl_pct": -0.2,
+      "close_reason": "\u23f1\ufe0f Time-Stop 48h (Capital liberado: rotaci\u00f3n r\u00e1pida tras 48.0h estancado)",
+      "closed_at": "2026-12-23T00:17:50.566438+00:00",
       "engine": "paper"
     },
     "S20:1422084:No:BUY": {
@@ -93868,7 +93868,7 @@
       "order_type": "LIMIT",
       "entry_price": 0.9765,
       "signal_entry_price": 0.9745,
-      "current_price": 0.9735,
+      "current_price": 0.972,
       "target_price": 0.998,
       "stop_loss": 0.9258,
       "initial_stop_loss": 0.9258,
@@ -93892,8 +93892,8 @@
       "horizon": "medium_long",
       "horizon_label": "\ud83d\uddd3\ufe0f Largo (>15d)",
       "status": "OPEN",
-      "unrealized_pnl_usd": -0.03,
-      "unrealized_pnl_pct": -0.31,
+      "unrealized_pnl_usd": -0.05,
+      "unrealized_pnl_pct": -0.46,
       "realized_pnl_usd": 0.0,
       "realized_pnl_pct": 0.0,
       "close_reason": null,
@@ -94036,8 +94036,9 @@
       "realized_pnl_pct": 2.33,
       "close_reason": "\ud83c\udfaf Take Profit alcanzado ($0.995 >= $0.990)",
       "closed_at": "2026-12-22T21:03:22.765290+00:00",
-      "engine": "paper"
+      "engine": "paper",
+      "ai_post_mortem_done": true
     }
   },
-  "updated_at": "2026-12-22T21:03:22.765339+00:00"
+  "updated_at": "2026-12-23T00:17:50.566857+00:00"
 }

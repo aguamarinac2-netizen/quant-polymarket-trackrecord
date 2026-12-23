@@ -1,6 +1,19 @@
 {
-  "updated_at": 1797984534.3788087,
+  "updated_at": 1797985317.758513,
   "reflections": [
+    {
+      "id": "REFL-1797985070728",
+      "trade_id": "S20:1419327:No:BUY",
+      "strategy_id": "S20",
+      "market_title": "Will Juan Carlos Valencia Gonzalez be arrested in 2026?",
+      "predicted_prob": 0.96,
+      "outcome": 0,
+      "pnl": -0.06,
+      "brier_error": 0.9216,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1797985070.7287326
+    },
     {
       "id": "REFL-1797926932058",
       "trade_id": "S20:1419324:No:BUY",
@@ -2587,19 +2600,6 @@
       "root_cause": "Divergencia de mercado estándar",
       "actionable_rule": "Mantener monitorización habitual.",
       "created_at": 1795758195.7485049
-    },
-    {
-      "id": "REFL-1795752092350",
-      "trade_id": "S20:1334156:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "Will Trump nationalize elections?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.06,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1795752092.3504567
     }
   ],
   "strategy_weights": {
@@ -2616,11 +2616,11 @@
   },
   "strategy_brier_scores": {
     "S20": {
-      "brier_score": 0.6748,
-      "win_rate": 27.0,
-      "trades_count": 738,
+      "brier_score": 0.6752,
+      "win_rate": 26.9,
+      "trades_count": 739,
       "kelly_multiplier": 0.4,
-      "reliability": 0.4786,
+      "reliability": 0.4791,
       "resolution": 0.0,
       "status": "REDUCED"
     },
