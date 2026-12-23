@@ -1,6 +1,19 @@
 {
-  "updated_at": 1797987244.3375065,
+  "updated_at": 1797988026.7189012,
   "reflections": [
+    {
+      "id": "REFL-1797987591220",
+      "trade_id": "S20:1130866:No:BUY",
+      "strategy_id": "S20",
+      "market_title": "Will Billie Eilish have a #1 song on the Billboard Hot 100 in 2026?",
+      "predicted_prob": 0.96,
+      "outcome": 0,
+      "pnl": -0.23,
+      "brier_error": 0.9216,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1797987591.220395
+    },
     {
       "id": "REFL-1797985700874",
       "trade_id": "S20:1422084:No:BUY",
@@ -2587,19 +2600,6 @@
       "root_cause": "Divergencia de mercado estándar",
       "actionable_rule": "Mantener monitorización habitual.",
       "created_at": 1795768864.7007074
-    },
-    {
-      "id": "REFL-1795767637329",
-      "trade_id": "S20:1067837:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "Will Lighter reach $6 before 2027?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.84,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1795767637.3293734
     }
   ],
   "strategy_weights": {
@@ -2616,11 +2616,11 @@
   },
   "strategy_brier_scores": {
     "S20": {
-      "brier_score": 0.6755,
+      "brier_score": 0.6758,
       "win_rate": 26.9,
-      "trades_count": 740,
+      "trades_count": 741,
       "kelly_multiplier": 0.4,
-      "reliability": 0.4796,
+      "reliability": 0.4801,
       "resolution": 0.0,
       "status": "REDUCED"
     },
