@@ -1,6 +1,32 @@
 {
-  "updated_at": 1798025139.2382958,
+  "updated_at": 1798025859.940805,
   "reflections": [
+    {
+      "id": "REFL-1798025750190",
+      "trade_id": "S12:1302173:Yes:BUY",
+      "strategy_id": "S12",
+      "market_title": "Will Jeff Bezos be 2nd richest person on December 31?",
+      "predicted_prob": 0.9,
+      "outcome": 0,
+      "pnl": -0.87,
+      "brier_error": 0.81,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1798025750.1908815
+    },
+    {
+      "id": "REFL-1798025749962",
+      "trade_id": "S12:1302173:Yes:BUY",
+      "strategy_id": "S12",
+      "market_title": "Will Jeff Bezos be 2nd richest person on December 31?",
+      "predicted_prob": 0.9,
+      "outcome": 0,
+      "pnl": -0.87,
+      "brier_error": 0.81,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1798025749.9627495
+    },
     {
       "id": "REFL-1797996983063",
       "trade_id": "S12:1390948:Yes:BUY",
@@ -2574,32 +2600,6 @@
       "root_cause": "Divergencia de mercado estándar",
       "actionable_rule": "Mantener monitorización habitual.",
       "created_at": 1795835837.416373
-    },
-    {
-      "id": "REFL-1795820035983",
-      "trade_id": "S20:1192820:Yes:BUY",
-      "strategy_id": "S20",
-      "market_title": "Will China’s 2026 annual GDP growth (Y/Y) be between 4.0% and 5.0%?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.14,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1795820035.9832883
-    },
-    {
-      "id": "REFL-1795819941959",
-      "trade_id": "S20:1090046:Yes:BUY",
-      "strategy_id": "S20",
-      "market_title": "Will Sean Strickland be the UFC Middleweight Champion on December 31, 2026?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.05,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1795819941.9596183
     }
   ],
   "strategy_weights": {
@@ -2634,11 +2634,11 @@
       "status": "REDUCED"
     },
     "S12": {
-      "brier_score": 0.43,
-      "win_rate": 47.5,
-      "trades_count": 400,
+      "brier_score": 0.4319,
+      "win_rate": 47.3,
+      "trades_count": 402,
       "kelly_multiplier": 0.4,
-      "reliability": 0.1806,
+      "reliability": 0.1826,
       "resolution": 0.0,
       "status": "REDUCED"
     },
