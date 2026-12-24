@@ -1,6 +1,19 @@
 {
-  "updated_at": 1798151578.2128973,
+  "updated_at": 1798151819.0399258,
   "reflections": [
+    {
+      "id": "REFL-1798151677921",
+      "trade_id": "S20:1193305:Yes:BUY",
+      "strategy_id": "S20",
+      "market_title": "Will Eurozone annual GDP growth in 2026 be between 1.0% and 2.0%?",
+      "predicted_prob": 0.96,
+      "outcome": 0,
+      "pnl": -0.23,
+      "brier_error": 0.9216,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1798151677.922004
+    },
     {
       "id": "REFL-1798123142830",
       "trade_id": "S20:561284:No:BUY",
@@ -2587,19 +2600,6 @@
       "root_cause": "Divergencia de mercado estándar",
       "actionable_rule": "Mantener monitorización habitual.",
       "created_at": 1795867842.0423853
-    },
-    {
-      "id": "REFL-1795864699727",
-      "trade_id": "S20:559652:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "Will Gavin Newsom win the 2028 Democratic presidential nomination?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.23,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1795864699.7277155
     }
   ],
   "strategy_weights": {
@@ -2616,11 +2616,11 @@
   },
   "strategy_brier_scores": {
     "S20": {
-      "brier_score": 0.6768,
+      "brier_score": 0.6771,
       "win_rate": 26.7,
-      "trades_count": 744,
+      "trades_count": 745,
       "kelly_multiplier": 0.4,
-      "reliability": 0.4816,
+      "reliability": 0.482,
       "resolution": 0.0,
       "status": "REDUCED"
     },
