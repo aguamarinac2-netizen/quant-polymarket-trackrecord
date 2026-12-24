@@ -1,6 +1,19 @@
 {
-  "updated_at": 1798087465.7066286,
+  "updated_at": 1798087887.30892,
   "reflections": [
+    {
+      "id": "REFL-1798087483608",
+      "trade_id": "S20:1357386:No:BUY",
+      "strategy_id": "S20",
+      "market_title": "Will the Kansas City Chiefs win the 2027 NFL league championship?",
+      "predicted_prob": 0.96,
+      "outcome": 0,
+      "pnl": -0.05,
+      "brier_error": 0.9216,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1798087483.608212
+    },
     {
       "id": "REFL-1798025750190",
       "trade_id": "S12:1302173:Yes:BUY",
@@ -2587,19 +2600,6 @@
       "root_cause": "Divergencia de mercado estándar",
       "actionable_rule": "Mantener monitorización habitual.",
       "created_at": 1795856523.830259
-    },
-    {
-      "id": "REFL-1795835837416",
-      "trade_id": "S20:1287622:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "Abstract FDV above $3B one day after launch?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.09,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1795835837.416373
     }
   ],
   "strategy_weights": {
@@ -2616,11 +2616,11 @@
   },
   "strategy_brier_scores": {
     "S20": {
-      "brier_score": 0.6758,
-      "win_rate": 26.9,
-      "trades_count": 741,
+      "brier_score": 0.6761,
+      "win_rate": 26.8,
+      "trades_count": 742,
       "kelly_multiplier": 0.4,
-      "reliability": 0.4801,
+      "reliability": 0.4806,
       "resolution": 0.0,
       "status": "REDUCED"
     },
