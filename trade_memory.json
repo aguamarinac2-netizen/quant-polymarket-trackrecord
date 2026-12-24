@@ -1,6 +1,19 @@
 {
-  "updated_at": 1798121270.531412,
+  "updated_at": 1798121754.3788848,
   "reflections": [
+    {
+      "id": "REFL-1798121637184",
+      "trade_id": "S20:1278998:No:BUY",
+      "strategy_id": "S20",
+      "market_title": "Unit FDV above $1B one day after launch?",
+      "predicted_prob": 0.96,
+      "outcome": 0,
+      "pnl": -0.23,
+      "brier_error": 0.9216,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1798121637.1840904
+    },
     {
       "id": "REFL-1798087483608",
       "trade_id": "S20:1357386:No:BUY",
@@ -2587,19 +2600,6 @@
       "root_cause": "Divergencia de mercado estándar",
       "actionable_rule": "Mantener monitorización habitual.",
       "created_at": 1795856523.9800127
-    },
-    {
-      "id": "REFL-1795856523830",
-      "trade_id": "S12:814612:Yes:BUY",
-      "strategy_id": "S12",
-      "market_title": "Will Kuomintang (KMT) win the most head of local government elections in the 202",
-      "predicted_prob": 0.9,
-      "outcome": 0,
-      "pnl": -0.7,
-      "brier_error": 0.81,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1795856523.830259
     }
   ],
   "strategy_weights": {
@@ -2616,11 +2616,11 @@
   },
   "strategy_brier_scores": {
     "S20": {
-      "brier_score": 0.6761,
+      "brier_score": 0.6765,
       "win_rate": 26.8,
-      "trades_count": 742,
+      "trades_count": 743,
       "kelly_multiplier": 0.4,
-      "reliability": 0.4806,
+      "reliability": 0.4811,
       "resolution": 0.0,
       "status": "REDUCED"
     },
