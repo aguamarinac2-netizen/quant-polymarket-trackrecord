@@ -1,6 +1,19 @@
 {
-  "updated_at": 1798215715.146925,
+  "updated_at": 1798216556.3906624,
   "reflections": [
+    {
+      "id": "REFL-1798215786911",
+      "trade_id": "S20:559668:No:BUY",
+      "strategy_id": "S20",
+      "market_title": "Will Mark Kelly win the 2028 Democratic presidential nomination?",
+      "predicted_prob": 0.96,
+      "outcome": 0,
+      "pnl": -0.05,
+      "brier_error": 0.9216,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1798215786.911333
+    },
     {
       "id": "REFL-1798209493259",
       "trade_id": "S20:1321500:Yes:BUY",
@@ -2587,19 +2600,6 @@
       "root_cause": "Divergencia de mercado estándar",
       "actionable_rule": "Mantener monitorización habitual.",
       "created_at": 1795894035.186441
-    },
-    {
-      "id": "REFL-1795879498218",
-      "trade_id": "S20:1323317:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "Will the US federal government take a stake in Taiwan Semiconductor Manufacturin",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.02,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1795879498.2189991
     }
   ],
   "strategy_weights": {
@@ -2616,11 +2616,11 @@
   },
   "strategy_brier_scores": {
     "S20": {
-      "brier_score": 0.6775,
-      "win_rate": 26.7,
-      "trades_count": 750,
+      "brier_score": 0.6779,
+      "win_rate": 26.6,
+      "trades_count": 751,
       "kelly_multiplier": 0.4,
-      "reliability": 0.4827,
+      "reliability": 0.4831,
       "resolution": 0.0,
       "status": "REDUCED"
     },
