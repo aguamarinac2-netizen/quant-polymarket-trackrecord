@@ -1,6 +1,19 @@
 {
-  "updated_at": 1798186903.1559565,
+  "updated_at": 1798187684.896008,
   "reflections": [
+    {
+      "id": "REFL-1798187455439",
+      "trade_id": "S20:561260:No:BUY",
+      "strategy_id": "S20",
+      "market_title": "Will Thomas Massie win the 2028 US Presidential Election?",
+      "predicted_prob": 0.96,
+      "outcome": 0,
+      "pnl": -0.03,
+      "brier_error": 0.9216,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1798187455.4392185
+    },
     {
       "id": "REFL-1798151677921",
       "trade_id": "S20:1193305:Yes:BUY",
@@ -2587,19 +2600,6 @@
       "root_cause": "Divergencia de mercado estándar",
       "actionable_rule": "Mantener monitorización habitual.",
       "created_at": 1795868433.8753452
-    },
-    {
-      "id": "REFL-1795867842042",
-      "trade_id": "S20:1132823:Yes:BUY",
-      "strategy_id": "S20",
-      "market_title": "Will Argentina’s annual inflation in 2026 be between 30% and 34.9%?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.11,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1795867842.0423853
     }
   ],
   "strategy_weights": {
@@ -2616,11 +2616,11 @@
   },
   "strategy_brier_scores": {
     "S20": {
-      "brier_score": 0.6771,
+      "brier_score": 0.6775,
       "win_rate": 26.7,
-      "trades_count": 745,
+      "trades_count": 746,
       "kelly_multiplier": 0.4,
-      "reliability": 0.482,
+      "reliability": 0.4825,
       "resolution": 0.0,
       "status": "REDUCED"
     },
