@@ -1,6 +1,19 @@
 {
-  "updated_at": 1798205828.3111544,
+  "updated_at": 1798206614.269374,
   "reflections": [
+    {
+      "id": "REFL-1798206342374",
+      "trade_id": "S20:665369:No:BUY",
+      "strategy_id": "S20",
+      "market_title": "Will Trump's approval rating hit 35% in 2026?",
+      "predicted_prob": 0.96,
+      "outcome": 0,
+      "pnl": -0.01,
+      "brier_error": 0.9216,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1798206342.3740785
+    },
     {
       "id": "REFL-1798200683559",
       "trade_id": "S20:1185735:No:BUY",
@@ -2587,19 +2600,6 @@
       "root_cause": "Divergencia de mercado estándar",
       "actionable_rule": "Mantener monitorización habitual.",
       "created_at": 1795873270.5924397
-    },
-    {
-      "id": "REFL-1795869078005",
-      "trade_id": "S20:814613:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "Will the Democratic Progressive Party (DPP) win the most head of local governmen",
-      "predicted_prob": 0.97,
-      "outcome": 0,
-      "pnl": -0.61,
-      "brier_error": 0.9409,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1795869078.005261
     }
   ],
   "strategy_weights": {
@@ -2616,11 +2616,11 @@
   },
   "strategy_brier_scores": {
     "S20": {
-      "brier_score": 0.6769,
+      "brier_score": 0.6772,
       "win_rate": 26.7,
-      "trades_count": 748,
+      "trades_count": 749,
       "kelly_multiplier": 0.4,
-      "reliability": 0.4817,
+      "reliability": 0.4822,
       "resolution": 0.0,
       "status": "REDUCED"
     },
