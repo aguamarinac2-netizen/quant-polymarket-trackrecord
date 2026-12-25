@@ -1,6 +1,19 @@
 {
-  "updated_at": 1798200405.4739459,
+  "updated_at": 1798201188.0641165,
   "reflections": [
+    {
+      "id": "REFL-1798200683559",
+      "trade_id": "S20:1185735:No:BUY",
+      "strategy_id": "S20",
+      "market_title": "Will Hyperliquid HIP-3 open interest hit $5B in 2026?",
+      "predicted_prob": 0.96,
+      "outcome": 0,
+      "pnl": -0.12,
+      "brier_error": 0.9216,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1798200683.5592384
+    },
     {
       "id": "REFL-1798187455439",
       "trade_id": "S20:561260:No:BUY",
@@ -2587,19 +2600,6 @@
       "root_cause": "Divergencia de mercado estándar",
       "actionable_rule": "Mantener monitorización habitual.",
       "created_at": 1795869078.005261
-    },
-    {
-      "id": "REFL-1795868433875",
-      "trade_id": "S20:814612:Yes:BUY",
-      "strategy_id": "S20",
-      "market_title": "Will Kuomintang (KMT) win the most head of local government elections in the 202",
-      "predicted_prob": 0.97,
-      "outcome": 0,
-      "pnl": -0.0,
-      "brier_error": 0.9409,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1795868433.8753452
     }
   ],
   "strategy_weights": {
@@ -2616,11 +2616,11 @@
   },
   "strategy_brier_scores": {
     "S20": {
-      "brier_score": 0.6766,
-      "win_rate": 26.8,
-      "trades_count": 747,
+      "brier_score": 0.6769,
+      "win_rate": 26.7,
+      "trades_count": 748,
       "kelly_multiplier": 0.4,
-      "reliability": 0.4812,
+      "reliability": 0.4817,
       "resolution": 0.0,
       "status": "REDUCED"
     },
