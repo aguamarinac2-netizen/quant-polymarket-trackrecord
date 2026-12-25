@@ -1,6 +1,19 @@
 {
-  "updated_at": 1798209390.1806493,
+  "updated_at": 1798210232.8986235,
   "reflections": [
+    {
+      "id": "REFL-1798209493259",
+      "trade_id": "S20:1321500:Yes:BUY",
+      "strategy_id": "S20",
+      "market_title": "Will The Odyssey get the most Oscar nominations at the 99th Academy Awards?",
+      "predicted_prob": 0.96,
+      "outcome": 0,
+      "pnl": -0.07,
+      "brier_error": 0.9216,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1798209493.2597644
+    },
     {
       "id": "REFL-1798206342374",
       "trade_id": "S20:665369:No:BUY",
@@ -2587,19 +2600,6 @@
       "root_cause": "Divergencia de mercado estándar",
       "actionable_rule": "Mantener monitorización habitual.",
       "created_at": 1795879498.2189991
-    },
-    {
-      "id": "REFL-1795873270592",
-      "trade_id": "S20:716641:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "Theo FDV above $300M one day after launch?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.16,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1795873270.5924397
     }
   ],
   "strategy_weights": {
@@ -2616,11 +2616,11 @@
   },
   "strategy_brier_scores": {
     "S20": {
-      "brier_score": 0.6772,
+      "brier_score": 0.6775,
       "win_rate": 26.7,
-      "trades_count": 749,
+      "trades_count": 750,
       "kelly_multiplier": 0.4,
-      "reliability": 0.4822,
+      "reliability": 0.4827,
       "resolution": 0.0,
       "status": "REDUCED"
     },
