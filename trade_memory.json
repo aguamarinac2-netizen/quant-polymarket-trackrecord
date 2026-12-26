@@ -1,6 +1,19 @@
 {
-  "updated_at": 1798316760.8517008,
+  "updated_at": 1798317423.2320929,
   "reflections": [
+    {
+      "id": "REFL-1798316814200",
+      "trade_id": "S20:1426260:No:BUY",
+      "strategy_id": "S20",
+      "market_title": "Will AI-chip export licensing become law this year?",
+      "predicted_prob": 0.96,
+      "outcome": 0,
+      "pnl": -0.77,
+      "brier_error": 0.9216,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1798316814.2006457
+    },
     {
       "id": "REFL-1798305314742",
       "trade_id": "S20:1243901:Yes:BUY",
@@ -2587,19 +2600,6 @@
       "root_cause": "Divergencia de mercado estándar",
       "actionable_rule": "Mantener monitorización habitual.",
       "created_at": 1795931001.9441884
-    },
-    {
-      "id": "REFL-1795924900267",
-      "trade_id": "S20:1267284:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "Will Dreamcash launch a token by December 31, 2026?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.1,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1795924900.2673423
     }
   ],
   "strategy_weights": {
@@ -2616,11 +2616,11 @@
   },
   "strategy_brier_scores": {
     "S20": {
-      "brier_score": 0.6776,
-      "win_rate": 26.7,
-      "trades_count": 754,
+      "brier_score": 0.6779,
+      "win_rate": 26.6,
+      "trades_count": 755,
       "kelly_multiplier": 0.4,
-      "reliability": 0.4828,
+      "reliability": 0.4833,
       "resolution": 0.0,
       "status": "REDUCED"
     },
