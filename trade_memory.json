@@ -1,6 +1,19 @@
 {
-  "updated_at": 1798267122.0771732,
+  "updated_at": 1798267965.8694878,
   "reflections": [
+    {
+      "id": "REFL-1798267732976",
+      "trade_id": "S20:1361061:No:BUY",
+      "strategy_id": "S20",
+      "market_title": "Will Minnesota Vikings win the 2027 NFL NFC Championship?",
+      "predicted_prob": 0.96,
+      "outcome": 0,
+      "pnl": -0.13,
+      "brier_error": 0.9216,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1798267732.9761784
+    },
     {
       "id": "REFL-1798215786911",
       "trade_id": "S20:559668:No:BUY",
@@ -2587,19 +2600,6 @@
       "root_cause": "Divergencia de mercado estándar",
       "actionable_rule": "Mantener monitorización habitual.",
       "created_at": 1795908954.2294776
-    },
-    {
-      "id": "REFL-1795894035186",
-      "trade_id": "S20:1349145:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "Will Charlotte FC win the 2026 MLS Cup?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.61,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1795894035.186441
     }
   ],
   "strategy_weights": {
@@ -2616,11 +2616,11 @@
   },
   "strategy_brier_scores": {
     "S20": {
-      "brier_score": 0.677,
+      "brier_score": 0.6773,
       "win_rate": 26.7,
-      "trades_count": 752,
+      "trades_count": 753,
       "kelly_multiplier": 0.4,
-      "reliability": 0.4818,
+      "reliability": 0.4823,
       "resolution": 0.0,
       "status": "REDUCED"
     },
