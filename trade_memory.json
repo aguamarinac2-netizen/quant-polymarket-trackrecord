@@ -1,6 +1,45 @@
 {
-  "updated_at": 1798305017.2566483,
+  "updated_at": 1798305678.5055113,
   "reflections": [
+    {
+      "id": "REFL-1798305314742",
+      "trade_id": "S20:1243901:Yes:BUY",
+      "strategy_id": "S20",
+      "market_title": "Will Brazil’s Annual Inflation in 2026 be between 5.00% and 5.49%?",
+      "predicted_prob": 0.96,
+      "outcome": 0,
+      "pnl": -0.06,
+      "brier_error": 0.9216,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1798305314.7420409
+    },
+    {
+      "id": "REFL-1798305314672",
+      "trade_id": "S12:1243901:Yes:BUY",
+      "strategy_id": "S12",
+      "market_title": "Will Brazil’s Annual Inflation in 2026 be between 5.00% and 5.49%?",
+      "predicted_prob": 0.9,
+      "outcome": 0,
+      "pnl": -0.06,
+      "brier_error": 0.81,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1798305314.6720679
+    },
+    {
+      "id": "REFL-1798305314465",
+      "trade_id": "S12:1243901:Yes:BUY",
+      "strategy_id": "S12",
+      "market_title": "Will Brazil’s Annual Inflation in 2026 be between 5.00% and 5.49%?",
+      "predicted_prob": 0.9,
+      "outcome": 0,
+      "pnl": -0.06,
+      "brier_error": 0.81,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1798305314.4650555
+    },
     {
       "id": "REFL-1798267732976",
       "trade_id": "S20:1361061:No:BUY",
@@ -2561,45 +2600,6 @@
       "root_cause": "Divergencia de mercado estándar",
       "actionable_rule": "Mantener monitorización habitual.",
       "created_at": 1795924900.2673423
-    },
-    {
-      "id": "REFL-1795911241797",
-      "trade_id": "S20:1287617:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "Abstract FDV above $800M one day after launch?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.06,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1795911241.7971225
-    },
-    {
-      "id": "REFL-1795909328546",
-      "trade_id": "S20:1286160:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "Zhang Youxia sentenced to prison before 2027?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.06,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1795909328.5469537
-    },
-    {
-      "id": "REFL-1795908954229",
-      "trade_id": "S20:687672:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "Will Trump pardon Steve Bannon before 2027?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.02,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1795908954.2294776
     }
   ],
   "strategy_weights": {
@@ -2616,11 +2616,11 @@
   },
   "strategy_brier_scores": {
     "S20": {
-      "brier_score": 0.6773,
+      "brier_score": 0.6776,
       "win_rate": 26.7,
-      "trades_count": 753,
+      "trades_count": 754,
       "kelly_multiplier": 0.4,
-      "reliability": 0.4823,
+      "reliability": 0.4828,
       "resolution": 0.0,
       "status": "REDUCED"
     },
@@ -2634,11 +2634,11 @@
       "status": "REDUCED"
     },
     "S12": {
-      "brier_score": 0.4298,
-      "win_rate": 47.5,
-      "trades_count": 404,
+      "brier_score": 0.4317,
+      "win_rate": 47.3,
+      "trades_count": 406,
       "kelly_multiplier": 0.4,
-      "reliability": 0.1804,
+      "reliability": 0.1824,
       "resolution": 0.0,
       "status": "REDUCED"
     },
