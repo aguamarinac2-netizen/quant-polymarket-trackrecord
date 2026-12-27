@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T11:44:48.215306+00:00",
+  "generated_at": "2026-12-27T11:52:29.578294+00:00",
   "campaign": "demo-15d",
   "strategies": [
     {
@@ -138,29 +138,29 @@
       "strategy_code": "S12",
       "strategy_name": "S12: High Prob Harvesting",
       "total": 408,
-      "open": 2,
-      "won": 227,
+      "open": 0,
+      "won": 229,
       "lost": 179,
-      "realized_pnl_usd": -42.14,
-      "unrealized_pnl_usd": -21.51,
+      "realized_pnl_usd": -42.12,
+      "unrealized_pnl_usd": -21.47,
       "partial_fills": 0,
       "by_source": {
         "realistic": {
           "total": 151,
-          "won": 94,
+          "won": 95,
           "lost": 56,
-          "net_pnl_usd": -10.22
+          "net_pnl_usd": -10.17
         },
         "research": {
           "total": 257,
-          "won": 133,
+          "won": 134,
           "lost": 123,
-          "net_pnl_usd": -53.43
+          "net_pnl_usd": -53.42
         }
       },
-      "closed": 406,
-      "win_rate_pct": 55.9,
-      "net_pnl_usd": -63.65,
+      "closed": 408,
+      "win_rate_pct": 56.1,
+      "net_pnl_usd": -63.59,
       "avg_book_slippage_bps": null,
       "verdict": "DESCARTAR"
     },
@@ -202,7 +202,7 @@
       "won": 311,
       "lost": 447,
       "realized_pnl_usd": -64.22,
-      "unrealized_pnl_usd": -26.64,
+      "unrealized_pnl_usd": -26.5,
       "partial_fills": 0,
       "by_source": {
         "realistic": {
@@ -215,12 +215,12 @@
           "total": 765,
           "won": 310,
           "lost": 447,
-          "net_pnl_usd": -94.16
+          "net_pnl_usd": -94.02
         }
       },
       "closed": 758,
       "win_rate_pct": 41.0,
-      "net_pnl_usd": -90.86,
+      "net_pnl_usd": -90.72,
       "avg_book_slippage_bps": null,
       "verdict": "DESCARTAR"
     },
