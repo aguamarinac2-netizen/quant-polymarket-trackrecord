@@ -1,6 +1,19 @@
 {
-  "updated_at": 1798354376.723218,
+  "updated_at": 1798354678.607377,
   "reflections": [
+    {
+      "id": "REFL-1798354552225",
+      "trade_id": "S20:801932:No:BUY",
+      "strategy_id": "S20",
+      "market_title": "Will Tesla open orders for the Robovan before 2027?",
+      "predicted_prob": 0.96,
+      "outcome": 0,
+      "pnl": -0.04,
+      "brier_error": 0.9216,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1798354552.2256103
+    },
     {
       "id": "REFL-1798347403095",
       "trade_id": "S20:1013248:No:BUY",
@@ -2587,19 +2600,6 @@
       "root_cause": "Divergencia de mercado estándar",
       "actionable_rule": "Mantener monitorización habitual.",
       "created_at": 1795948809.8373163
-    },
-    {
-      "id": "REFL-1795940442319",
-      "trade_id": "S20:1087075:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "Will any AI model reach a Chatbot Arena score of at least 1600 by December 31?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.1,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1795940442.3195016
     }
   ],
   "strategy_weights": {
@@ -2616,11 +2616,11 @@
   },
   "strategy_brier_scores": {
     "S20": {
-      "brier_score": 0.6774,
-      "win_rate": 26.7,
-      "trades_count": 757,
+      "brier_score": 0.6777,
+      "win_rate": 26.6,
+      "trades_count": 758,
       "kelly_multiplier": 0.4,
-      "reliability": 0.4824,
+      "reliability": 0.4829,
       "resolution": 0.0,
       "status": "REDUCED"
     },
