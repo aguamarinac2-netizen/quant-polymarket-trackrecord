@@ -1,6 +1,19 @@
 {
-  "updated_at": 1798347144.4388607,
+  "updated_at": 1798347507.5221717,
   "reflections": [
+    {
+      "id": "REFL-1798347403095",
+      "trade_id": "S20:1013248:No:BUY",
+      "strategy_id": "S20",
+      "market_title": "Will Kendrick Lamar release an album in 2026?",
+      "predicted_prob": 0.96,
+      "outcome": 0,
+      "pnl": -0.09,
+      "brier_error": 0.9216,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1798347403.095548
+    },
     {
       "id": "REFL-1798316814200",
       "trade_id": "S20:1426260:No:BUY",
@@ -2587,19 +2600,6 @@
       "root_cause": "Divergencia de mercado estándar",
       "actionable_rule": "Mantener monitorización habitual.",
       "created_at": 1795940442.3195016
-    },
-    {
-      "id": "REFL-1795931001944",
-      "trade_id": "S20:692300:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "Will Marco Rubio announce a presidential run before 2027?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.01,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1795931001.9441884
     }
   ],
   "strategy_weights": {
@@ -2616,11 +2616,11 @@
   },
   "strategy_brier_scores": {
     "S20": {
-      "brier_score": 0.6779,
+      "brier_score": 0.6783,
       "win_rate": 26.6,
-      "trades_count": 755,
+      "trades_count": 756,
       "kelly_multiplier": 0.4,
-      "reliability": 0.4833,
+      "reliability": 0.4837,
       "resolution": 0.0,
       "status": "REDUCED"
     },
