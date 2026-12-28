@@ -1,6 +1,19 @@
 {
-  "updated_at": 1798429955.5259986,
+  "updated_at": 1798430561.234702,
   "reflections": [
+    {
+      "id": "REFL-1798430034401",
+      "trade_id": "S20:676992:No:BUY",
+      "strategy_id": "S20",
+      "market_title": "Will Frank Ocean release a new song in 2026?",
+      "predicted_prob": 0.96,
+      "outcome": 0,
+      "pnl": -0.77,
+      "brier_error": 0.9216,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1798430034.4016957
+    },
     {
       "id": "REFL-1798418944245",
       "trade_id": "S20:1107582:No:BUY",
@@ -2587,19 +2600,6 @@
       "root_cause": "Divergencia de mercado estándar",
       "actionable_rule": "Mantener monitorización habitual.",
       "created_at": 1795956034.76861
-    },
-    {
-      "id": "REFL-1795948810009",
-      "trade_id": "S12:682708:Yes:BUY",
-      "strategy_id": "S12",
-      "market_title": "Will Gadi Eizenkot be the next Prime Minister of Israel?",
-      "predicted_prob": 0.9,
-      "outcome": 0,
-      "pnl": -0.66,
-      "brier_error": 0.81,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1795948810.0091755
     }
   ],
   "strategy_weights": {
@@ -2616,11 +2616,11 @@
   },
   "strategy_brier_scores": {
     "S20": {
-      "brier_score": 0.6771,
+      "brier_score": 0.6774,
       "win_rate": 26.7,
-      "trades_count": 760,
+      "trades_count": 761,
       "kelly_multiplier": 0.4,
-      "reliability": 0.482,
+      "reliability": 0.4825,
       "resolution": 0.0,
       "status": "REDUCED"
     },
