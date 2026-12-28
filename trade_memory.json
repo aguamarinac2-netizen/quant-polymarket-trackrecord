@@ -1,6 +1,19 @@
 {
-  "updated_at": 1798418798.2838635,
+  "updated_at": 1798419158.5367525,
   "reflections": [
+    {
+      "id": "REFL-1798418944245",
+      "trade_id": "S20:1107582:No:BUY",
+      "strategy_id": "S20",
+      "market_title": "US strike on Cuba by December 31?",
+      "predicted_prob": 0.96,
+      "outcome": 0,
+      "pnl": -0.61,
+      "brier_error": 0.9216,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1798418944.2456846
+    },
     {
       "id": "REFL-1798354552225",
       "trade_id": "S20:801932:No:BUY",
@@ -2587,19 +2600,6 @@
       "root_cause": "Divergencia de mercado estándar",
       "actionable_rule": "Mantener monitorización habitual.",
       "created_at": 1795948810.0091755
-    },
-    {
-      "id": "REFL-1795948809837",
-      "trade_id": "S12:682708:Yes:BUY",
-      "strategy_id": "S12",
-      "market_title": "Will Gadi Eizenkot be the next Prime Minister of Israel?",
-      "predicted_prob": 0.9,
-      "outcome": 0,
-      "pnl": -0.66,
-      "brier_error": 0.81,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1795948809.8373163
     }
   ],
   "strategy_weights": {
@@ -2616,11 +2616,11 @@
   },
   "strategy_brier_scores": {
     "S20": {
-      "brier_score": 0.6768,
+      "brier_score": 0.6771,
       "win_rate": 26.7,
-      "trades_count": 759,
+      "trades_count": 760,
       "kelly_multiplier": 0.4,
-      "reliability": 0.4815,
+      "reliability": 0.482,
       "resolution": 0.0,
       "status": "REDUCED"
     },
