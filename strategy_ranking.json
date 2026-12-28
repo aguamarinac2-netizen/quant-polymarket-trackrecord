@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T14:52:18.278897+00:00",
+  "generated_at": "2026-12-28T15:05:01.106449+00:00",
   "campaign": "demo-15d",
   "strategies": [
     {
@@ -138,29 +138,29 @@
       "strategy_code": "S12",
       "strategy_name": "S12: High Prob Harvesting",
       "total": 410,
-      "open": 2,
+      "open": 0,
       "won": 229,
-      "lost": 179,
-      "realized_pnl_usd": -42.12,
-      "unrealized_pnl_usd": -21.36,
+      "lost": 181,
+      "realized_pnl_usd": -43.54,
+      "unrealized_pnl_usd": -22.81,
       "partial_fills": 0,
       "by_source": {
         "realistic": {
           "total": 152,
           "won": 95,
-          "lost": 56,
-          "net_pnl_usd": -10.17
+          "lost": 57,
+          "net_pnl_usd": -11.55
         },
         "research": {
           "total": 258,
           "won": 134,
-          "lost": 123,
-          "net_pnl_usd": -53.31
+          "lost": 124,
+          "net_pnl_usd": -54.8
         }
       },
-      "closed": 408,
-      "win_rate_pct": 56.1,
-      "net_pnl_usd": -63.48,
+      "closed": 410,
+      "win_rate_pct": 55.9,
+      "net_pnl_usd": -66.35,
       "avg_book_slippage_bps": null,
       "verdict": "DESCARTAR"
     },
@@ -198,11 +198,11 @@
       "strategy_code": "S20",
       "strategy_name": "Oracle Sniping",
       "total": 770,
-      "open": 6,
+      "open": 5,
       "won": 312,
-      "lost": 452,
-      "realized_pnl_usd": -66.5,
-      "unrealized_pnl_usd": -28.49,
+      "lost": 453,
+      "realized_pnl_usd": -67.21,
+      "unrealized_pnl_usd": -28.99,
       "partial_fills": 0,
       "by_source": {
         "realistic": {
@@ -214,13 +214,13 @@
         "research": {
           "total": 769,
           "won": 311,
-          "lost": 452,
-          "net_pnl_usd": -98.29
+          "lost": 453,
+          "net_pnl_usd": -99.5
         }
       },
-      "closed": 764,
+      "closed": 765,
       "win_rate_pct": 40.8,
-      "net_pnl_usd": -94.99,
+      "net_pnl_usd": -96.2,
       "avg_book_slippage_bps": null,
       "verdict": "DESCARTAR"
     },

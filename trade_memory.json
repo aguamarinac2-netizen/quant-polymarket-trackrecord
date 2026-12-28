@@ -1,6 +1,45 @@
 {
-  "updated_at": 1798469533.0114064,
+  "updated_at": 1798470256.0637767,
   "reflections": [
+    {
+      "id": "REFL-1798469976915",
+      "trade_id": "S20:678778:Yes:BUY",
+      "strategy_id": "S20",
+      "market_title": "Will the US strike 9 countries in 2026?",
+      "predicted_prob": 0.96,
+      "outcome": 0,
+      "pnl": -0.71,
+      "brier_error": 0.9216,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1798469976.9159424
+    },
+    {
+      "id": "REFL-1798469976885",
+      "trade_id": "S12:678778:Yes:BUY",
+      "strategy_id": "S12",
+      "market_title": "Will the US strike 9 countries in 2026?",
+      "predicted_prob": 0.9,
+      "outcome": 0,
+      "pnl": -0.71,
+      "brier_error": 0.81,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1798469976.8856645
+    },
+    {
+      "id": "REFL-1798469976684",
+      "trade_id": "S12:678778:Yes:BUY",
+      "strategy_id": "S12",
+      "market_title": "Will the US strike 9 countries in 2026?",
+      "predicted_prob": 0.9,
+      "outcome": 0,
+      "pnl": -0.71,
+      "brier_error": 0.81,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1798469976.6843905
+    },
     {
       "id": "REFL-1798461314158",
       "trade_id": "S20:651395:No:BUY",
@@ -2561,45 +2600,6 @@
       "root_cause": "Divergencia de mercado estándar",
       "actionable_rule": "Mantener monitorización habitual.",
       "created_at": 1796003400.419028
-    },
-    {
-      "id": "REFL-1795992750044",
-      "trade_id": "S20:1328423:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "Will MicroStrategy be margin called in 2026?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.06,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1795992750.0440254
-    },
-    {
-      "id": "REFL-1795990185409",
-      "trade_id": "S20:1345531:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "Will Bitcoin reach $90,000 by December 31, 2026?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.07,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1795990185.4094622
-    },
-    {
-      "id": "REFL-1795989036444",
-      "trade_id": "S20:1345230:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "Will OpenAI’s market cap be between $500B and $750B at market close on IPO day b",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.05,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1795989036.4445355
     }
   ],
   "strategy_weights": {
@@ -2616,11 +2616,11 @@
   },
   "strategy_brier_scores": {
     "S20": {
-      "brier_score": 0.6784,
-      "win_rate": 26.6,
-      "trades_count": 764,
+      "brier_score": 0.6787,
+      "win_rate": 26.5,
+      "trades_count": 765,
       "kelly_multiplier": 0.4,
-      "reliability": 0.484,
+      "reliability": 0.4844,
       "resolution": 0.0,
       "status": "REDUCED"
     },
@@ -2634,11 +2634,11 @@
       "status": "REDUCED"
     },
     "S12": {
-      "brier_score": 0.4296,
-      "win_rate": 47.5,
-      "trades_count": 408,
+      "brier_score": 0.4315,
+      "win_rate": 47.3,
+      "trades_count": 410,
       "kelly_multiplier": 0.4,
-      "reliability": 0.1802,
+      "reliability": 0.1822,
       "resolution": 0.0,
       "status": "REDUCED"
     },
