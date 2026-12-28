@@ -1,6 +1,19 @@
 {
-  "updated_at": 1798456044.929225,
+  "updated_at": 1798456708.4779058,
   "reflections": [
+    {
+      "id": "REFL-1798456222394",
+      "trade_id": "S20:948641:No:BUY",
+      "strategy_id": "S20",
+      "market_title": "Will Tom Homan leave the Trump administration before 2027?",
+      "predicted_prob": 0.96,
+      "outcome": 0,
+      "pnl": -0.88,
+      "brier_error": 0.9216,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1798456222.3941946
+    },
     {
       "id": "REFL-1798430034401",
       "trade_id": "S20:676992:No:BUY",
@@ -2587,19 +2600,6 @@
       "root_cause": "Divergencia de mercado estándar",
       "actionable_rule": "Mantener monitorización habitual.",
       "created_at": 1795956460.49856
-    },
-    {
-      "id": "REFL-1795956034768",
-      "trade_id": "S20:1193094:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "Will Magdalena Andersson be the next Prime Minister of Sweden?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.86,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1795956034.76861
     }
   ],
   "strategy_weights": {
@@ -2616,11 +2616,11 @@
   },
   "strategy_brier_scores": {
     "S20": {
-      "brier_score": 0.6774,
-      "win_rate": 26.7,
-      "trades_count": 761,
+      "brier_score": 0.6778,
+      "win_rate": 26.6,
+      "trades_count": 762,
       "kelly_multiplier": 0.4,
-      "reliability": 0.4825,
+      "reliability": 0.483,
       "resolution": 0.0,
       "status": "REDUCED"
     },
