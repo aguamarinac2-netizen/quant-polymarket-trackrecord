@@ -1,6 +1,19 @@
 {
-  "updated_at": 1798679221.8016474,
+  "updated_at": 1798679703.0458753,
   "reflections": [
+    {
+      "id": "REFL-1798679308539",
+      "trade_id": "S20:1108760:No:BUY",
+      "strategy_id": "S20",
+      "market_title": "Will USD-denominated stablecoin market share fall below 99% in 2026?",
+      "predicted_prob": 0.96,
+      "outcome": 0,
+      "pnl": -0.08,
+      "brier_error": 0.9216,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1798679308.5399303
+    },
     {
       "id": "REFL-1798469976915",
       "trade_id": "S20:678778:Yes:BUY",
@@ -2587,19 +2600,6 @@
       "root_cause": "Divergencia de mercado estándar",
       "actionable_rule": "Mantener monitorización habitual.",
       "created_at": 1796041240.8343432
-    },
-    {
-      "id": "REFL-1796003400419",
-      "trade_id": "S20:1038880:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "Will Exponent launch a token by December 31, 2026?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.01,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1796003400.419028
     }
   ],
   "strategy_weights": {
@@ -2616,11 +2616,11 @@
   },
   "strategy_brier_scores": {
     "S20": {
-      "brier_score": 0.677,
+      "brier_score": 0.6773,
       "win_rate": 26.7,
-      "trades_count": 767,
+      "trades_count": 768,
       "kelly_multiplier": 0.4,
-      "reliability": 0.4818,
+      "reliability": 0.4822,
       "resolution": 0.0,
       "status": "REDUCED"
     },
