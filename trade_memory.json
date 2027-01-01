@@ -1,6 +1,19 @@
 {
-  "updated_at": 1798823286.2003133,
+  "updated_at": 1798824129.79912,
   "reflections": [
+    {
+      "id": "REFL-1798823690179",
+      "trade_id": "S20:1279000:No:BUY",
+      "strategy_id": "S20",
+      "market_title": "Unit FDV above $2B one day after launch?",
+      "predicted_prob": 0.96,
+      "outcome": 0,
+      "pnl": -0.12,
+      "brier_error": 0.9216,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1798823690.1800086
+    },
     {
       "id": "REFL-1798775610480",
       "trade_id": "S20:1447920:No:BUY",
@@ -2587,19 +2600,6 @@
       "root_cause": "Divergencia de mercado estándar",
       "actionable_rule": "Mantener monitorización habitual.",
       "created_at": 1796103810.964247
-    },
-    {
-      "id": "REFL-1796083789022",
-      "trade_id": "S20:1296001:Yes:BUY",
-      "strategy_id": "S20",
-      "market_title": "Will August be the best month for Bitcoin in 2026?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.2,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1796083789.0229273
     }
   ],
   "strategy_weights": {
@@ -2616,11 +2616,11 @@
   },
   "strategy_brier_scores": {
     "S20": {
-      "brier_score": 0.6753,
+      "brier_score": 0.6756,
       "win_rate": 26.9,
-      "trades_count": 773,
+      "trades_count": 774,
       "kelly_multiplier": 0.4,
-      "reliability": 0.4793,
+      "reliability": 0.4798,
       "resolution": 0.0,
       "status": "REDUCED"
     },
