@@ -1,6 +1,45 @@
 {
-  "updated_at": 1798775514.7633717,
+  "updated_at": 1798776298.7056766,
   "reflections": [
+    {
+      "id": "REFL-1798775610480",
+      "trade_id": "S20:1447920:No:BUY",
+      "strategy_id": "S20",
+      "market_title": "Will Cleveland Browns win the 2026 AFC North?",
+      "predicted_prob": 0.96,
+      "outcome": 0,
+      "pnl": -0.74,
+      "brier_error": 0.9216,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1798775610.4805777
+    },
+    {
+      "id": "REFL-1798775610454",
+      "trade_id": "S12:1447919:Yes:BUY",
+      "strategy_id": "S12",
+      "market_title": "Will Cincinnati Bengals win the 2026 AFC North?",
+      "predicted_prob": 0.9,
+      "outcome": 0,
+      "pnl": -1.11,
+      "brier_error": 0.81,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1798775610.4543548
+    },
+    {
+      "id": "REFL-1798775610273",
+      "trade_id": "S12:1447919:Yes:BUY",
+      "strategy_id": "S12",
+      "market_title": "Will Cincinnati Bengals win the 2026 AFC North?",
+      "predicted_prob": 0.9,
+      "outcome": 0,
+      "pnl": -1.11,
+      "brier_error": 0.81,
+      "root_cause": "Divergencia de mercado estándar",
+      "actionable_rule": "Mantener monitorización habitual.",
+      "created_at": 1798775610.2731793
+    },
     {
       "id": "REFL-1798748618928",
       "trade_id": "S20:1353091:Yes:BUY",
@@ -2561,45 +2600,6 @@
       "root_cause": "Divergencia de mercado estándar",
       "actionable_rule": "Mantener monitorización habitual.",
       "created_at": 1796083789.0229273
-    },
-    {
-      "id": "REFL-1796083085737",
-      "trade_id": "S20:690631:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "Will Ostium launch a token by December 31, 2026?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.11,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1796083085.7375276
-    },
-    {
-      "id": "REFL-1796046075411",
-      "trade_id": "S20:1346523:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "Will Trump try to acquire part of Alberta?",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.04,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1796046075.411485
-    },
-    {
-      "id": "REFL-1796041885961",
-      "trade_id": "S20:1345231:No:BUY",
-      "strategy_id": "S20",
-      "market_title": "Will OpenAI’s market cap be between $750B and $1T at market close on IPO day by ",
-      "predicted_prob": 0.96,
-      "outcome": 0,
-      "pnl": -0.09,
-      "brier_error": 0.9216,
-      "root_cause": "Divergencia de mercado estándar",
-      "actionable_rule": "Mantener monitorización habitual.",
-      "created_at": 1796041885.961603
     }
   ],
   "strategy_weights": {
@@ -2616,11 +2616,11 @@
   },
   "strategy_brier_scores": {
     "S20": {
-      "brier_score": 0.6776,
-      "win_rate": 26.7,
-      "trades_count": 769,
+      "brier_score": 0.6779,
+      "win_rate": 26.6,
+      "trades_count": 770,
       "kelly_multiplier": 0.4,
-      "reliability": 0.4827,
+      "reliability": 0.4832,
       "resolution": 0.0,
       "status": "REDUCED"
     },
@@ -2634,11 +2634,11 @@
       "status": "REDUCED"
     },
     "S12": {
-      "brier_score": 0.4274,
-      "win_rate": 47.8,
-      "trades_count": 414,
+      "brier_score": 0.4292,
+      "win_rate": 47.6,
+      "trades_count": 416,
       "kelly_multiplier": 0.4,
-      "reliability": 0.1779,
+      "reliability": 0.1798,
       "resolution": 0.0,
       "status": "REDUCED"
     },
