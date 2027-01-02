@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T04:55:48.994735+00:00",
+  "generated_at": "2027-01-02T05:08:18.244031+00:00",
   "campaign": "demo-15d",
   "strategies": [
     {
@@ -10,19 +10,19 @@
       "won": 11,
       "lost": 1,
       "realized_pnl_usd": 20.84,
-      "unrealized_pnl_usd": 23.17,
+      "unrealized_pnl_usd": 22.87,
       "partial_fills": 0,
       "by_source": {
         "research": {
           "total": 14,
           "won": 11,
           "lost": 1,
-          "net_pnl_usd": 44.01
+          "net_pnl_usd": 43.71
         }
       },
       "closed": 12,
       "win_rate_pct": 91.7,
-      "net_pnl_usd": 44.01,
+      "net_pnl_usd": 43.71,
       "avg_book_slippage_bps": null,
       "verdict": "CANDIDATA_REAL"
     },
@@ -137,30 +137,30 @@
     {
       "strategy_code": "S12",
       "strategy_name": "S12: High Prob Harvesting",
-      "total": 428,
-      "open": 10,
+      "total": 431,
+      "open": 13,
       "won": 235,
       "lost": 183,
       "realized_pnl_usd": -43.04,
-      "unrealized_pnl_usd": -21.66,
+      "unrealized_pnl_usd": -21.7,
       "partial_fills": 0,
       "by_source": {
         "realistic": {
-          "total": 160,
+          "total": 161,
           "won": 98,
           "lost": 58,
-          "net_pnl_usd": -10.64
+          "net_pnl_usd": -10.73
         },
         "research": {
-          "total": 268,
+          "total": 270,
           "won": 137,
           "lost": 125,
-          "net_pnl_usd": -54.06
+          "net_pnl_usd": -54.01
         }
       },
       "closed": 418,
       "win_rate_pct": 56.2,
-      "net_pnl_usd": -64.7,
+      "net_pnl_usd": -64.74,
       "avg_book_slippage_bps": null,
       "verdict": "DESCARTAR"
     },
@@ -202,7 +202,7 @@
       "won": 319,
       "lost": 456,
       "realized_pnl_usd": -66.82,
-      "unrealized_pnl_usd": -28.68,
+      "unrealized_pnl_usd": -28.4,
       "partial_fills": 0,
       "by_source": {
         "realistic": {
@@ -215,12 +215,12 @@
           "total": 799,
           "won": 318,
           "lost": 456,
-          "net_pnl_usd": -98.8
+          "net_pnl_usd": -98.52
         }
       },
       "closed": 775,
       "win_rate_pct": 41.2,
-      "net_pnl_usd": -95.5,
+      "net_pnl_usd": -95.22,
       "avg_book_slippage_bps": null,
       "verdict": "DESCARTAR"
     },
